@@ -427,7 +427,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T00:02:47.485Z",
+      "plcLastCheckedAt": "2026-12-03T00:05:21.602Z",
       "bankCompany": {
         "id": 317,
         "fax": "32201165",
@@ -1034,288 +1034,6 @@
       "maximumLoanToValueRatio3": null
     },
     "interestRateChangedAt": "2026-05-18T22:00:00.000Z"
-  },
-  {
-    "id": 159516,
-    "firstVersionId": 45075,
-    "oldProductId": 3562081,
-    "name": "Boliglån innenfor 75% ",
-    "companyId": 187,
-    "companyName": "Oppdalsbanken",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": false,
-    "validFrom": "2026-05-19T22:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [],
-      "id": 159516,
-      "bankCompanyId": 187,
-      "productTypeId": 9,
-      "name": "Boliglån innenfor 75% ",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": false,
-      "isSalaryRequired": true,
-      "isCurrentVersion": true,
-      "createdAt": "2026-05-19T16:02:25.947Z",
-      "createdBy": "Roger",
-      "deletedAt": null,
-      "modifiedAt": "2026-05-20T07:21:29.545Z",
-      "modifiedBy": "Roger",
-      "publishFrom": "2026-05-19T22:00:00.000Z",
-      "publishTo": null,
-      "isLatestVersion": true,
-      "otherConditions": "",
-      "ageFrom": 18,
-      "ageTo": 100,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": true,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": null,
-      "plcLastCheckedAt": null,
-      "bankCompany": {
-        "id": 187,
-        "fax": "72404000",
-        "email": "post@oppdalsbanken.no",
-        "becomeCustomerURL": null,
-        "changeBankURL": null,
-        "changeBankEmail": "post@oppdalsbanken.no",
-        "contactURL": null,
-        "haggleEmail": "post@oppdalsbanken.no",
-        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
-        "smallLoansUrl": [],
-        "smallLoansDailyCheck": false,
-        "smallLoansDynamicPage": false,
-        "mortgageUrl": [
-          "https://oppdalsbanken.no/priser"
-        ],
-        "mortgageDailyCheck": false,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [],
-        "creditcardDailyCheck": false,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [
-          "https://oppdalsbanken.no/priser"
-        ],
-        "dailyBankingDailyCheck": false,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://oppdalsbanken.no/priser",
-          "https://www.oppdalsbanken.no/dagligbank/fastrentekonto"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": false,
-        "marketRegionLoans": "NationWide",
-        "marketRegionInfo": "Vi skal være det naturlige bankvalget for alle i Oppdal og vi skal være en viktig bidragsyter og medspiller for å utvikle bygda videre.\r\n            ",
-        "marketRegionDeposits": "NationWide",
-        "marketRegionDepositsInfo": "Vi skal være det naturlige bankvalget for alle i Oppdal og vi skal være en viktig bidragsyter og medspiller for å utvikle bygda videre.\r\n            ",
-        "bankHasOwnATM": false,
-        "plcRetriggerAt": null,
-        "company": {
-          "id": 187,
-          "deletedAt": null,
-          "modifiedAt": null,
-          "createdAt": "2025-10-14T11:13:33.388Z",
-          "slug": "Oppdalsbanken",
-          "organizationNumber": "937901569",
-          "url": "https://oppdalsbanken.no/",
-          "name": "Oppdalsbanken",
-          "addressId": 187,
-          "phone": "72404040",
-          "modifiedBy": null,
-          "leverandorId": 355,
-          "activeFrom": null,
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": false,
-          "validationErrors": [
-            {
-              "code": "invalid_union",
-              "path": [
-                "bankCompany"
-              ],
-              "message": "Invalid input",
-              "unionErrors": [
-                {
-                  "name": "ZodError",
-                  "issues": [
-                    {
-                      "code": "invalid_literal",
-                      "path": [
-                        "bankCompany"
-                      ],
-                      "message": "Invalid literal value, expected false",
-                      "expected": false,
-                      "received": {
-                        "id": 187,
-                        "fax": "72404000",
-                        "email": "post@oppdalsbanken.no",
-                        "haggleEmail": "post@oppdalsbanken.no",
-                        "mortgageUrl": [
-                          "https://oppdalsbanken.no/priser"
-                        ],
-                        "bankHasOwnATM": false,
-                        "creditcardUrl": [],
-                        "smallLoansUrl": [],
-                        "plcRetriggerAt": null,
-                        "changeBankEmail": "post@oppdalsbanken.no",
-                        "dailyBankingUrl": [
-                          "https://oppdalsbanken.no/priser"
-                        ],
-                        "marketRegionInfo": "Vi skal være det naturlige bankvalget for alle i Oppdal og vi skal være en viktig bidragsyter og medspiller for å utvikle bygda videre.\r\n            ",
-                        "marketRegionLoans": "NationWide",
-                        "savingsAccountUrl": [
-                          "https://oppdalsbanken.no/priser",
-                          "https://www.oppdalsbanken.no/dagligbank/fastrentekonto"
-                        ],
-                        "mortgageDailyCheck": false,
-                        "mortgageDynamicPage": false,
-                        "creditcardDailyCheck": false,
-                        "marketRegionDeposits": "NationWide",
-                        "smallLoansDailyCheck": false,
-                        "creditcardDynamicPage": false,
-                        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-                        "smallLoansDynamicPage": false,
-                        "dailyBankingDailyCheck": false,
-                        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
-                        "dailyBankingDynamicPage": false,
-                        "marketRegionDepositsInfo": "Vi skal være det naturlige bankvalget for alle i Oppdal og vi skal være en viktig bidragsyter og medspiller for å utvikle bygda videre.\r\n            ",
-                        "savingsAccountDailyCheck": true,
-                        "savingsAccountDynamicPage": false
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "ZodError",
-                  "issues": [
-                    {
-                      "code": "invalid_type",
-                      "path": [
-                        "bankCompany",
-                        "becomeCustomerURL"
-                      ],
-                      "message": "Bli kunde URL er påkrevd",
-                      "expected": "string",
-                      "received": "undefined"
-                    },
-                    {
-                      "code": "invalid_type",
-                      "path": [
-                        "bankCompany",
-                        "changeBankURL"
-                      ],
-                      "message": "Bytte bank URL er påkrevd",
-                      "expected": "string",
-                      "received": "undefined"
-                    },
-                    {
-                      "code": "invalid_type",
-                      "path": [
-                        "bankCompany",
-                        "contactURL"
-                      ],
-                      "message": "Kontakt URL er påkrevd",
-                      "expected": "string",
-                      "received": "undefined"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      },
-      "productType": {
-        "id": 9,
-        "name": "Boliglån",
-        "category": "bank"
-      },
-      "type": "Mortgage",
-      "custodyFee": 1200,
-      "marketArea": "NationWide",
-      "interestType": "Flytende",
-      "mortgageType": "standardlån",
-      "municipalities": [],
-      "establishmentFee": 2800,
-      "provisionPerTerm": 0,
-      "interestOnLoanData": [
-        {
-          "minimumLoanAmount": 0,
-          "maximumLoanAmount": 1999999,
-          "installmentFee": 55,
-          "stepdownMortgageLoan": false,
-          "nominalInterestRate": 6.05,
-          "nominalInterestRate1": null,
-          "nominalInterestRate2": null,
-          "nominalInterestRate3": null,
-          "minimumLoanToValueRatio1": null,
-          "maximumLoanToValueRatio1": null,
-          "minimumLoanToValueRatio2": null,
-          "maximumLoanToValueRatio2": null,
-          "minimumLoanToValueRatio3": null,
-          "maximumLoanToValueRatio3": null
-        },
-        {
-          "minimumLoanAmount": 2000000,
-          "maximumLoanAmount": null,
-          "installmentFee": 55,
-          "stepdownMortgageLoan": false,
-          "nominalInterestRate": 5.85,
-          "nominalInterestRate1": null,
-          "nominalInterestRate2": null,
-          "nominalInterestRate3": null,
-          "minimumLoanToValueRatio1": null,
-          "maximumLoanToValueRatio1": null,
-          "minimumLoanToValueRatio2": null,
-          "maximumLoanToValueRatio2": null,
-          "minimumLoanToValueRatio3": null,
-          "maximumLoanToValueRatio3": null
-        }
-      ],
-      "interestCalculation": "etterskudd",
-      "provisionPerQuarter": 0,
-      "capitalizationPeriod": 1,
-      "establishmentFeeType": "gebyr i kr",
-      "maximumLoanToValueRatio": 75,
-      "installmentFreeRepayment": true,
-      "maxNumberOfYearsMaturity": 30,
-      "maxNumberOfYearsRepaymentFreePeriod": 5,
-      "establishmentFeeForLoan": 2800
-    },
-    "effectiveInterestRateRaw": 6.055964604872122,
-    "effectiveInterestRate": 6.06,
-    "nominalInterestRate": 5.85,
-    "monthlyPaymentRaw": 19135,
-    "monthlyPayment": 19135,
-    "estimatedTotalPayment": 5740500,
-    "interval": {
-      "minimumLoanAmount": 2000000,
-      "maximumLoanAmount": null,
-      "installmentFee": 55,
-      "stepdownMortgageLoan": false,
-      "nominalInterestRate": 5.85,
-      "nominalInterestRate1": null,
-      "nominalInterestRate2": null,
-      "nominalInterestRate3": null,
-      "minimumLoanToValueRatio1": null,
-      "maximumLoanToValueRatio1": null,
-      "minimumLoanToValueRatio2": null,
-      "maximumLoanToValueRatio2": null,
-      "minimumLoanToValueRatio3": null,
-      "maximumLoanToValueRatio3": null
-    },
-    "interestRateChangedAt": "2026-05-19T22:00:00.000Z"
   },
   {
     "id": 159666,
@@ -2257,7 +1975,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:29:23.972Z",
+      "plcLastCheckedAt": "2026-12-02T17:25:17.411Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -2799,7 +2517,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T12:43:00.984Z",
+      "plcLastCheckedAt": "2026-12-02T17:08:13.817Z",
       "bankCompany": {
         "id": 161,
         "fax": "",
@@ -3314,806 +3032,6 @@
       "maximumLoanToValueRatio3": null
     },
     "interestRateChangedAt": "2026-07-21T22:00:00.000Z"
-  },
-  {
-    "id": 161407,
-    "firstVersionId": 22080,
-    "oldProductId": 1365209,
-    "name": "Boliglån innenfor 75 %",
-    "companyId": 281,
-    "companyName": "Bulder (Sparebanken Norge)",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": false,
-    "validFrom": "2026-07-28T22:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [],
-      "id": 161407,
-      "bankCompanyId": 281,
-      "productTypeId": 9,
-      "name": "Boliglån innenfor 75 %",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": false,
-      "isSalaryRequired": false,
-      "isCurrentVersion": true,
-      "createdAt": "2026-07-29T10:47:03.396Z",
-      "createdBy": "Pål",
-      "deletedAt": null,
-      "modifiedAt": "2026-07-30T05:29:00.714Z",
-      "modifiedBy": "Pål",
-      "publishFrom": "2026-07-28T22:00:00.000Z",
-      "publishTo": "2026-12-01T23:00:00.000Z",
-      "isLatestVersion": false,
-      "otherConditions": "Har du lån på mer enn 60% av verdien kan du maks få avdragsfritak i 3 mnd i løpet av en 24 mnd periode. Avdragsfritak utover gis ikke med mindre det foreligger særskilte og midlertidige årsaker, som at man for eksempel har blitt permittert.\r\nNår du betaler ned på lånet, eller verdien på boligen din stiger, justerer vi renten ned automatisk uten at du trenger å minne oss på det.\r\n\r\nBulder bank:\r\n- gir ikke lån til aksjeleiligheter\r\n- gir ikke lån til selvstendig næringsdrivende\r\n- er en hel-digital bank som kun bruker en app",
-      "ageFrom": 18,
-      "ageTo": 100,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": true,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-25T17:00:15.200Z",
-      "bankCompany": {
-        "id": 281,
-        "fax": "",
-        "email": "kontakt@bulderbank.no",
-        "becomeCustomerURL": "https://www.bulder.no/bruke/bli-kunde/",
-        "changeBankURL": "https://security.bulder.no/STS/privat-web/Authentication?ReturnUrl=%2FSTS%2Fprivat-web%2FDefault.aspx%3Fwa%3Dwsignin1.0%26wtrealm%3Dhttps%253A%252F%252Fwww2.bulder.no%252Fkreditt%252F%26wctx%3Drm%253D0%2526id%253Dpassive%2526ru%253D%25252Fkreditt%25252Fapp%25252Fbolig%25252Fflytt%25253F_gl%25253D1%25252Atw00hs%25252A_ga%25252AMTEzMDI3NDIzNS4xNzcyNjE2NDc1%25252A_ga_QB5ZSJCNNV%25252AczE3NzM3NDc0MDYkbzYkZzEkdDE3NzM3NDc0NzgkajUwJGwwJGgw%26wct%3D2026-03-17T11%253A38%253A03Z%26wreply%3Dhttps%253A%252F%252Fwww2.bulder.no%252Fkreditt%252Fapp%252F",
-        "changeBankEmail": "kontakt@bulderbank.no",
-        "contactURL": "https://www.bulder.no/",
-        "haggleEmail": "kontakt@bulderbank.no",
-        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond.",
-        "depositGuaranteeSchema": "Vær oppmerksom på at du som kunde dermed er omfattet av Sparebanken Vest sin innskuddsgaranti opp til 2 millioner kroner for dine samlede innskudd i konseptet Bulder Bank og dine øvrige innskudd i Sparebanken Vest. ",
-        "smallLoansUrl": [],
-        "smallLoansDailyCheck": false,
-        "smallLoansDynamicPage": false,
-        "mortgageUrl": [
-          "https://www.bulder.no/om-oss/priser/"
-        ],
-        "mortgageDailyCheck": true,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [
-          "https://www.bulder.no/om-oss/priser/"
-        ],
-        "creditcardDailyCheck": true,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [
-          "https://www.bulder.no/om-oss/priser/"
-        ],
-        "dailyBankingDailyCheck": true,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://www.bulder.no/om-oss/priser/"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": false,
-        "marketRegionLoans": "NationWide",
-        "marketRegionInfo": " Vi ønsker å dekke hele landet, likevel er det likevel enkelte områder som ikke dekkes.",
-        "marketRegionDeposits": "NationWide",
-        "marketRegionDepositsInfo": " Vi ønsker å dekke hele landet, likevel er det likevel enkelte områder som ikke dekkes.",
-        "bankHasOwnATM": false,
-        "plcRetriggerAt": "2026-08-11T10:58:31.274Z",
-        "company": {
-          "id": 281,
-          "deletedAt": null,
-          "modifiedAt": "2026-03-18T08:26:40.014Z",
-          "createdAt": "2025-10-14T11:13:33.835Z",
-          "slug": "bulder_(sparebanken_norge)",
-          "organizationNumber": "832554332",
-          "url": "https://www.bulder.no/",
-          "name": "Bulder (Sparebanken Norge)",
-          "addressId": 281,
-          "phone": "87 46 1000",
-          "modifiedBy": "Külli",
-          "leverandorId": null,
-          "activeFrom": null,
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": true,
-          "validationErrors": [
-            {
-              "code": "invalid_string",
-              "path": [
-                "bankCompany",
-                "becomeCustomerURL"
-              ],
-              "message": "Ugyldig URL",
-              "validation": "url"
-            },
-            {
-              "code": "invalid_string",
-              "path": [
-                "bankCompany",
-                "changeBankURL"
-              ],
-              "message": "Ugyldig URL",
-              "validation": "url"
-            },
-            {
-              "code": "invalid_string",
-              "path": [
-                "bankCompany",
-                "contactURL"
-              ],
-              "message": "Ugyldig URL",
-              "validation": "url"
-            }
-          ]
-        }
-      },
-      "productType": {
-        "id": 9,
-        "name": "Boliglån",
-        "category": "bank"
-      },
-      "type": "Mortgage",
-      "custodyFee": 0,
-      "marketArea": "NationWide",
-      "interestType": "Flytende",
-      "mortgageType": "standardlån",
-      "municipalities": [],
-      "establishmentFee": 0,
-      "provisionPerTerm": 0,
-      "interestOnLoanData": [
-        {
-          "minimumLoanAmount": 0,
-          "maximumLoanAmount": null,
-          "installmentFee": 0,
-          "stepdownMortgageLoan": false,
-          "nominalInterestRate": 5.29,
-          "nominalInterestRate1": null,
-          "nominalInterestRate2": null,
-          "nominalInterestRate3": null,
-          "minimumLoanToValueRatio1": null,
-          "maximumLoanToValueRatio1": null,
-          "minimumLoanToValueRatio2": null,
-          "maximumLoanToValueRatio2": null,
-          "minimumLoanToValueRatio3": null,
-          "maximumLoanToValueRatio3": null
-        }
-      ],
-      "interestCalculation": "etterskudd",
-      "provisionPerQuarter": 0,
-      "capitalizationPeriod": 1,
-      "establishmentFeeType": "gebyr i kr",
-      "maximumLoanToValueRatio": 75,
-      "installmentFreeRepayment": false,
-      "maxNumberOfYearsMaturity": 30,
-      "maxNumberOfYearsRepaymentFreePeriod": 0,
-      "establishmentFeeForLoan": 0
-    },
-    "effectiveInterestRateRaw": 5.4201639325691,
-    "effectiveInterestRate": 5.42,
-    "nominalInterestRate": 5.29,
-    "monthlyPaymentRaw": 18048,
-    "monthlyPayment": 18048,
-    "estimatedTotalPayment": 5414400,
-    "interval": {
-      "minimumLoanAmount": 0,
-      "maximumLoanAmount": null,
-      "installmentFee": 0,
-      "stepdownMortgageLoan": false,
-      "nominalInterestRate": 5.29,
-      "nominalInterestRate1": null,
-      "nominalInterestRate2": null,
-      "nominalInterestRate3": null,
-      "minimumLoanToValueRatio1": null,
-      "maximumLoanToValueRatio1": null,
-      "minimumLoanToValueRatio2": null,
-      "maximumLoanToValueRatio2": null,
-      "minimumLoanToValueRatio3": null,
-      "maximumLoanToValueRatio3": null
-    },
-    "interestRateChangedAt": "2026-07-28T22:00:00.000Z"
-  },
-  {
-    "id": 161408,
-    "firstVersionId": 50742,
-    "oldProductId": 3816583,
-    "name": "Boliglån innenfor 80 %",
-    "companyId": 281,
-    "companyName": "Bulder (Sparebanken Norge)",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": false,
-    "validFrom": "2026-07-28T22:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [],
-      "id": 161408,
-      "bankCompanyId": 281,
-      "productTypeId": 9,
-      "name": "Boliglån innenfor 80 %",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": false,
-      "isSalaryRequired": false,
-      "isCurrentVersion": true,
-      "createdAt": "2026-07-29T10:47:29.141Z",
-      "createdBy": "Pål",
-      "deletedAt": null,
-      "modifiedAt": "2026-07-30T05:28:30.657Z",
-      "modifiedBy": "Pål",
-      "publishFrom": "2026-07-28T22:00:00.000Z",
-      "publishTo": "2026-12-01T23:00:00.000Z",
-      "isLatestVersion": false,
-      "otherConditions": "",
-      "ageFrom": 18,
-      "ageTo": 100,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": true,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-25T17:00:15.200Z",
-      "bankCompany": {
-        "id": 281,
-        "fax": "",
-        "email": "kontakt@bulderbank.no",
-        "becomeCustomerURL": "https://www.bulder.no/bruke/bli-kunde/",
-        "changeBankURL": "https://security.bulder.no/STS/privat-web/Authentication?ReturnUrl=%2FSTS%2Fprivat-web%2FDefault.aspx%3Fwa%3Dwsignin1.0%26wtrealm%3Dhttps%253A%252F%252Fwww2.bulder.no%252Fkreditt%252F%26wctx%3Drm%253D0%2526id%253Dpassive%2526ru%253D%25252Fkreditt%25252Fapp%25252Fbolig%25252Fflytt%25253F_gl%25253D1%25252Atw00hs%25252A_ga%25252AMTEzMDI3NDIzNS4xNzcyNjE2NDc1%25252A_ga_QB5ZSJCNNV%25252AczE3NzM3NDc0MDYkbzYkZzEkdDE3NzM3NDc0NzgkajUwJGwwJGgw%26wct%3D2026-03-17T11%253A38%253A03Z%26wreply%3Dhttps%253A%252F%252Fwww2.bulder.no%252Fkreditt%252Fapp%252F",
-        "changeBankEmail": "kontakt@bulderbank.no",
-        "contactURL": "https://www.bulder.no/",
-        "haggleEmail": "kontakt@bulderbank.no",
-        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond.",
-        "depositGuaranteeSchema": "Vær oppmerksom på at du som kunde dermed er omfattet av Sparebanken Vest sin innskuddsgaranti opp til 2 millioner kroner for dine samlede innskudd i konseptet Bulder Bank og dine øvrige innskudd i Sparebanken Vest. ",
-        "smallLoansUrl": [],
-        "smallLoansDailyCheck": false,
-        "smallLoansDynamicPage": false,
-        "mortgageUrl": [
-          "https://www.bulder.no/om-oss/priser/"
-        ],
-        "mortgageDailyCheck": true,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [
-          "https://www.bulder.no/om-oss/priser/"
-        ],
-        "creditcardDailyCheck": true,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [
-          "https://www.bulder.no/om-oss/priser/"
-        ],
-        "dailyBankingDailyCheck": true,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://www.bulder.no/om-oss/priser/"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": false,
-        "marketRegionLoans": "NationWide",
-        "marketRegionInfo": " Vi ønsker å dekke hele landet, likevel er det likevel enkelte områder som ikke dekkes.",
-        "marketRegionDeposits": "NationWide",
-        "marketRegionDepositsInfo": " Vi ønsker å dekke hele landet, likevel er det likevel enkelte områder som ikke dekkes.",
-        "bankHasOwnATM": false,
-        "plcRetriggerAt": "2026-08-11T10:58:31.274Z",
-        "company": {
-          "id": 281,
-          "deletedAt": null,
-          "modifiedAt": "2026-03-18T08:26:40.014Z",
-          "createdAt": "2025-10-14T11:13:33.835Z",
-          "slug": "bulder_(sparebanken_norge)",
-          "organizationNumber": "832554332",
-          "url": "https://www.bulder.no/",
-          "name": "Bulder (Sparebanken Norge)",
-          "addressId": 281,
-          "phone": "87 46 1000",
-          "modifiedBy": "Külli",
-          "leverandorId": null,
-          "activeFrom": null,
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": true,
-          "validationErrors": [
-            {
-              "code": "invalid_string",
-              "path": [
-                "bankCompany",
-                "becomeCustomerURL"
-              ],
-              "message": "Ugyldig URL",
-              "validation": "url"
-            },
-            {
-              "code": "invalid_string",
-              "path": [
-                "bankCompany",
-                "changeBankURL"
-              ],
-              "message": "Ugyldig URL",
-              "validation": "url"
-            },
-            {
-              "code": "invalid_string",
-              "path": [
-                "bankCompany",
-                "contactURL"
-              ],
-              "message": "Ugyldig URL",
-              "validation": "url"
-            }
-          ]
-        }
-      },
-      "productType": {
-        "id": 9,
-        "name": "Boliglån",
-        "category": "bank"
-      },
-      "type": "Mortgage",
-      "custodyFee": 0,
-      "marketArea": "NationWide",
-      "interestType": "Flytende",
-      "mortgageType": "standardlån",
-      "municipalities": [],
-      "establishmentFee": 0,
-      "provisionPerTerm": 0,
-      "interestOnLoanData": [
-        {
-          "minimumLoanAmount": 0,
-          "maximumLoanAmount": null,
-          "installmentFee": 0,
-          "stepdownMortgageLoan": false,
-          "nominalInterestRate": 5.33,
-          "nominalInterestRate1": null,
-          "nominalInterestRate2": null,
-          "nominalInterestRate3": null,
-          "minimumLoanToValueRatio1": null,
-          "maximumLoanToValueRatio1": null,
-          "minimumLoanToValueRatio2": null,
-          "maximumLoanToValueRatio2": null,
-          "minimumLoanToValueRatio3": null,
-          "maximumLoanToValueRatio3": null
-        }
-      ],
-      "interestCalculation": "etterskudd",
-      "provisionPerQuarter": 0,
-      "capitalizationPeriod": 1,
-      "establishmentFeeType": "gebyr i kr",
-      "maximumLoanToValueRatio": 80,
-      "installmentFreeRepayment": false,
-      "maxNumberOfYearsMaturity": 30,
-      "maxNumberOfYearsRepaymentFreePeriod": 0,
-      "establishmentFeeForLoan": 0
-    },
-    "effectiveInterestRateRaw": 5.462154945177855,
-    "effectiveInterestRate": 5.46,
-    "nominalInterestRate": 5.33,
-    "monthlyPaymentRaw": 18119,
-    "monthlyPayment": 18119,
-    "estimatedTotalPayment": 5435700,
-    "interval": {
-      "minimumLoanAmount": 0,
-      "maximumLoanAmount": null,
-      "installmentFee": 0,
-      "stepdownMortgageLoan": false,
-      "nominalInterestRate": 5.33,
-      "nominalInterestRate1": null,
-      "nominalInterestRate2": null,
-      "nominalInterestRate3": null,
-      "minimumLoanToValueRatio1": null,
-      "maximumLoanToValueRatio1": null,
-      "minimumLoanToValueRatio2": null,
-      "maximumLoanToValueRatio2": null,
-      "minimumLoanToValueRatio3": null,
-      "maximumLoanToValueRatio3": null
-    },
-    "interestRateChangedAt": "2026-07-28T22:00:00.000Z"
-  },
-  {
-    "id": 161409,
-    "firstVersionId": 46070,
-    "oldProductId": 3512641,
-    "name": "Boliglån innenfor 85 %",
-    "companyId": 281,
-    "companyName": "Bulder (Sparebanken Norge)",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": false,
-    "validFrom": "2026-07-28T22:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [],
-      "id": 161409,
-      "bankCompanyId": 281,
-      "productTypeId": 9,
-      "name": "Boliglån innenfor 85 %",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": false,
-      "isSalaryRequired": false,
-      "isCurrentVersion": true,
-      "createdAt": "2026-07-29T10:48:08.604Z",
-      "createdBy": "Pål",
-      "deletedAt": null,
-      "modifiedAt": "2026-07-30T05:28:08.967Z",
-      "modifiedBy": "Pål",
-      "publishFrom": "2026-07-28T22:00:00.000Z",
-      "publishTo": "2026-12-01T23:00:00.000Z",
-      "isLatestVersion": false,
-      "otherConditions": "Har du lån på mer enn 60% av verdien kan du maks få avdragsfritak i 3 mnd i løpet av en 24 mnd periode. Avdragsfritak utover gis ikke med mindre det foreligger særskilte og midlertidige årsaker, som at man for eksempel har blitt permittert.\r\nNår du betaler ned på lånet, eller verdien på boligen din stiger, justerer vi renten ned automatisk uten at du trenger å minne oss på det.\r\n\r\nBulder bank:\r\n- gir ikke lån til aksjeleiligheter\r\n- gir ikke lån til selvstendig næringsdrivende\r\n- er en hel-digital bank som kun bruker en app",
-      "ageFrom": 18,
-      "ageTo": 100,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": true,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-25T17:00:15.200Z",
-      "bankCompany": {
-        "id": 281,
-        "fax": "",
-        "email": "kontakt@bulderbank.no",
-        "becomeCustomerURL": "https://www.bulder.no/bruke/bli-kunde/",
-        "changeBankURL": "https://security.bulder.no/STS/privat-web/Authentication?ReturnUrl=%2FSTS%2Fprivat-web%2FDefault.aspx%3Fwa%3Dwsignin1.0%26wtrealm%3Dhttps%253A%252F%252Fwww2.bulder.no%252Fkreditt%252F%26wctx%3Drm%253D0%2526id%253Dpassive%2526ru%253D%25252Fkreditt%25252Fapp%25252Fbolig%25252Fflytt%25253F_gl%25253D1%25252Atw00hs%25252A_ga%25252AMTEzMDI3NDIzNS4xNzcyNjE2NDc1%25252A_ga_QB5ZSJCNNV%25252AczE3NzM3NDc0MDYkbzYkZzEkdDE3NzM3NDc0NzgkajUwJGwwJGgw%26wct%3D2026-03-17T11%253A38%253A03Z%26wreply%3Dhttps%253A%252F%252Fwww2.bulder.no%252Fkreditt%252Fapp%252F",
-        "changeBankEmail": "kontakt@bulderbank.no",
-        "contactURL": "https://www.bulder.no/",
-        "haggleEmail": "kontakt@bulderbank.no",
-        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond.",
-        "depositGuaranteeSchema": "Vær oppmerksom på at du som kunde dermed er omfattet av Sparebanken Vest sin innskuddsgaranti opp til 2 millioner kroner for dine samlede innskudd i konseptet Bulder Bank og dine øvrige innskudd i Sparebanken Vest. ",
-        "smallLoansUrl": [],
-        "smallLoansDailyCheck": false,
-        "smallLoansDynamicPage": false,
-        "mortgageUrl": [
-          "https://www.bulder.no/om-oss/priser/"
-        ],
-        "mortgageDailyCheck": true,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [
-          "https://www.bulder.no/om-oss/priser/"
-        ],
-        "creditcardDailyCheck": true,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [
-          "https://www.bulder.no/om-oss/priser/"
-        ],
-        "dailyBankingDailyCheck": true,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://www.bulder.no/om-oss/priser/"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": false,
-        "marketRegionLoans": "NationWide",
-        "marketRegionInfo": " Vi ønsker å dekke hele landet, likevel er det likevel enkelte områder som ikke dekkes.",
-        "marketRegionDeposits": "NationWide",
-        "marketRegionDepositsInfo": " Vi ønsker å dekke hele landet, likevel er det likevel enkelte områder som ikke dekkes.",
-        "bankHasOwnATM": false,
-        "plcRetriggerAt": "2026-08-11T10:58:31.274Z",
-        "company": {
-          "id": 281,
-          "deletedAt": null,
-          "modifiedAt": "2026-03-18T08:26:40.014Z",
-          "createdAt": "2025-10-14T11:13:33.835Z",
-          "slug": "bulder_(sparebanken_norge)",
-          "organizationNumber": "832554332",
-          "url": "https://www.bulder.no/",
-          "name": "Bulder (Sparebanken Norge)",
-          "addressId": 281,
-          "phone": "87 46 1000",
-          "modifiedBy": "Külli",
-          "leverandorId": null,
-          "activeFrom": null,
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": true,
-          "validationErrors": [
-            {
-              "code": "invalid_string",
-              "path": [
-                "bankCompany",
-                "becomeCustomerURL"
-              ],
-              "message": "Ugyldig URL",
-              "validation": "url"
-            },
-            {
-              "code": "invalid_string",
-              "path": [
-                "bankCompany",
-                "changeBankURL"
-              ],
-              "message": "Ugyldig URL",
-              "validation": "url"
-            },
-            {
-              "code": "invalid_string",
-              "path": [
-                "bankCompany",
-                "contactURL"
-              ],
-              "message": "Ugyldig URL",
-              "validation": "url"
-            }
-          ]
-        }
-      },
-      "productType": {
-        "id": 9,
-        "name": "Boliglån",
-        "category": "bank"
-      },
-      "type": "Mortgage",
-      "custodyFee": 0,
-      "marketArea": "NationWide",
-      "interestType": "Flytende",
-      "mortgageType": "standardlån",
-      "municipalities": [],
-      "establishmentFee": 0,
-      "provisionPerTerm": 0,
-      "interestOnLoanData": [
-        {
-          "minimumLoanAmount": 0,
-          "maximumLoanAmount": null,
-          "installmentFee": 0,
-          "stepdownMortgageLoan": false,
-          "nominalInterestRate": 5.33,
-          "nominalInterestRate1": null,
-          "nominalInterestRate2": null,
-          "nominalInterestRate3": null,
-          "minimumLoanToValueRatio1": null,
-          "maximumLoanToValueRatio1": null,
-          "minimumLoanToValueRatio2": null,
-          "maximumLoanToValueRatio2": null,
-          "minimumLoanToValueRatio3": null,
-          "maximumLoanToValueRatio3": null
-        }
-      ],
-      "interestCalculation": "etterskudd",
-      "provisionPerQuarter": 0,
-      "capitalizationPeriod": 1,
-      "establishmentFeeType": "gebyr i kr",
-      "maximumLoanToValueRatio": 85,
-      "installmentFreeRepayment": false,
-      "maxNumberOfYearsMaturity": 30,
-      "maxNumberOfYearsRepaymentFreePeriod": 0,
-      "establishmentFeeForLoan": 0
-    },
-    "effectiveInterestRateRaw": 5.462154945177855,
-    "effectiveInterestRate": 5.46,
-    "nominalInterestRate": 5.33,
-    "monthlyPaymentRaw": 18119,
-    "monthlyPayment": 18119,
-    "estimatedTotalPayment": 5435700,
-    "interval": {
-      "minimumLoanAmount": 0,
-      "maximumLoanAmount": null,
-      "installmentFee": 0,
-      "stepdownMortgageLoan": false,
-      "nominalInterestRate": 5.33,
-      "nominalInterestRate1": null,
-      "nominalInterestRate2": null,
-      "nominalInterestRate3": null,
-      "minimumLoanToValueRatio1": null,
-      "maximumLoanToValueRatio1": null,
-      "minimumLoanToValueRatio2": null,
-      "maximumLoanToValueRatio2": null,
-      "minimumLoanToValueRatio3": null,
-      "maximumLoanToValueRatio3": null
-    },
-    "interestRateChangedAt": "2026-07-28T22:00:00.000Z"
-  },
-  {
-    "id": 161411,
-    "firstVersionId": 51982,
-    "oldProductId": 3863266,
-    "name": "Boliglån innenfor 90 %",
-    "companyId": 281,
-    "companyName": "Bulder (Sparebanken Norge)",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": false,
-    "validFrom": "2026-07-28T22:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [],
-      "id": 161411,
-      "bankCompanyId": 281,
-      "productTypeId": 9,
-      "name": "Boliglån innenfor 90 %",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": false,
-      "isSalaryRequired": false,
-      "isCurrentVersion": true,
-      "createdAt": "2026-07-29T10:51:00.369Z",
-      "createdBy": "Pål",
-      "deletedAt": null,
-      "modifiedAt": "2026-07-30T05:27:48.498Z",
-      "modifiedBy": "Pål",
-      "publishFrom": "2026-07-28T22:00:00.000Z",
-      "publishTo": "2026-12-01T23:00:00.000Z",
-      "isLatestVersion": false,
-      "otherConditions": "Har du lån på mer enn 60% av verdien kan du maks få avdragsfritak i 3 mnd i løpet av en 24 mnd periode. Avdragsfritak utover gis ikke med mindre det foreligger særskilte og midlertidige årsaker, som at man for eksempel har blitt permittert.\r\nNår du betaler ned på lånet, eller verdien på boligen din stiger, justerer vi renten ned automatisk uten at du trenger å minne oss på det.\r\n\r\nBulder bank:\r\n- gir ikke lån til aksjeleiligheter\r\n- gir ikke lån til selvstendig næringsdrivende\r\n- er en hel-digital bank som kun bruker en app",
-      "ageFrom": 18,
-      "ageTo": 100,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": true,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-25T17:00:15.200Z",
-      "bankCompany": {
-        "id": 281,
-        "fax": "",
-        "email": "kontakt@bulderbank.no",
-        "becomeCustomerURL": "https://www.bulder.no/bruke/bli-kunde/",
-        "changeBankURL": "https://security.bulder.no/STS/privat-web/Authentication?ReturnUrl=%2FSTS%2Fprivat-web%2FDefault.aspx%3Fwa%3Dwsignin1.0%26wtrealm%3Dhttps%253A%252F%252Fwww2.bulder.no%252Fkreditt%252F%26wctx%3Drm%253D0%2526id%253Dpassive%2526ru%253D%25252Fkreditt%25252Fapp%25252Fbolig%25252Fflytt%25253F_gl%25253D1%25252Atw00hs%25252A_ga%25252AMTEzMDI3NDIzNS4xNzcyNjE2NDc1%25252A_ga_QB5ZSJCNNV%25252AczE3NzM3NDc0MDYkbzYkZzEkdDE3NzM3NDc0NzgkajUwJGwwJGgw%26wct%3D2026-03-17T11%253A38%253A03Z%26wreply%3Dhttps%253A%252F%252Fwww2.bulder.no%252Fkreditt%252Fapp%252F",
-        "changeBankEmail": "kontakt@bulderbank.no",
-        "contactURL": "https://www.bulder.no/",
-        "haggleEmail": "kontakt@bulderbank.no",
-        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond.",
-        "depositGuaranteeSchema": "Vær oppmerksom på at du som kunde dermed er omfattet av Sparebanken Vest sin innskuddsgaranti opp til 2 millioner kroner for dine samlede innskudd i konseptet Bulder Bank og dine øvrige innskudd i Sparebanken Vest. ",
-        "smallLoansUrl": [],
-        "smallLoansDailyCheck": false,
-        "smallLoansDynamicPage": false,
-        "mortgageUrl": [
-          "https://www.bulder.no/om-oss/priser/"
-        ],
-        "mortgageDailyCheck": true,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [
-          "https://www.bulder.no/om-oss/priser/"
-        ],
-        "creditcardDailyCheck": true,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [
-          "https://www.bulder.no/om-oss/priser/"
-        ],
-        "dailyBankingDailyCheck": true,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://www.bulder.no/om-oss/priser/"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": false,
-        "marketRegionLoans": "NationWide",
-        "marketRegionInfo": " Vi ønsker å dekke hele landet, likevel er det likevel enkelte områder som ikke dekkes.",
-        "marketRegionDeposits": "NationWide",
-        "marketRegionDepositsInfo": " Vi ønsker å dekke hele landet, likevel er det likevel enkelte områder som ikke dekkes.",
-        "bankHasOwnATM": false,
-        "plcRetriggerAt": "2026-08-11T10:58:31.274Z",
-        "company": {
-          "id": 281,
-          "deletedAt": null,
-          "modifiedAt": "2026-03-18T08:26:40.014Z",
-          "createdAt": "2025-10-14T11:13:33.835Z",
-          "slug": "bulder_(sparebanken_norge)",
-          "organizationNumber": "832554332",
-          "url": "https://www.bulder.no/",
-          "name": "Bulder (Sparebanken Norge)",
-          "addressId": 281,
-          "phone": "87 46 1000",
-          "modifiedBy": "Külli",
-          "leverandorId": null,
-          "activeFrom": null,
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": true,
-          "validationErrors": [
-            {
-              "code": "invalid_string",
-              "path": [
-                "bankCompany",
-                "becomeCustomerURL"
-              ],
-              "message": "Ugyldig URL",
-              "validation": "url"
-            },
-            {
-              "code": "invalid_string",
-              "path": [
-                "bankCompany",
-                "changeBankURL"
-              ],
-              "message": "Ugyldig URL",
-              "validation": "url"
-            },
-            {
-              "code": "invalid_string",
-              "path": [
-                "bankCompany",
-                "contactURL"
-              ],
-              "message": "Ugyldig URL",
-              "validation": "url"
-            }
-          ]
-        }
-      },
-      "productType": {
-        "id": 9,
-        "name": "Boliglån",
-        "category": "bank"
-      },
-      "type": "Mortgage",
-      "custodyFee": 0,
-      "marketArea": "NationWide",
-      "interestType": "Flytende",
-      "mortgageType": "standardlån",
-      "municipalities": [],
-      "establishmentFee": 0,
-      "provisionPerTerm": 0,
-      "interestOnLoanData": [
-        {
-          "minimumLoanAmount": 0,
-          "maximumLoanAmount": null,
-          "installmentFee": 0,
-          "stepdownMortgageLoan": false,
-          "nominalInterestRate": 5.33,
-          "nominalInterestRate1": null,
-          "nominalInterestRate2": null,
-          "nominalInterestRate3": null,
-          "minimumLoanToValueRatio1": null,
-          "maximumLoanToValueRatio1": null,
-          "minimumLoanToValueRatio2": null,
-          "maximumLoanToValueRatio2": null,
-          "minimumLoanToValueRatio3": null,
-          "maximumLoanToValueRatio3": null
-        }
-      ],
-      "interestCalculation": "etterskudd",
-      "provisionPerQuarter": 0,
-      "capitalizationPeriod": 1,
-      "establishmentFeeType": "gebyr i kr",
-      "maximumLoanToValueRatio": 90,
-      "installmentFreeRepayment": false,
-      "maxNumberOfYearsMaturity": 30,
-      "maxNumberOfYearsRepaymentFreePeriod": 0,
-      "establishmentFeeForLoan": 0
-    },
-    "effectiveInterestRateRaw": 5.462154945177855,
-    "effectiveInterestRate": 5.46,
-    "nominalInterestRate": 5.33,
-    "monthlyPaymentRaw": 18119,
-    "monthlyPayment": 18119,
-    "estimatedTotalPayment": 5435700,
-    "interval": {
-      "minimumLoanAmount": 0,
-      "maximumLoanAmount": null,
-      "installmentFee": 0,
-      "stepdownMortgageLoan": false,
-      "nominalInterestRate": 5.33,
-      "nominalInterestRate1": null,
-      "nominalInterestRate2": null,
-      "nominalInterestRate3": null,
-      "minimumLoanToValueRatio1": null,
-      "maximumLoanToValueRatio1": null,
-      "minimumLoanToValueRatio2": null,
-      "maximumLoanToValueRatio2": null,
-      "minimumLoanToValueRatio3": null,
-      "maximumLoanToValueRatio3": null
-    },
-    "interestRateChangedAt": "2026-07-28T22:00:00.000Z"
   },
   {
     "id": 161689,
@@ -4934,7 +3852,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:03:56.475Z",
+      "plcLastCheckedAt": "2026-12-02T17:04:26.356Z",
       "bankCompany": {
         "id": 272,
         "fax": "",
@@ -5136,7 +4054,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T09:18:59.115Z",
+      "plcLastCheckedAt": "2026-12-02T17:02:21.075Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -5337,7 +4255,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:17:23.316Z",
+      "plcLastCheckedAt": "2026-12-02T17:27:20.418Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -5548,7 +4466,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:17:23.316Z",
+      "plcLastCheckedAt": "2026-12-02T17:27:20.418Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -6406,7 +5324,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:28:40.455Z",
+      "plcLastCheckedAt": "2026-12-02T17:03:42.599Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -6643,7 +5561,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-09T17:05:32.660Z",
+      "plcLastCheckedAt": "2026-12-02T17:30:57.115Z",
       "bankCompany": {
         "id": 137,
         "fax": "",
@@ -6823,7 +5741,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:03:56.475Z",
+      "plcLastCheckedAt": "2026-12-02T17:04:26.356Z",
       "bankCompany": {
         "id": 272,
         "fax": "",
@@ -7017,7 +5935,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:12:18.363Z",
+      "plcLastCheckedAt": "2026-12-02T17:22:46.919Z",
       "bankCompany": {
         "id": 359,
         "fax": "",
@@ -7228,7 +6146,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:00:27.012Z",
+      "plcLastCheckedAt": "2026-12-02T17:13:37.751Z",
       "bankCompany": {
         "id": 125,
         "fax": "38051521",
@@ -7434,7 +6352,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:03:56.475Z",
+      "plcLastCheckedAt": "2026-12-02T17:04:26.356Z",
       "bankCompany": {
         "id": 272,
         "fax": "",
@@ -7629,7 +6547,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:03:56.475Z",
+      "plcLastCheckedAt": "2026-12-02T17:04:26.356Z",
       "bankCompany": {
         "id": 272,
         "fax": "",
@@ -7824,7 +6742,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:02:03.273Z",
+      "plcLastCheckedAt": "2026-12-02T17:15:59.771Z",
       "bankCompany": {
         "id": 238,
         "fax": "22865918",
@@ -8004,7 +6922,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:02:03.273Z",
+      "plcLastCheckedAt": "2026-12-02T17:15:59.771Z",
       "bankCompany": {
         "id": 238,
         "fax": "22865918",
@@ -8183,7 +7101,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:02:03.273Z",
+      "plcLastCheckedAt": "2026-12-02T17:15:59.771Z",
       "bankCompany": {
         "id": 238,
         "fax": "22865918",
@@ -9334,7 +8252,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:08:10.364Z",
+      "plcLastCheckedAt": "2026-12-02T17:18:39.754Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -9545,7 +8463,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:08:10.364Z",
+      "plcLastCheckedAt": "2026-12-02T17:18:39.754Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -10069,7 +8987,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:02:03.273Z",
+      "plcLastCheckedAt": "2026-12-02T17:15:59.771Z",
       "bankCompany": {
         "id": 238,
         "fax": "22865918",
@@ -10512,7 +9430,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:31:04.241Z",
+      "plcLastCheckedAt": "2026-12-02T17:15:08.512Z",
       "bankCompany": {
         "id": 75,
         "fax": "+ 47 38 32 00 01",
@@ -10782,7 +9700,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:31:04.241Z",
+      "plcLastCheckedAt": "2026-12-02T17:15:08.512Z",
       "bankCompany": {
         "id": 75,
         "fax": "+ 47 38 32 00 01",
@@ -11052,7 +9970,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:20:32.006Z",
+      "plcLastCheckedAt": "2026-12-02T17:28:15.320Z",
       "bankCompany": {
         "id": 329,
         "fax": "72 51 66 01",
@@ -11278,7 +10196,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T00:02:47.485Z",
+      "plcLastCheckedAt": "2026-12-03T00:05:21.602Z",
       "bankCompany": {
         "id": 317,
         "fax": "32201165",
@@ -11905,7 +10823,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T00:02:47.485Z",
+      "plcLastCheckedAt": "2026-12-03T00:05:21.602Z",
       "bankCompany": {
         "id": 317,
         "fax": "32201165",
@@ -12107,7 +11025,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:27:12.058Z",
+      "plcLastCheckedAt": "2026-12-02T17:29:27.816Z",
       "bankCompany": {
         "id": 80,
         "fax": "",
@@ -12344,7 +11262,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:27:12.058Z",
+      "plcLastCheckedAt": "2026-12-02T17:29:27.816Z",
       "bankCompany": {
         "id": 80,
         "fax": "",
@@ -13266,7 +12184,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-25T17:00:38.825Z",
+      "plcLastCheckedAt": "2026-12-02T17:21:08.123Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -13456,7 +12374,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-25T17:00:38.825Z",
+      "plcLastCheckedAt": "2026-12-02T17:21:08.123Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -14112,7 +13030,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-25T17:00:38.825Z",
+      "plcLastCheckedAt": "2026-12-02T17:21:08.123Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -14328,7 +13246,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-25T17:00:38.825Z",
+      "plcLastCheckedAt": "2026-12-02T17:21:08.123Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -14544,7 +13462,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-05T17:04:18.372Z",
+      "plcLastCheckedAt": "2026-12-02T17:02:52.147Z",
       "bankCompany": {
         "id": 361,
         "fax": "",
@@ -14824,7 +13742,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-05T17:04:18.372Z",
+      "plcLastCheckedAt": "2026-12-02T17:02:52.147Z",
       "bankCompany": {
         "id": 361,
         "fax": "",
@@ -15104,7 +14022,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:47:16.280Z",
+      "plcLastCheckedAt": "2026-12-02T17:47:31.085Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -15317,7 +14235,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:47:16.280Z",
+      "plcLastCheckedAt": "2026-12-02T17:47:31.085Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -16829,7 +15747,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:27:12.058Z",
+      "plcLastCheckedAt": "2026-12-02T17:29:27.816Z",
       "bankCompany": {
         "id": 80,
         "fax": "",
@@ -18035,7 +16953,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:31:39.908Z",
+      "plcLastCheckedAt": "2026-12-02T17:33:19.859Z",
       "bankCompany": {
         "id": 222,
         "fax": "72830050",
@@ -18266,7 +17184,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-20T17:02:24.854Z",
+      "plcLastCheckedAt": "2026-12-02T17:12:52.881Z",
       "bankCompany": {
         "id": 67,
         "fax": "",
@@ -18569,7 +17487,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-20T17:02:24.854Z",
+      "plcLastCheckedAt": "2026-12-02T17:12:52.881Z",
       "bankCompany": {
         "id": 67,
         "fax": "",
@@ -19491,7 +18409,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:19:22.842Z",
+      "plcLastCheckedAt": "2026-12-02T17:27:53.091Z",
       "bankCompany": {
         "id": 220,
         "fax": "",
@@ -19746,7 +18664,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:19:22.842Z",
+      "plcLastCheckedAt": "2026-12-02T17:27:53.091Z",
       "bankCompany": {
         "id": 220,
         "fax": "",
@@ -21184,7 +20102,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:11:45.172Z",
+      "plcLastCheckedAt": "2026-12-02T17:21:36.584Z",
       "bankCompany": {
         "id": 156,
         "fax": "62494123",
@@ -21396,7 +20314,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:24:13.940Z",
+      "plcLastCheckedAt": "2026-12-02T17:28:42.622Z",
       "bankCompany": {
         "id": 172,
         "fax": "",
@@ -22613,7 +21531,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:20:32.006Z",
+      "plcLastCheckedAt": "2026-12-02T17:28:15.320Z",
       "bankCompany": {
         "id": 329,
         "fax": "72 51 66 01",
@@ -23879,7 +22797,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:24:13.940Z",
+      "plcLastCheckedAt": "2026-12-02T17:28:42.622Z",
       "bankCompany": {
         "id": 172,
         "fax": "",
@@ -24777,7 +23695,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:41:23.223Z",
+      "plcLastCheckedAt": "2026-12-02T17:41:52.961Z",
       "bankCompany": {
         "id": 145,
         "fax": "",
@@ -25373,6 +24291,806 @@
     "interestRateChangedAt": "2026-10-07T22:00:00.000Z"
   },
   {
+    "id": 165941,
+    "firstVersionId": 22080,
+    "oldProductId": 1365209,
+    "name": "Boliglån innenfor 75 %",
+    "companyId": 281,
+    "companyName": "Bulder (Sparebanken Norge)",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-01T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 165941,
+      "bankCompanyId": 281,
+      "productTypeId": 9,
+      "name": "Boliglån innenfor 75 %",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-11-11T14:15:30.301Z",
+      "createdBy": "Pål",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-01T16:06:57.688Z",
+      "modifiedBy": "Pål",
+      "publishFrom": "2026-12-01T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "Har du lån på mer enn 60% av verdien kan du maks få avdragsfritak i 3 mnd i løpet av en 24 mnd periode. Avdragsfritak utover gis ikke med mindre det foreligger særskilte og midlertidige årsaker, som at man for eksempel har blitt permittert.\r\nNår du betaler ned på lånet, eller verdien på boligen din stiger, justerer vi renten ned automatisk uten at du trenger å minne oss på det.\r\n\r\nBulder bank:\r\n- gir ikke lån til aksjeleiligheter\r\n- gir ikke lån til selvstendig næringsdrivende\r\n- er en hel-digital bank som kun bruker en app",
+      "ageFrom": 18,
+      "ageTo": 100,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": true,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": "2026-12-03T00:03:14.399Z",
+      "bankCompany": {
+        "id": 281,
+        "fax": "",
+        "email": "kontakt@bulderbank.no",
+        "becomeCustomerURL": "https://www.bulder.no/bruke/bli-kunde/",
+        "changeBankURL": "https://security.bulder.no/STS/privat-web/Authentication?ReturnUrl=%2FSTS%2Fprivat-web%2FDefault.aspx%3Fwa%3Dwsignin1.0%26wtrealm%3Dhttps%253A%252F%252Fwww2.bulder.no%252Fkreditt%252F%26wctx%3Drm%253D0%2526id%253Dpassive%2526ru%253D%25252Fkreditt%25252Fapp%25252Fbolig%25252Fflytt%25253F_gl%25253D1%25252Atw00hs%25252A_ga%25252AMTEzMDI3NDIzNS4xNzcyNjE2NDc1%25252A_ga_QB5ZSJCNNV%25252AczE3NzM3NDc0MDYkbzYkZzEkdDE3NzM3NDc0NzgkajUwJGwwJGgw%26wct%3D2026-03-17T11%253A38%253A03Z%26wreply%3Dhttps%253A%252F%252Fwww2.bulder.no%252Fkreditt%252Fapp%252F",
+        "changeBankEmail": "kontakt@bulderbank.no",
+        "contactURL": "https://www.bulder.no/",
+        "haggleEmail": "kontakt@bulderbank.no",
+        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond.",
+        "depositGuaranteeSchema": "Vær oppmerksom på at du som kunde dermed er omfattet av Sparebanken Vest sin innskuddsgaranti opp til 2 millioner kroner for dine samlede innskudd i konseptet Bulder Bank og dine øvrige innskudd i Sparebanken Vest. ",
+        "smallLoansUrl": [],
+        "smallLoansDailyCheck": false,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://www.bulder.no/om-oss/priser/"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [
+          "https://www.bulder.no/om-oss/priser/"
+        ],
+        "creditcardDailyCheck": true,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [
+          "https://www.bulder.no/om-oss/priser/"
+        ],
+        "dailyBankingDailyCheck": true,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://www.bulder.no/om-oss/priser/"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "NationWide",
+        "marketRegionInfo": " Vi ønsker å dekke hele landet, likevel er det likevel enkelte områder som ikke dekkes.",
+        "marketRegionDeposits": "NationWide",
+        "marketRegionDepositsInfo": " Vi ønsker å dekke hele landet, likevel er det likevel enkelte områder som ikke dekkes.",
+        "bankHasOwnATM": false,
+        "plcRetriggerAt": "2026-08-11T10:58:31.274Z",
+        "company": {
+          "id": 281,
+          "deletedAt": null,
+          "modifiedAt": "2026-03-18T08:26:40.014Z",
+          "createdAt": "2025-10-14T11:13:33.835Z",
+          "slug": "bulder_(sparebanken_norge)",
+          "organizationNumber": "832554332",
+          "url": "https://www.bulder.no/",
+          "name": "Bulder (Sparebanken Norge)",
+          "addressId": 281,
+          "phone": "87 46 1000",
+          "modifiedBy": "Külli",
+          "leverandorId": null,
+          "activeFrom": null,
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": [
+            {
+              "code": "invalid_string",
+              "path": [
+                "bankCompany",
+                "becomeCustomerURL"
+              ],
+              "message": "Ugyldig URL",
+              "validation": "url"
+            },
+            {
+              "code": "invalid_string",
+              "path": [
+                "bankCompany",
+                "changeBankURL"
+              ],
+              "message": "Ugyldig URL",
+              "validation": "url"
+            },
+            {
+              "code": "invalid_string",
+              "path": [
+                "bankCompany",
+                "contactURL"
+              ],
+              "message": "Ugyldig URL",
+              "validation": "url"
+            }
+          ]
+        }
+      },
+      "productType": {
+        "id": 9,
+        "name": "Boliglån",
+        "category": "bank"
+      },
+      "type": "Mortgage",
+      "custodyFee": 0,
+      "marketArea": "NationWide",
+      "interestType": "Flytende",
+      "mortgageType": "standardlån",
+      "municipalities": [],
+      "establishmentFee": 0,
+      "provisionPerTerm": 0,
+      "interestOnLoanData": [
+        {
+          "minimumLoanAmount": 0,
+          "maximumLoanAmount": null,
+          "installmentFee": 0,
+          "stepdownMortgageLoan": false,
+          "nominalInterestRate": 5.54,
+          "nominalInterestRate1": null,
+          "nominalInterestRate2": null,
+          "nominalInterestRate3": null,
+          "minimumLoanToValueRatio1": null,
+          "maximumLoanToValueRatio1": null,
+          "minimumLoanToValueRatio2": null,
+          "maximumLoanToValueRatio2": null,
+          "minimumLoanToValueRatio3": null,
+          "maximumLoanToValueRatio3": null
+        }
+      ],
+      "interestCalculation": "etterskudd",
+      "provisionPerQuarter": 0,
+      "capitalizationPeriod": 1,
+      "establishmentFeeType": "gebyr i kr",
+      "maximumLoanToValueRatio": 75,
+      "installmentFreeRepayment": false,
+      "maxNumberOfYearsMaturity": 30,
+      "maxNumberOfYearsRepaymentFreePeriod": 0,
+      "establishmentFeeForLoan": 0
+    },
+    "effectiveInterestRateRaw": 5.682857744873204,
+    "effectiveInterestRate": 5.68,
+    "nominalInterestRate": 5.54,
+    "monthlyPaymentRaw": 18494,
+    "monthlyPayment": 18494,
+    "estimatedTotalPayment": 5548200,
+    "interval": {
+      "minimumLoanAmount": 0,
+      "maximumLoanAmount": null,
+      "installmentFee": 0,
+      "stepdownMortgageLoan": false,
+      "nominalInterestRate": 5.54,
+      "nominalInterestRate1": null,
+      "nominalInterestRate2": null,
+      "nominalInterestRate3": null,
+      "minimumLoanToValueRatio1": null,
+      "maximumLoanToValueRatio1": null,
+      "minimumLoanToValueRatio2": null,
+      "maximumLoanToValueRatio2": null,
+      "minimumLoanToValueRatio3": null,
+      "maximumLoanToValueRatio3": null
+    },
+    "interestRateChangedAt": "2026-12-01T23:00:00.000Z"
+  },
+  {
+    "id": 165942,
+    "firstVersionId": 50742,
+    "oldProductId": 3816583,
+    "name": "Boliglån innenfor 80 %",
+    "companyId": 281,
+    "companyName": "Bulder (Sparebanken Norge)",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-01T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 165942,
+      "bankCompanyId": 281,
+      "productTypeId": 9,
+      "name": "Boliglån innenfor 80 %",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-11-11T14:15:57.248Z",
+      "createdBy": "Pål",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-01T16:07:07.668Z",
+      "modifiedBy": "Pål",
+      "publishFrom": "2026-12-01T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "",
+      "ageFrom": 18,
+      "ageTo": 100,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": true,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": "2026-12-03T00:03:14.399Z",
+      "bankCompany": {
+        "id": 281,
+        "fax": "",
+        "email": "kontakt@bulderbank.no",
+        "becomeCustomerURL": "https://www.bulder.no/bruke/bli-kunde/",
+        "changeBankURL": "https://security.bulder.no/STS/privat-web/Authentication?ReturnUrl=%2FSTS%2Fprivat-web%2FDefault.aspx%3Fwa%3Dwsignin1.0%26wtrealm%3Dhttps%253A%252F%252Fwww2.bulder.no%252Fkreditt%252F%26wctx%3Drm%253D0%2526id%253Dpassive%2526ru%253D%25252Fkreditt%25252Fapp%25252Fbolig%25252Fflytt%25253F_gl%25253D1%25252Atw00hs%25252A_ga%25252AMTEzMDI3NDIzNS4xNzcyNjE2NDc1%25252A_ga_QB5ZSJCNNV%25252AczE3NzM3NDc0MDYkbzYkZzEkdDE3NzM3NDc0NzgkajUwJGwwJGgw%26wct%3D2026-03-17T11%253A38%253A03Z%26wreply%3Dhttps%253A%252F%252Fwww2.bulder.no%252Fkreditt%252Fapp%252F",
+        "changeBankEmail": "kontakt@bulderbank.no",
+        "contactURL": "https://www.bulder.no/",
+        "haggleEmail": "kontakt@bulderbank.no",
+        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond.",
+        "depositGuaranteeSchema": "Vær oppmerksom på at du som kunde dermed er omfattet av Sparebanken Vest sin innskuddsgaranti opp til 2 millioner kroner for dine samlede innskudd i konseptet Bulder Bank og dine øvrige innskudd i Sparebanken Vest. ",
+        "smallLoansUrl": [],
+        "smallLoansDailyCheck": false,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://www.bulder.no/om-oss/priser/"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [
+          "https://www.bulder.no/om-oss/priser/"
+        ],
+        "creditcardDailyCheck": true,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [
+          "https://www.bulder.no/om-oss/priser/"
+        ],
+        "dailyBankingDailyCheck": true,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://www.bulder.no/om-oss/priser/"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "NationWide",
+        "marketRegionInfo": " Vi ønsker å dekke hele landet, likevel er det likevel enkelte områder som ikke dekkes.",
+        "marketRegionDeposits": "NationWide",
+        "marketRegionDepositsInfo": " Vi ønsker å dekke hele landet, likevel er det likevel enkelte områder som ikke dekkes.",
+        "bankHasOwnATM": false,
+        "plcRetriggerAt": "2026-08-11T10:58:31.274Z",
+        "company": {
+          "id": 281,
+          "deletedAt": null,
+          "modifiedAt": "2026-03-18T08:26:40.014Z",
+          "createdAt": "2025-10-14T11:13:33.835Z",
+          "slug": "bulder_(sparebanken_norge)",
+          "organizationNumber": "832554332",
+          "url": "https://www.bulder.no/",
+          "name": "Bulder (Sparebanken Norge)",
+          "addressId": 281,
+          "phone": "87 46 1000",
+          "modifiedBy": "Külli",
+          "leverandorId": null,
+          "activeFrom": null,
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": [
+            {
+              "code": "invalid_string",
+              "path": [
+                "bankCompany",
+                "becomeCustomerURL"
+              ],
+              "message": "Ugyldig URL",
+              "validation": "url"
+            },
+            {
+              "code": "invalid_string",
+              "path": [
+                "bankCompany",
+                "changeBankURL"
+              ],
+              "message": "Ugyldig URL",
+              "validation": "url"
+            },
+            {
+              "code": "invalid_string",
+              "path": [
+                "bankCompany",
+                "contactURL"
+              ],
+              "message": "Ugyldig URL",
+              "validation": "url"
+            }
+          ]
+        }
+      },
+      "productType": {
+        "id": 9,
+        "name": "Boliglån",
+        "category": "bank"
+      },
+      "type": "Mortgage",
+      "custodyFee": 0,
+      "marketArea": "NationWide",
+      "interestType": "Flytende",
+      "mortgageType": "standardlån",
+      "municipalities": [],
+      "establishmentFee": 0,
+      "provisionPerTerm": 0,
+      "interestOnLoanData": [
+        {
+          "minimumLoanAmount": 0,
+          "maximumLoanAmount": null,
+          "installmentFee": 0,
+          "stepdownMortgageLoan": false,
+          "nominalInterestRate": 5.58,
+          "nominalInterestRate1": null,
+          "nominalInterestRate2": null,
+          "nominalInterestRate3": null,
+          "minimumLoanToValueRatio1": null,
+          "maximumLoanToValueRatio1": null,
+          "minimumLoanToValueRatio2": null,
+          "maximumLoanToValueRatio2": null,
+          "minimumLoanToValueRatio3": null,
+          "maximumLoanToValueRatio3": null
+        }
+      ],
+      "interestCalculation": "etterskudd",
+      "provisionPerQuarter": 0,
+      "capitalizationPeriod": 1,
+      "establishmentFeeType": "gebyr i kr",
+      "maximumLoanToValueRatio": 80,
+      "installmentFreeRepayment": false,
+      "maxNumberOfYearsMaturity": 30,
+      "maxNumberOfYearsRepaymentFreePeriod": 0,
+      "establishmentFeeForLoan": 0
+    },
+    "effectiveInterestRateRaw": 5.724943944159011,
+    "effectiveInterestRate": 5.72,
+    "nominalInterestRate": 5.58,
+    "monthlyPaymentRaw": 18566,
+    "monthlyPayment": 18566,
+    "estimatedTotalPayment": 5569800,
+    "interval": {
+      "minimumLoanAmount": 0,
+      "maximumLoanAmount": null,
+      "installmentFee": 0,
+      "stepdownMortgageLoan": false,
+      "nominalInterestRate": 5.58,
+      "nominalInterestRate1": null,
+      "nominalInterestRate2": null,
+      "nominalInterestRate3": null,
+      "minimumLoanToValueRatio1": null,
+      "maximumLoanToValueRatio1": null,
+      "minimumLoanToValueRatio2": null,
+      "maximumLoanToValueRatio2": null,
+      "minimumLoanToValueRatio3": null,
+      "maximumLoanToValueRatio3": null
+    },
+    "interestRateChangedAt": "2026-12-01T23:00:00.000Z"
+  },
+  {
+    "id": 165943,
+    "firstVersionId": 46070,
+    "oldProductId": 3512641,
+    "name": "Boliglån innenfor 85 %",
+    "companyId": 281,
+    "companyName": "Bulder (Sparebanken Norge)",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-01T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 165943,
+      "bankCompanyId": 281,
+      "productTypeId": 9,
+      "name": "Boliglån innenfor 85 %",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-11-11T14:16:20.146Z",
+      "createdBy": "Pål",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-01T16:07:19.850Z",
+      "modifiedBy": "Pål",
+      "publishFrom": "2026-12-01T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "Har du lån på mer enn 60% av verdien kan du maks få avdragsfritak i 3 mnd i løpet av en 24 mnd periode. Avdragsfritak utover gis ikke med mindre det foreligger særskilte og midlertidige årsaker, som at man for eksempel har blitt permittert.\r\nNår du betaler ned på lånet, eller verdien på boligen din stiger, justerer vi renten ned automatisk uten at du trenger å minne oss på det.\r\n\r\nBulder bank:\r\n- gir ikke lån til aksjeleiligheter\r\n- gir ikke lån til selvstendig næringsdrivende\r\n- er en hel-digital bank som kun bruker en app",
+      "ageFrom": 18,
+      "ageTo": 100,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": true,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": "2026-12-03T00:03:14.399Z",
+      "bankCompany": {
+        "id": 281,
+        "fax": "",
+        "email": "kontakt@bulderbank.no",
+        "becomeCustomerURL": "https://www.bulder.no/bruke/bli-kunde/",
+        "changeBankURL": "https://security.bulder.no/STS/privat-web/Authentication?ReturnUrl=%2FSTS%2Fprivat-web%2FDefault.aspx%3Fwa%3Dwsignin1.0%26wtrealm%3Dhttps%253A%252F%252Fwww2.bulder.no%252Fkreditt%252F%26wctx%3Drm%253D0%2526id%253Dpassive%2526ru%253D%25252Fkreditt%25252Fapp%25252Fbolig%25252Fflytt%25253F_gl%25253D1%25252Atw00hs%25252A_ga%25252AMTEzMDI3NDIzNS4xNzcyNjE2NDc1%25252A_ga_QB5ZSJCNNV%25252AczE3NzM3NDc0MDYkbzYkZzEkdDE3NzM3NDc0NzgkajUwJGwwJGgw%26wct%3D2026-03-17T11%253A38%253A03Z%26wreply%3Dhttps%253A%252F%252Fwww2.bulder.no%252Fkreditt%252Fapp%252F",
+        "changeBankEmail": "kontakt@bulderbank.no",
+        "contactURL": "https://www.bulder.no/",
+        "haggleEmail": "kontakt@bulderbank.no",
+        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond.",
+        "depositGuaranteeSchema": "Vær oppmerksom på at du som kunde dermed er omfattet av Sparebanken Vest sin innskuddsgaranti opp til 2 millioner kroner for dine samlede innskudd i konseptet Bulder Bank og dine øvrige innskudd i Sparebanken Vest. ",
+        "smallLoansUrl": [],
+        "smallLoansDailyCheck": false,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://www.bulder.no/om-oss/priser/"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [
+          "https://www.bulder.no/om-oss/priser/"
+        ],
+        "creditcardDailyCheck": true,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [
+          "https://www.bulder.no/om-oss/priser/"
+        ],
+        "dailyBankingDailyCheck": true,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://www.bulder.no/om-oss/priser/"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "NationWide",
+        "marketRegionInfo": " Vi ønsker å dekke hele landet, likevel er det likevel enkelte områder som ikke dekkes.",
+        "marketRegionDeposits": "NationWide",
+        "marketRegionDepositsInfo": " Vi ønsker å dekke hele landet, likevel er det likevel enkelte områder som ikke dekkes.",
+        "bankHasOwnATM": false,
+        "plcRetriggerAt": "2026-08-11T10:58:31.274Z",
+        "company": {
+          "id": 281,
+          "deletedAt": null,
+          "modifiedAt": "2026-03-18T08:26:40.014Z",
+          "createdAt": "2025-10-14T11:13:33.835Z",
+          "slug": "bulder_(sparebanken_norge)",
+          "organizationNumber": "832554332",
+          "url": "https://www.bulder.no/",
+          "name": "Bulder (Sparebanken Norge)",
+          "addressId": 281,
+          "phone": "87 46 1000",
+          "modifiedBy": "Külli",
+          "leverandorId": null,
+          "activeFrom": null,
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": [
+            {
+              "code": "invalid_string",
+              "path": [
+                "bankCompany",
+                "becomeCustomerURL"
+              ],
+              "message": "Ugyldig URL",
+              "validation": "url"
+            },
+            {
+              "code": "invalid_string",
+              "path": [
+                "bankCompany",
+                "changeBankURL"
+              ],
+              "message": "Ugyldig URL",
+              "validation": "url"
+            },
+            {
+              "code": "invalid_string",
+              "path": [
+                "bankCompany",
+                "contactURL"
+              ],
+              "message": "Ugyldig URL",
+              "validation": "url"
+            }
+          ]
+        }
+      },
+      "productType": {
+        "id": 9,
+        "name": "Boliglån",
+        "category": "bank"
+      },
+      "type": "Mortgage",
+      "custodyFee": 0,
+      "marketArea": "NationWide",
+      "interestType": "Flytende",
+      "mortgageType": "standardlån",
+      "municipalities": [],
+      "establishmentFee": 0,
+      "provisionPerTerm": 0,
+      "interestOnLoanData": [
+        {
+          "minimumLoanAmount": 0,
+          "maximumLoanAmount": null,
+          "installmentFee": 0,
+          "stepdownMortgageLoan": false,
+          "nominalInterestRate": 5.58,
+          "nominalInterestRate1": null,
+          "nominalInterestRate2": null,
+          "nominalInterestRate3": null,
+          "minimumLoanToValueRatio1": null,
+          "maximumLoanToValueRatio1": null,
+          "minimumLoanToValueRatio2": null,
+          "maximumLoanToValueRatio2": null,
+          "minimumLoanToValueRatio3": null,
+          "maximumLoanToValueRatio3": null
+        }
+      ],
+      "interestCalculation": "etterskudd",
+      "provisionPerQuarter": 0,
+      "capitalizationPeriod": 1,
+      "establishmentFeeType": "gebyr i kr",
+      "maximumLoanToValueRatio": 85,
+      "installmentFreeRepayment": false,
+      "maxNumberOfYearsMaturity": 30,
+      "maxNumberOfYearsRepaymentFreePeriod": 0,
+      "establishmentFeeForLoan": 0
+    },
+    "effectiveInterestRateRaw": 5.724943944159011,
+    "effectiveInterestRate": 5.72,
+    "nominalInterestRate": 5.58,
+    "monthlyPaymentRaw": 18566,
+    "monthlyPayment": 18566,
+    "estimatedTotalPayment": 5569800,
+    "interval": {
+      "minimumLoanAmount": 0,
+      "maximumLoanAmount": null,
+      "installmentFee": 0,
+      "stepdownMortgageLoan": false,
+      "nominalInterestRate": 5.58,
+      "nominalInterestRate1": null,
+      "nominalInterestRate2": null,
+      "nominalInterestRate3": null,
+      "minimumLoanToValueRatio1": null,
+      "maximumLoanToValueRatio1": null,
+      "minimumLoanToValueRatio2": null,
+      "maximumLoanToValueRatio2": null,
+      "minimumLoanToValueRatio3": null,
+      "maximumLoanToValueRatio3": null
+    },
+    "interestRateChangedAt": "2026-12-01T23:00:00.000Z"
+  },
+  {
+    "id": 165944,
+    "firstVersionId": 51982,
+    "oldProductId": 3863266,
+    "name": "Boliglån innenfor 90 %",
+    "companyId": 281,
+    "companyName": "Bulder (Sparebanken Norge)",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-01T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 165944,
+      "bankCompanyId": 281,
+      "productTypeId": 9,
+      "name": "Boliglån innenfor 90 %",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-11-11T14:16:49.625Z",
+      "createdBy": "Pål",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-01T16:07:30.509Z",
+      "modifiedBy": "Pål",
+      "publishFrom": "2026-12-01T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "Har du lån på mer enn 60% av verdien kan du maks få avdragsfritak i 3 mnd i løpet av en 24 mnd periode. Avdragsfritak utover gis ikke med mindre det foreligger særskilte og midlertidige årsaker, som at man for eksempel har blitt permittert.\r\nNår du betaler ned på lånet, eller verdien på boligen din stiger, justerer vi renten ned automatisk uten at du trenger å minne oss på det.\r\n\r\nBulder bank:\r\n- gir ikke lån til aksjeleiligheter\r\n- gir ikke lån til selvstendig næringsdrivende\r\n- er en hel-digital bank som kun bruker en app",
+      "ageFrom": 18,
+      "ageTo": 100,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": true,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": "2026-12-03T00:03:14.399Z",
+      "bankCompany": {
+        "id": 281,
+        "fax": "",
+        "email": "kontakt@bulderbank.no",
+        "becomeCustomerURL": "https://www.bulder.no/bruke/bli-kunde/",
+        "changeBankURL": "https://security.bulder.no/STS/privat-web/Authentication?ReturnUrl=%2FSTS%2Fprivat-web%2FDefault.aspx%3Fwa%3Dwsignin1.0%26wtrealm%3Dhttps%253A%252F%252Fwww2.bulder.no%252Fkreditt%252F%26wctx%3Drm%253D0%2526id%253Dpassive%2526ru%253D%25252Fkreditt%25252Fapp%25252Fbolig%25252Fflytt%25253F_gl%25253D1%25252Atw00hs%25252A_ga%25252AMTEzMDI3NDIzNS4xNzcyNjE2NDc1%25252A_ga_QB5ZSJCNNV%25252AczE3NzM3NDc0MDYkbzYkZzEkdDE3NzM3NDc0NzgkajUwJGwwJGgw%26wct%3D2026-03-17T11%253A38%253A03Z%26wreply%3Dhttps%253A%252F%252Fwww2.bulder.no%252Fkreditt%252Fapp%252F",
+        "changeBankEmail": "kontakt@bulderbank.no",
+        "contactURL": "https://www.bulder.no/",
+        "haggleEmail": "kontakt@bulderbank.no",
+        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond.",
+        "depositGuaranteeSchema": "Vær oppmerksom på at du som kunde dermed er omfattet av Sparebanken Vest sin innskuddsgaranti opp til 2 millioner kroner for dine samlede innskudd i konseptet Bulder Bank og dine øvrige innskudd i Sparebanken Vest. ",
+        "smallLoansUrl": [],
+        "smallLoansDailyCheck": false,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://www.bulder.no/om-oss/priser/"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [
+          "https://www.bulder.no/om-oss/priser/"
+        ],
+        "creditcardDailyCheck": true,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [
+          "https://www.bulder.no/om-oss/priser/"
+        ],
+        "dailyBankingDailyCheck": true,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://www.bulder.no/om-oss/priser/"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "NationWide",
+        "marketRegionInfo": " Vi ønsker å dekke hele landet, likevel er det likevel enkelte områder som ikke dekkes.",
+        "marketRegionDeposits": "NationWide",
+        "marketRegionDepositsInfo": " Vi ønsker å dekke hele landet, likevel er det likevel enkelte områder som ikke dekkes.",
+        "bankHasOwnATM": false,
+        "plcRetriggerAt": "2026-08-11T10:58:31.274Z",
+        "company": {
+          "id": 281,
+          "deletedAt": null,
+          "modifiedAt": "2026-03-18T08:26:40.014Z",
+          "createdAt": "2025-10-14T11:13:33.835Z",
+          "slug": "bulder_(sparebanken_norge)",
+          "organizationNumber": "832554332",
+          "url": "https://www.bulder.no/",
+          "name": "Bulder (Sparebanken Norge)",
+          "addressId": 281,
+          "phone": "87 46 1000",
+          "modifiedBy": "Külli",
+          "leverandorId": null,
+          "activeFrom": null,
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": [
+            {
+              "code": "invalid_string",
+              "path": [
+                "bankCompany",
+                "becomeCustomerURL"
+              ],
+              "message": "Ugyldig URL",
+              "validation": "url"
+            },
+            {
+              "code": "invalid_string",
+              "path": [
+                "bankCompany",
+                "changeBankURL"
+              ],
+              "message": "Ugyldig URL",
+              "validation": "url"
+            },
+            {
+              "code": "invalid_string",
+              "path": [
+                "bankCompany",
+                "contactURL"
+              ],
+              "message": "Ugyldig URL",
+              "validation": "url"
+            }
+          ]
+        }
+      },
+      "productType": {
+        "id": 9,
+        "name": "Boliglån",
+        "category": "bank"
+      },
+      "type": "Mortgage",
+      "custodyFee": 0,
+      "marketArea": "NationWide",
+      "interestType": "Flytende",
+      "mortgageType": "standardlån",
+      "municipalities": [],
+      "establishmentFee": 0,
+      "provisionPerTerm": 0,
+      "interestOnLoanData": [
+        {
+          "minimumLoanAmount": 0,
+          "maximumLoanAmount": null,
+          "installmentFee": 0,
+          "stepdownMortgageLoan": false,
+          "nominalInterestRate": 5.58,
+          "nominalInterestRate1": null,
+          "nominalInterestRate2": null,
+          "nominalInterestRate3": null,
+          "minimumLoanToValueRatio1": null,
+          "maximumLoanToValueRatio1": null,
+          "minimumLoanToValueRatio2": null,
+          "maximumLoanToValueRatio2": null,
+          "minimumLoanToValueRatio3": null,
+          "maximumLoanToValueRatio3": null
+        }
+      ],
+      "interestCalculation": "etterskudd",
+      "provisionPerQuarter": 0,
+      "capitalizationPeriod": 1,
+      "establishmentFeeType": "gebyr i kr",
+      "maximumLoanToValueRatio": 90,
+      "installmentFreeRepayment": false,
+      "maxNumberOfYearsMaturity": 30,
+      "maxNumberOfYearsRepaymentFreePeriod": 0,
+      "establishmentFeeForLoan": 0
+    },
+    "effectiveInterestRateRaw": 5.724943944159011,
+    "effectiveInterestRate": 5.72,
+    "nominalInterestRate": 5.58,
+    "monthlyPaymentRaw": 18566,
+    "monthlyPayment": 18566,
+    "estimatedTotalPayment": 5569800,
+    "interval": {
+      "minimumLoanAmount": 0,
+      "maximumLoanAmount": null,
+      "installmentFee": 0,
+      "stepdownMortgageLoan": false,
+      "nominalInterestRate": 5.58,
+      "nominalInterestRate1": null,
+      "nominalInterestRate2": null,
+      "nominalInterestRate3": null,
+      "minimumLoanToValueRatio1": null,
+      "maximumLoanToValueRatio1": null,
+      "minimumLoanToValueRatio2": null,
+      "maximumLoanToValueRatio2": null,
+      "minimumLoanToValueRatio3": null,
+      "maximumLoanToValueRatio3": null
+    },
+    "interestRateChangedAt": "2026-12-01T23:00:00.000Z"
+  },
+  {
     "id": 165994,
     "firstVersionId": 40217,
     "oldProductId": 646412,
@@ -25418,7 +25136,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:07:32.526Z",
+      "plcLastCheckedAt": "2026-12-02T17:17:28.684Z",
       "bankCompany": {
         "id": 306,
         "fax": "22484050",
@@ -26252,7 +25970,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:15:38.075Z",
+      "plcLastCheckedAt": "2026-12-02T17:25:53.863Z",
       "bankCompany": {
         "id": 280,
         "fax": "32023901",
@@ -26433,7 +26151,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:04:46.005Z",
+      "plcLastCheckedAt": "2026-12-02T17:16:17.337Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -26655,7 +26373,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:04:46.005Z",
+      "plcLastCheckedAt": "2026-12-02T17:16:17.337Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -26855,7 +26573,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:05:49.484Z",
+      "plcLastCheckedAt": "2026-12-02T17:16:50.910Z",
       "bankCompany": {
         "id": 150,
         "fax": "57829701",
@@ -27034,7 +26752,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:05:49.484Z",
+      "plcLastCheckedAt": "2026-12-02T17:16:50.910Z",
       "bankCompany": {
         "id": 150,
         "fax": "57829701",
@@ -27213,7 +26931,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:23:08.558Z",
+      "plcLastCheckedAt": "2026-12-02T17:28:57.592Z",
       "bankCompany": {
         "id": 194,
         "fax": "32113301",
@@ -27424,7 +27142,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:23:08.558Z",
+      "plcLastCheckedAt": "2026-12-02T17:28:57.592Z",
       "bankCompany": {
         "id": 194,
         "fax": "32113301",
@@ -27588,5 +27306,685 @@
       "maximumLoanToValueRatio3": null
     },
     "interestRateChangedAt": "2026-11-30T23:00:00.000Z"
+  },
+  {
+    "id": 166997,
+    "firstVersionId": 45075,
+    "oldProductId": 3562081,
+    "name": "Boliglån innenfor 75% ",
+    "companyId": 187,
+    "companyName": "Oppdalsbanken",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-01T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 166997,
+      "bankCompanyId": 187,
+      "productTypeId": 9,
+      "name": "Boliglån innenfor 75% ",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": true,
+      "isCurrentVersion": true,
+      "createdAt": "2026-12-02T08:25:11.987Z",
+      "createdBy": "Roger",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-02T14:05:55.042Z",
+      "modifiedBy": "Roger",
+      "publishFrom": "2026-12-01T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "",
+      "ageFrom": 18,
+      "ageTo": 100,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": true,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": null,
+      "bankCompany": {
+        "id": 187,
+        "fax": "72404000",
+        "email": "post@oppdalsbanken.no",
+        "becomeCustomerURL": null,
+        "changeBankURL": null,
+        "changeBankEmail": "post@oppdalsbanken.no",
+        "contactURL": null,
+        "haggleEmail": "post@oppdalsbanken.no",
+        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
+        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
+        "smallLoansUrl": [],
+        "smallLoansDailyCheck": false,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://oppdalsbanken.no/priser"
+        ],
+        "mortgageDailyCheck": false,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [],
+        "creditcardDailyCheck": false,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [
+          "https://oppdalsbanken.no/priser"
+        ],
+        "dailyBankingDailyCheck": false,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://oppdalsbanken.no/priser",
+          "https://www.oppdalsbanken.no/dagligbank/fastrentekonto"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "NationWide",
+        "marketRegionInfo": "Vi skal være det naturlige bankvalget for alle i Oppdal og vi skal være en viktig bidragsyter og medspiller for å utvikle bygda videre.\r\n            ",
+        "marketRegionDeposits": "NationWide",
+        "marketRegionDepositsInfo": "Vi skal være det naturlige bankvalget for alle i Oppdal og vi skal være en viktig bidragsyter og medspiller for å utvikle bygda videre.\r\n            ",
+        "bankHasOwnATM": false,
+        "plcRetriggerAt": null,
+        "company": {
+          "id": 187,
+          "deletedAt": null,
+          "modifiedAt": null,
+          "createdAt": "2025-10-14T11:13:33.388Z",
+          "slug": "Oppdalsbanken",
+          "organizationNumber": "937901569",
+          "url": "https://oppdalsbanken.no/",
+          "name": "Oppdalsbanken",
+          "addressId": 187,
+          "phone": "72404040",
+          "modifiedBy": null,
+          "leverandorId": 355,
+          "activeFrom": null,
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": false,
+          "validationErrors": [
+            {
+              "code": "invalid_union",
+              "path": [
+                "bankCompany"
+              ],
+              "message": "Invalid input",
+              "unionErrors": [
+                {
+                  "name": "ZodError",
+                  "issues": [
+                    {
+                      "code": "invalid_literal",
+                      "path": [
+                        "bankCompany"
+                      ],
+                      "message": "Invalid literal value, expected false",
+                      "expected": false,
+                      "received": {
+                        "id": 187,
+                        "fax": "72404000",
+                        "email": "post@oppdalsbanken.no",
+                        "haggleEmail": "post@oppdalsbanken.no",
+                        "mortgageUrl": [
+                          "https://oppdalsbanken.no/priser"
+                        ],
+                        "bankHasOwnATM": false,
+                        "creditcardUrl": [],
+                        "smallLoansUrl": [],
+                        "plcRetriggerAt": null,
+                        "changeBankEmail": "post@oppdalsbanken.no",
+                        "dailyBankingUrl": [
+                          "https://oppdalsbanken.no/priser"
+                        ],
+                        "marketRegionInfo": "Vi skal være det naturlige bankvalget for alle i Oppdal og vi skal være en viktig bidragsyter og medspiller for å utvikle bygda videre.\r\n            ",
+                        "marketRegionLoans": "NationWide",
+                        "savingsAccountUrl": [
+                          "https://oppdalsbanken.no/priser",
+                          "https://www.oppdalsbanken.no/dagligbank/fastrentekonto"
+                        ],
+                        "mortgageDailyCheck": false,
+                        "mortgageDynamicPage": false,
+                        "creditcardDailyCheck": false,
+                        "marketRegionDeposits": "NationWide",
+                        "smallLoansDailyCheck": false,
+                        "creditcardDynamicPage": false,
+                        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
+                        "smallLoansDynamicPage": false,
+                        "dailyBankingDailyCheck": false,
+                        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
+                        "dailyBankingDynamicPage": false,
+                        "marketRegionDepositsInfo": "Vi skal være det naturlige bankvalget for alle i Oppdal og vi skal være en viktig bidragsyter og medspiller for å utvikle bygda videre.\r\n            ",
+                        "savingsAccountDailyCheck": true,
+                        "savingsAccountDynamicPage": false
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "ZodError",
+                  "issues": [
+                    {
+                      "code": "invalid_type",
+                      "path": [
+                        "bankCompany",
+                        "becomeCustomerURL"
+                      ],
+                      "message": "Bli kunde URL er påkrevd",
+                      "expected": "string",
+                      "received": "undefined"
+                    },
+                    {
+                      "code": "invalid_type",
+                      "path": [
+                        "bankCompany",
+                        "changeBankURL"
+                      ],
+                      "message": "Bytte bank URL er påkrevd",
+                      "expected": "string",
+                      "received": "undefined"
+                    },
+                    {
+                      "code": "invalid_type",
+                      "path": [
+                        "bankCompany",
+                        "contactURL"
+                      ],
+                      "message": "Kontakt URL er påkrevd",
+                      "expected": "string",
+                      "received": "undefined"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "productType": {
+        "id": 9,
+        "name": "Boliglån",
+        "category": "bank"
+      },
+      "type": "Mortgage",
+      "custodyFee": 1200,
+      "marketArea": "NationWide",
+      "interestType": "Flytende",
+      "mortgageType": "standardlån",
+      "municipalities": [],
+      "establishmentFee": 2800,
+      "provisionPerTerm": 0,
+      "interestOnLoanData": [
+        {
+          "minimumLoanAmount": 0,
+          "maximumLoanAmount": 1999999,
+          "installmentFee": 65,
+          "stepdownMortgageLoan": false,
+          "nominalInterestRate": 6.25,
+          "nominalInterestRate1": null,
+          "nominalInterestRate2": null,
+          "nominalInterestRate3": null,
+          "minimumLoanToValueRatio1": null,
+          "maximumLoanToValueRatio1": null,
+          "minimumLoanToValueRatio2": null,
+          "maximumLoanToValueRatio2": null,
+          "minimumLoanToValueRatio3": null,
+          "maximumLoanToValueRatio3": null
+        },
+        {
+          "minimumLoanAmount": 2000000,
+          "maximumLoanAmount": null,
+          "installmentFee": 65,
+          "stepdownMortgageLoan": false,
+          "nominalInterestRate": 6.05,
+          "nominalInterestRate1": null,
+          "nominalInterestRate2": null,
+          "nominalInterestRate3": null,
+          "minimumLoanToValueRatio1": null,
+          "maximumLoanToValueRatio1": null,
+          "minimumLoanToValueRatio2": null,
+          "maximumLoanToValueRatio2": null,
+          "minimumLoanToValueRatio3": null,
+          "maximumLoanToValueRatio3": null
+        }
+      ],
+      "interestCalculation": "etterskudd",
+      "provisionPerQuarter": 0,
+      "capitalizationPeriod": 1,
+      "establishmentFeeType": "gebyr i kr",
+      "maximumLoanToValueRatio": 75,
+      "installmentFreeRepayment": true,
+      "maxNumberOfYearsMaturity": 30,
+      "maxNumberOfYearsRepaymentFreePeriod": 5,
+      "establishmentFeeForLoan": 2800
+    },
+    "effectiveInterestRateRaw": 6.272834073047928,
+    "effectiveInterestRate": 6.27,
+    "nominalInterestRate": 6.05,
+    "monthlyPaymentRaw": 19512,
+    "monthlyPayment": 19512,
+    "estimatedTotalPayment": 5853600,
+    "interval": {
+      "minimumLoanAmount": 2000000,
+      "maximumLoanAmount": null,
+      "installmentFee": 65,
+      "stepdownMortgageLoan": false,
+      "nominalInterestRate": 6.05,
+      "nominalInterestRate1": null,
+      "nominalInterestRate2": null,
+      "nominalInterestRate3": null,
+      "minimumLoanToValueRatio1": null,
+      "maximumLoanToValueRatio1": null,
+      "minimumLoanToValueRatio2": null,
+      "maximumLoanToValueRatio2": null,
+      "minimumLoanToValueRatio3": null,
+      "maximumLoanToValueRatio3": null
+    },
+    "interestRateChangedAt": "2026-12-01T23:00:00.000Z"
+  },
+  {
+    "id": 167015,
+    "firstVersionId": 167015,
+    "oldProductId": null,
+    "name": "Boliglån 90%",
+    "companyId": 202,
+    "companyName": "Stadsbygd Sparebank",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-01T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 167015,
+      "bankCompanyId": 202,
+      "productTypeId": 9,
+      "name": "Boliglån 90%",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": true,
+      "isCurrentVersion": true,
+      "createdAt": "2026-12-02T09:48:17.310Z",
+      "createdBy": "Egil",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-02T14:15:32.432Z",
+      "modifiedBy": "Egil",
+      "publishFrom": "2026-12-01T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "Oppgitte renter forutsetter lån i DnB NOR Boligkreditt AS. Etableringsgebyret inkluderer \n               kr 750 i rabatt ved søknad via postbanken.no. Dersom søknaden er spesielt arbeidskrevende \n               kan etableringsgebyret unntaksvis økes til kr 5000.",
+      "ageFrom": 18,
+      "ageTo": 100,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": null,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": "2026-12-02T17:14:30.562Z",
+      "bankCompany": {
+        "id": 202,
+        "fax": "73855001",
+        "email": "post@stbank.no",
+        "becomeCustomerURL": "",
+        "changeBankURL": "",
+        "changeBankEmail": "post@stbank.no",
+        "contactURL": "",
+        "haggleEmail": "post@stbank.no",
+        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
+        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
+        "smallLoansUrl": [
+          "https://www.stbank.no/om_oss/om_banken/prisliste"
+        ],
+        "smallLoansDailyCheck": true,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://www.stbank.no/om_oss/om_banken/prisliste"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [
+          "https://www.stbank.no/om_oss/om_banken/prisliste"
+        ],
+        "creditcardDailyCheck": true,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [
+          "https://www.stbank.no/om_oss/om_banken/prisliste"
+        ],
+        "dailyBankingDailyCheck": true,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://www.stbank.no/om_oss/om_banken/prisliste"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "Local",
+        "marketRegionInfo": "Stadsbygd Sparebank har vært lokalbanken i Stadsbygd siden etableringen i 1892. Nå er vi lokalbank også for hele Rissa og Leksvik kommune.I tillegg til dette har vi en stor kundemasse også utenfor disse 2 kommunene, særlig i Trondheimsregionen.",
+        "marketRegionDeposits": "NationWide",
+        "marketRegionDepositsInfo": "Stadsbygd Sparebank har vært lokalbanken i Stadsbygd siden etableringen i 1892. Nå er vi lokalbank også for hele Rissa og Leksvik kommune.I tillegg til dette har vi en stor kundemasse også utenfor disse 2 kommunene, særlig i Trondheimsregionen.",
+        "bankHasOwnATM": false,
+        "plcRetriggerAt": null,
+        "company": {
+          "id": 202,
+          "deletedAt": null,
+          "modifiedAt": null,
+          "createdAt": "2025-10-14T11:13:33.462Z",
+          "slug": "Stadsbygd Sparebank",
+          "organizationNumber": "937902352",
+          "url": "https://www.stbank.no",
+          "name": "Stadsbygd Sparebank",
+          "addressId": 202,
+          "phone": "73855000",
+          "modifiedBy": null,
+          "leverandorId": 274,
+          "activeFrom": null,
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": false,
+          "validationErrors": [
+            {
+              "code": "invalid_string",
+              "path": [
+                "bankCompany",
+                "becomeCustomerURL"
+              ],
+              "message": "Ugyldig URL",
+              "validation": "url"
+            },
+            {
+              "code": "invalid_string",
+              "path": [
+                "bankCompany",
+                "becomeCustomerURL"
+              ],
+              "message": "Ugyldig URL",
+              "validation": "regex"
+            },
+            {
+              "code": "invalid_string",
+              "path": [
+                "bankCompany",
+                "changeBankURL"
+              ],
+              "message": "Ugyldig URL",
+              "validation": "url"
+            },
+            {
+              "code": "invalid_string",
+              "path": [
+                "bankCompany",
+                "changeBankURL"
+              ],
+              "message": "Ugyldig URL",
+              "validation": "regex"
+            },
+            {
+              "code": "invalid_string",
+              "path": [
+                "bankCompany",
+                "contactURL"
+              ],
+              "message": "Ugyldig URL",
+              "validation": "url"
+            },
+            {
+              "code": "invalid_string",
+              "path": [
+                "bankCompany",
+                "contactURL"
+              ],
+              "message": "Ugyldig URL",
+              "validation": "regex"
+            }
+          ]
+        }
+      },
+      "productType": {
+        "id": 9,
+        "name": "Boliglån",
+        "category": "bank"
+      },
+      "type": "Mortgage",
+      "custodyFee": 1000,
+      "marketArea": "NationWide",
+      "interestType": "Flytende",
+      "mortgageType": "standardlån",
+      "municipalities": [],
+      "provisionPerTerm": 0,
+      "interestOnLoanData": [
+        {
+          "minimumLoanAmount": 1000000,
+          "maximumLoanAmount": null,
+          "installmentFee": 65,
+          "stepdownMortgageLoan": false,
+          "nominalInterestRate": 5.99,
+          "nominalInterestRate1": null,
+          "nominalInterestRate2": null,
+          "nominalInterestRate3": null,
+          "minimumLoanToValueRatio1": null,
+          "maximumLoanToValueRatio1": null,
+          "minimumLoanToValueRatio2": null,
+          "maximumLoanToValueRatio2": null,
+          "minimumLoanToValueRatio3": null,
+          "maximumLoanToValueRatio3": null
+        }
+      ],
+      "interestCalculation": "etterskudd",
+      "provisionPerQuarter": 0,
+      "capitalizationPeriod": 1,
+      "establishmentFeeType": "gebyr i prosent med min og maks",
+      "establishmentFeeMaximum": 10000,
+      "establishmentFeeMinimum": 1500,
+      "maximumLoanToValueRatio": 90,
+      "installmentFreeRepayment": true,
+      "maxNumberOfYearsMaturity": 30,
+      "establishmentFeePercentage": 0,
+      "maxNumberOfYearsRepaymentFreePeriod": 10,
+      "establishmentFeeForLoan": 1500
+    },
+    "effectiveInterestRateRaw": 6.203911264630135,
+    "effectiveInterestRate": 6.2,
+    "nominalInterestRate": 5.99,
+    "monthlyPaymentRaw": 19392,
+    "monthlyPayment": 19392,
+    "estimatedTotalPayment": 5817600,
+    "interval": {
+      "minimumLoanAmount": 1000000,
+      "maximumLoanAmount": null,
+      "installmentFee": 65,
+      "stepdownMortgageLoan": false,
+      "nominalInterestRate": 5.99,
+      "nominalInterestRate1": null,
+      "nominalInterestRate2": null,
+      "nominalInterestRate3": null,
+      "minimumLoanToValueRatio1": null,
+      "maximumLoanToValueRatio1": null,
+      "minimumLoanToValueRatio2": null,
+      "maximumLoanToValueRatio2": null,
+      "minimumLoanToValueRatio3": null,
+      "maximumLoanToValueRatio3": null
+    },
+    "interestRateChangedAt": "2026-12-01T23:00:00.000Z"
+  },
+  {
+    "id": 167023,
+    "firstVersionId": 167023,
+    "oldProductId": null,
+    "name": "Boliglån 75 % ",
+    "companyId": 334,
+    "companyName": "Heder Bank ASA",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-01T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 167023,
+      "bankCompanyId": 334,
+      "productTypeId": 9,
+      "name": "Boliglån 75 % ",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-12-02T11:28:49.369Z",
+      "createdBy": "Cathrine",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-02T14:22:04.136Z",
+      "modifiedBy": "Cathrine",
+      "publishFrom": "2026-12-01T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "Oppgitte renter forutsetter lån i DnB NOR Boligkreditt AS. Etableringsgebyret inkluderer \n               kr 750 i rabatt ved søknad via postbanken.no. Dersom søknaden er spesielt arbeidskrevende \n               kan etableringsgebyret unntaksvis økes til kr 5000.",
+      "ageFrom": 18,
+      "ageTo": 80,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": null,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": "2026-12-02T17:10:56.482Z",
+      "bankCompany": {
+        "id": 334,
+        "fax": "",
+        "email": "kundeservice@hederbank.no",
+        "becomeCustomerURL": "https://hederbank.no?utm_source=finansportalen",
+        "changeBankURL": "https://hederbank.no?utm_source=finansportalen",
+        "changeBankEmail": "kundeservice@hederbank.no",
+        "contactURL": "http://hederbank.no/kontakt?utm_source=finansportalen",
+        "haggleEmail": "kundeservice@hederbank.no",
+        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
+        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
+        "smallLoansUrl": [],
+        "smallLoansDailyCheck": false,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://hederbank.no/priser"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [],
+        "creditcardDailyCheck": false,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [],
+        "dailyBankingDailyCheck": false,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://hederbank.no/priser"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "NationWide",
+        "marketRegionInfo": "Heder Bank ASA er en ren nettbank. Vi tilbyr lån og sparekonto som passer for folk flest, og vil etter hvert tilby det meste du forventer fra banken din.",
+        "marketRegionDeposits": "NationWide",
+        "marketRegionDepositsInfo": "Heder Bank ASA er en ren nettbank. Vi tilbyr lån og sparekonto som passer for folk flest, og vil etter hvert tilby det meste du forventer fra banken din.",
+        "bankHasOwnATM": false,
+        "plcRetriggerAt": null,
+        "company": {
+          "id": 334,
+          "deletedAt": null,
+          "modifiedAt": "2026-09-07T08:57:02.630Z",
+          "createdAt": "2025-10-14T11:13:34.094Z",
+          "slug": "heder_bank_asa",
+          "organizationNumber": "916012683",
+          "url": "https://hederbank.no/",
+          "name": "Heder Bank ASA",
+          "addressId": 334,
+          "phone": "22719717",
+          "modifiedBy": "Külli",
+          "leverandorId": null,
+          "activeFrom": null,
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": null
+        }
+      },
+      "productType": {
+        "id": 9,
+        "name": "Boliglån",
+        "category": "bank"
+      },
+      "type": "Mortgage",
+      "custodyFee": 0,
+      "marketArea": "NationWide",
+      "interestType": "Flytende",
+      "mortgageType": "standardlån",
+      "municipalities": [],
+      "establishmentFee": 0,
+      "provisionPerTerm": 0,
+      "interestOnLoanData": [
+        {
+          "minimumLoanAmount": 100000,
+          "maximumLoanAmount": 15000000,
+          "installmentFee": 0,
+          "stepdownMortgageLoan": false,
+          "nominalInterestRate": 5.57,
+          "nominalInterestRate1": null,
+          "nominalInterestRate2": null,
+          "nominalInterestRate3": null,
+          "minimumLoanToValueRatio1": null,
+          "maximumLoanToValueRatio1": null,
+          "minimumLoanToValueRatio2": null,
+          "maximumLoanToValueRatio2": null,
+          "minimumLoanToValueRatio3": null,
+          "maximumLoanToValueRatio3": null
+        }
+      ],
+      "interestCalculation": "etterskudd",
+      "provisionPerQuarter": 0,
+      "capitalizationPeriod": 1,
+      "establishmentFeeType": "gebyr i kr",
+      "maximumLoanToValueRatio": 75,
+      "installmentFreeRepayment": false,
+      "maxNumberOfYearsMaturity": 30,
+      "establishmentFeeForLoan": 0
+    },
+    "effectiveInterestRateRaw": 5.714421168327921,
+    "effectiveInterestRate": 5.71,
+    "nominalInterestRate": 5.57,
+    "monthlyPaymentRaw": 18548,
+    "monthlyPayment": 18548,
+    "estimatedTotalPayment": 5564400,
+    "interval": {
+      "minimumLoanAmount": 100000,
+      "maximumLoanAmount": 15000000,
+      "installmentFee": 0,
+      "stepdownMortgageLoan": false,
+      "nominalInterestRate": 5.57,
+      "nominalInterestRate1": null,
+      "nominalInterestRate2": null,
+      "nominalInterestRate3": null,
+      "minimumLoanToValueRatio1": null,
+      "maximumLoanToValueRatio1": null,
+      "minimumLoanToValueRatio2": null,
+      "maximumLoanToValueRatio2": null,
+      "minimumLoanToValueRatio3": null,
+      "maximumLoanToValueRatio3": null
+    },
+    "interestRateChangedAt": "2026-12-01T23:00:00.000Z"
   }
 ]
