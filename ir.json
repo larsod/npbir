@@ -188,7 +188,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:31:35.216Z",
+      "plcLastCheckedAt": "2026-12-03T17:02:31.800Z",
       "bankCompany": {
         "id": 140,
         "fax": "55919910",
@@ -332,7 +332,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:30:57.115Z",
+      "plcLastCheckedAt": "2026-12-03T17:31:42.821Z",
       "bankCompany": {
         "id": 137,
         "fax": "",
@@ -1455,7 +1455,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:14:35.974Z",
+      "plcLastCheckedAt": "2026-12-03T17:16:18.360Z",
       "bankCompany": {
         "id": 209,
         "fax": "",
@@ -2389,7 +2389,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:14:30.562Z",
+      "plcLastCheckedAt": "2026-12-03T17:16:04.389Z",
       "bankCompany": {
         "id": 202,
         "fax": "73855001",
@@ -2737,7 +2737,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:04:26.356Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:12.322Z",
       "bankCompany": {
         "id": 272,
         "fax": "",
@@ -3257,7 +3257,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:13:52.553Z",
+      "plcLastCheckedAt": "2026-12-03T18:22:13.383Z",
       "bankCompany": {
         "id": 291,
         "fax": "62 53 46 75",
@@ -3304,7 +3304,7 @@
         "marketRegionDeposits": "NationWide",
         "marketRegionDepositsInfo": "Gir tilbud til hele landet.",
         "bankHasOwnATM": false,
-        "plcRetriggerAt": null,
+        "plcRetriggerAt": "2026-12-03T18:16:37.870Z",
         "company": {
           "id": 291,
           "deletedAt": null,
@@ -3401,7 +3401,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:02:21.075Z",
+      "plcLastCheckedAt": "2026-12-03T17:09:26.545Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -3565,7 +3565,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:02:21.075Z",
+      "plcLastCheckedAt": "2026-12-03T17:09:26.545Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -3731,7 +3731,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:29:27.816Z",
+      "plcLastCheckedAt": "2026-12-03T17:28:24.773Z",
       "bankCompany": {
         "id": 80,
         "fax": "",
@@ -3898,7 +3898,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:29:27.816Z",
+      "plcLastCheckedAt": "2026-12-03T17:28:24.773Z",
       "bankCompany": {
         "id": 80,
         "fax": "",
@@ -5249,7 +5249,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:03:42.599Z",
+      "plcLastCheckedAt": "2026-12-03T17:10:46.696Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -5561,7 +5561,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:04:26.356Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:12.322Z",
       "bankCompany": {
         "id": 272,
         "fax": "",
@@ -5705,7 +5705,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:04:26.356Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:12.322Z",
       "bankCompany": {
         "id": 272,
         "fax": "",
@@ -8633,7 +8633,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-03T00:05:21.602Z",
+      "plcLastCheckedAt": "2026-12-04T00:06:36.932Z",
       "bankCompany": {
         "id": 317,
         "fax": "32201165",
@@ -8799,7 +8799,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-03T00:05:21.602Z",
+      "plcLastCheckedAt": "2026-12-04T00:06:36.932Z",
       "bankCompany": {
         "id": 317,
         "fax": "32201165",
@@ -12358,7 +12358,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:12:52.881Z",
+      "plcLastCheckedAt": "2026-12-03T17:15:50.690Z",
       "bankCompany": {
         "id": 67,
         "fax": "",
@@ -12497,7 +12497,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:12:52.881Z",
+      "plcLastCheckedAt": "2026-12-03T17:15:50.690Z",
       "bankCompany": {
         "id": 67,
         "fax": "",
@@ -13059,7 +13059,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:15:59.771Z",
+      "plcLastCheckedAt": "2026-12-03T17:10:06.207Z",
       "bankCompany": {
         "id": 238,
         "fax": "22865918",
@@ -13198,7 +13198,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:15:59.771Z",
+      "plcLastCheckedAt": "2026-12-03T17:10:06.207Z",
       "bankCompany": {
         "id": 238,
         "fax": "22865918",
@@ -13704,7 +13704,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-03T00:05:21.602Z",
+      "plcLastCheckedAt": "2026-12-04T00:06:36.932Z",
       "bankCompany": {
         "id": 317,
         "fax": "32201165",
@@ -13876,7 +13876,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-03T00:05:21.602Z",
+      "plcLastCheckedAt": "2026-12-04T00:06:36.932Z",
       "bankCompany": {
         "id": 317,
         "fax": "32201165",
@@ -14047,7 +14047,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-03T00:05:21.602Z",
+      "plcLastCheckedAt": "2026-12-04T00:06:36.932Z",
       "bankCompany": {
         "id": 317,
         "fax": "32201165",
@@ -15370,7 +15370,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-23T17:04:51.406Z",
+      "plcLastCheckedAt": "2026-12-03T17:17:27.345Z",
       "bankCompany": {
         "id": 88,
         "fax": "32087021",
@@ -15787,7 +15787,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:17:52.413Z",
+      "plcLastCheckedAt": "2026-12-03T17:07:12.904Z",
       "bankCompany": {
         "id": 151,
         "fax": "56 99 92 05",
@@ -15924,7 +15924,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:17:52.413Z",
+      "plcLastCheckedAt": "2026-12-03T17:07:12.904Z",
       "bankCompany": {
         "id": 151,
         "fax": "56 99 92 05",
@@ -16061,7 +16061,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:17:52.413Z",
+      "plcLastCheckedAt": "2026-12-03T17:07:12.904Z",
       "bankCompany": {
         "id": 151,
         "fax": "56 99 92 05",
@@ -16198,7 +16198,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:21:08.123Z",
+      "plcLastCheckedAt": "2026-12-03T17:20:32.640Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -16347,7 +16347,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:21:08.123Z",
+      "plcLastCheckedAt": "2026-12-03T17:20:32.640Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -16496,7 +16496,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:18:39.754Z",
+      "plcLastCheckedAt": "2026-12-03T17:18:54.199Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -16926,7 +16926,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:18:39.754Z",
+      "plcLastCheckedAt": "2026-12-03T17:18:54.199Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -18110,7 +18110,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:13:37.751Z",
+      "plcLastCheckedAt": "2026-12-03T17:09:44.748Z",
       "bankCompany": {
         "id": 125,
         "fax": "38051521",
@@ -18251,7 +18251,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:06:41.575Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:50.405Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -18395,7 +18395,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:06:41.575Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:50.405Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -22911,7 +22911,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:25:05.624Z",
+      "plcLastCheckedAt": "2026-12-03T17:03:03.742Z",
       "bankCompany": {
         "id": 277,
         "fax": "",
@@ -23414,7 +23414,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-23T17:04:28.137Z",
+      "plcLastCheckedAt": "2026-12-03T17:04:34.585Z",
       "bankCompany": {
         "id": 36,
         "fax": "24102701",
@@ -24466,7 +24466,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-10-02T16:05:12.894Z",
+      "plcLastCheckedAt": "2026-12-03T17:06:51.702Z",
       "bankCompany": {
         "id": 40,
         "fax": "56512747",
@@ -24695,7 +24695,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-10-02T16:05:12.894Z",
+      "plcLastCheckedAt": "2026-12-03T17:06:51.702Z",
       "bankCompany": {
         "id": 40,
         "fax": "56512747",
@@ -24928,7 +24928,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-10-02T16:05:12.894Z",
+      "plcLastCheckedAt": "2026-12-03T17:06:51.702Z",
       "bankCompany": {
         "id": 40,
         "fax": "56512747",
@@ -26233,7 +26233,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T04:14:03.215Z",
+      "plcLastCheckedAt": "2026-12-03T04:14:49.324Z",
       "bankCompany": {
         "id": 93,
         "fax": "22 54 86 03",
@@ -26743,7 +26743,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:27:20.418Z",
+      "plcLastCheckedAt": "2026-12-03T17:08:13.142Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -29668,7 +29668,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:13:37.751Z",
+      "plcLastCheckedAt": "2026-12-03T17:09:44.748Z",
       "bankCompany": {
         "id": 125,
         "fax": "38051521",
@@ -29953,7 +29953,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:21:08.123Z",
+      "plcLastCheckedAt": "2026-12-03T17:20:32.640Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -32181,7 +32181,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-23T17:04:28.137Z",
+      "plcLastCheckedAt": "2026-12-03T17:04:34.585Z",
       "bankCompany": {
         "id": 36,
         "fax": "24102701",
@@ -32349,7 +32349,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-23T17:04:28.137Z",
+      "plcLastCheckedAt": "2026-12-03T17:04:34.585Z",
       "bankCompany": {
         "id": 36,
         "fax": "24102701",
@@ -35281,7 +35281,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:13:52.553Z",
+      "plcLastCheckedAt": "2026-12-03T18:22:13.383Z",
       "bankCompany": {
         "id": 291,
         "fax": "62 53 46 75",
@@ -35328,7 +35328,7 @@
         "marketRegionDeposits": "NationWide",
         "marketRegionDepositsInfo": "Gir tilbud til hele landet.",
         "bankHasOwnATM": false,
-        "plcRetriggerAt": null,
+        "plcRetriggerAt": "2026-12-03T18:16:37.870Z",
         "company": {
           "id": 291,
           "deletedAt": null,
@@ -35424,7 +35424,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:13:52.553Z",
+      "plcLastCheckedAt": "2026-12-03T18:22:13.383Z",
       "bankCompany": {
         "id": 291,
         "fax": "62 53 46 75",
@@ -35471,7 +35471,7 @@
         "marketRegionDeposits": "NationWide",
         "marketRegionDepositsInfo": "Gir tilbud til hele landet.",
         "bankHasOwnATM": false,
-        "plcRetriggerAt": null,
+        "plcRetriggerAt": "2026-12-03T18:16:37.870Z",
         "company": {
           "id": 291,
           "deletedAt": null,
@@ -37558,7 +37558,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:25:17.411Z",
+      "plcLastCheckedAt": "2026-12-03T17:16:29.923Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -37698,7 +37698,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:25:17.411Z",
+      "plcLastCheckedAt": "2026-12-03T17:16:29.923Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -39166,697 +39166,6 @@
     "interestRateChangedAt": "2026-07-13T22:00:00.000Z"
   },
   {
-    "id": 160969,
-    "firstVersionId": 118778,
-    "oldProductId": 697830,
-    "name": "BSU Pluss",
-    "companyId": 40,
-    "companyName": "Vekselbanken",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": false,
-    "validFrom": "2026-07-15T22:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [],
-      "id": 160969,
-      "bankCompanyId": 40,
-      "productTypeId": 10,
-      "name": "BSU Pluss",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": false,
-      "isSalaryRequired": false,
-      "isCurrentVersion": true,
-      "createdAt": "2026-06-24T06:31:17.604Z",
-      "createdBy": "Norvald",
-      "deletedAt": null,
-      "modifiedAt": "2026-06-24T06:58:37.633Z",
-      "modifiedBy": "Norvald",
-      "publishFrom": "2026-07-15T22:00:00.000Z",
-      "publishTo": null,
-      "isLatestVersion": true,
-      "otherConditions": "BSU ekstrem er vårt produkt der du får like gode vilkår som vanleg BSU, men der du ikkje får skattefordelen. Produktet er meint for dei som sparer til budstad, men som har fylt opp sin vanlege BSU konto. Du må vera under 34 år.",
-      "ageFrom": 13,
-      "ageTo": 33,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": true,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": null,
-      "plcLastCheckedAt": "2026-10-02T16:05:12.894Z",
-      "bankCompany": {
-        "id": 40,
-        "fax": "56512747",
-        "email": "post@vekselbanken.no",
-        "becomeCustomerURL": "https://www.vekselbanken.no/bli-kunde",
-        "changeBankURL": "https://www.vekselbanken.no/bli-kunde",
-        "changeBankEmail": "post@vekselbanken.no",
-        "contactURL": "https://www.vekselbanken.no/kontakt-oss",
-        "haggleEmail": "post@vekselbanken.no",
-        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
-        "smallLoansUrl": [
-          "https://www.vekselbanken.no/priser",
-          "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Utlaan-2026/Prisliste-utln-fr-13MAI2026.pdf"
-        ],
-        "smallLoansDailyCheck": true,
-        "smallLoansDynamicPage": false,
-        "mortgageUrl": [
-          "https://www.vekselbanken.no/priser",
-          "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Utlaan-2026/Prisliste-utln-fr-13MAI2026.pdf"
-        ],
-        "mortgageDailyCheck": true,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [
-          "https://www.vekselbanken.no/priser"
-        ],
-        "creditcardDailyCheck": false,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [
-          "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-produkt-og-tenester-gjeldande-fr-ny-18AUG2025.pdf"
-        ],
-        "dailyBankingDailyCheck": true,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://www.vekselbanken.no/priser",
-          "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-innskot-fr-27NOV2025.pdf"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": false,
-        "marketRegionLoans": "Local",
-        "marketRegionInfo": "Lokalbank på Voss",
-        "marketRegionDeposits": "Local",
-        "marketRegionDepositsInfo": "Lokalbank på Voss",
-        "bankHasOwnATM": true,
-        "plcRetriggerAt": null,
-        "company": {
-          "id": 40,
-          "deletedAt": null,
-          "modifiedAt": "2026-05-13T06:59:38.292Z",
-          "createdAt": "2025-10-14T11:13:32.442Z",
-          "slug": "vekselbanken",
-          "organizationNumber": "817244742",
-          "url": "https://www.vekselbanken.no/",
-          "name": "Vekselbanken",
-          "addressId": 40,
-          "phone": "56523500",
-          "modifiedBy": "Külli",
-          "leverandorId": null,
-          "activeFrom": null,
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": true,
-          "validationErrors": [
-            {
-              "code": "invalid_union",
-              "path": [
-                "bankCompany"
-              ],
-              "message": "Invalid input",
-              "unionErrors": [
-                {
-                  "name": "ZodError",
-                  "issues": [
-                    {
-                      "code": "invalid_literal",
-                      "path": [
-                        "bankCompany"
-                      ],
-                      "message": "Invalid literal value, expected false",
-                      "expected": false,
-                      "received": {
-                        "id": 40,
-                        "fax": "56512747",
-                        "email": "post@vekselbanken.no",
-                        "haggleEmail": "post@vekselbanken.no",
-                        "mortgageUrl": "https://www.vekselbanken.no/priser, https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-utln-fr-24SEP2025.pdf",
-                        "bankHasOwnATM": false,
-                        "creditcardUrl": "https://www.vekselbanken.no/priser",
-                        "smallLoansUrl": "https://www.vekselbanken.no/priser, https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-utln-fr-24SEP2025.pdf",
-                        "changeBankEmail": "post@vekselbanken.no",
-                        "dailyBankingUrl": "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-produkt-og-tenester-gjeldande-fr-ny-18AUG2025.pdf",
-                        "marketRegionInfo": "Lokalbank på Voss",
-                        "marketRegionLoans": "Local",
-                        "savingsAccountUrl": "https://www.vekselbanken.no/priser,https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-innskot-fr-2SEP2025.pdf",
-                        "mortgageDailyCheck": true,
-                        "mortgageDynamicPage": false,
-                        "creditcardDailyCheck": false,
-                        "marketRegionDeposits": "Local",
-                        "smallLoansDailyCheck": true,
-                        "creditcardDynamicPage": false,
-                        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-                        "smallLoansDynamicPage": false,
-                        "dailyBankingDailyCheck": true,
-                        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
-                        "dailyBankingDynamicPage": false,
-                        "marketRegionDepositsInfo": "Lokalbank på Voss",
-                        "savingsAccountDailyCheck": true,
-                        "savingsAccountDynamicPage": false
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "ZodError",
-                  "issues": [
-                    {
-                      "code": "invalid_type",
-                      "path": [
-                        "bankCompany",
-                        "becomeCustomerURL"
-                      ],
-                      "message": "Bli kunde URL er påkrevd",
-                      "expected": "string",
-                      "received": "undefined"
-                    },
-                    {
-                      "code": "invalid_type",
-                      "path": [
-                        "bankCompany",
-                        "changeBankURL"
-                      ],
-                      "message": "Bytte bank URL er påkrevd",
-                      "expected": "string",
-                      "received": "undefined"
-                    },
-                    {
-                      "code": "invalid_type",
-                      "path": [
-                        "bankCompany",
-                        "contactURL"
-                      ],
-                      "message": "Kontakt URL er påkrevd",
-                      "expected": "string",
-                      "received": "undefined"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      },
-      "productType": {
-        "id": 10,
-        "name": "Bankinnskudd",
-        "category": "bank"
-      },
-      "type": "DepositAccount",
-      "accountType": 2,
-      "requiresCard": false,
-      "maximumDeposit": 150000,
-      "minimumDeposit": 0,
-      "intervalAccount": "nei",
-      "intervalAccountData": [
-        {
-          "nominalInterestRate": 6.2,
-          "thresholdInterestRate": 0
-        }
-      ],
-      "capitalizationPeriod": 12,
-      "numberOfFreeWithdrawalsPerYear": 0,
-      "requiresMonthlySavingsAgreement": false
-    },
-    "effectiveInterestRateRaw": 6.2000000000000055,
-    "interestAmountRaw": 9300,
-    "totalAmountRaw": 159300,
-    "effectiveInterestRate": 6.2,
-    "interestAmount": 9300,
-    "totalAmount": 159300,
-    "interestRateChangedAt": "2026-07-15T22:00:00.000Z"
-  },
-  {
-    "id": 160971,
-    "firstVersionId": 123866,
-    "oldProductId": 6274,
-    "name": "Sparekonto",
-    "companyId": 40,
-    "companyName": "Vekselbanken",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": false,
-    "validFrom": "2026-07-15T22:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [],
-      "id": 160971,
-      "bankCompanyId": 40,
-      "productTypeId": 10,
-      "name": "Sparekonto",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": false,
-      "isSalaryRequired": false,
-      "isCurrentVersion": true,
-      "createdAt": "2026-06-24T06:36:23.067Z",
-      "createdBy": "Norvald",
-      "deletedAt": null,
-      "modifiedAt": "2026-06-24T06:57:57.743Z",
-      "modifiedBy": "Norvald",
-      "publishFrom": "2026-07-15T22:00:00.000Z",
-      "publishTo": null,
-      "isLatestVersion": true,
-      "otherConditions": "Rente avheng av innestående. Fri bruk.",
-      "ageFrom": 0,
-      "ageTo": 100,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": true,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": null,
-      "plcLastCheckedAt": "2026-10-02T16:05:12.894Z",
-      "bankCompany": {
-        "id": 40,
-        "fax": "56512747",
-        "email": "post@vekselbanken.no",
-        "becomeCustomerURL": "https://www.vekselbanken.no/bli-kunde",
-        "changeBankURL": "https://www.vekselbanken.no/bli-kunde",
-        "changeBankEmail": "post@vekselbanken.no",
-        "contactURL": "https://www.vekselbanken.no/kontakt-oss",
-        "haggleEmail": "post@vekselbanken.no",
-        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
-        "smallLoansUrl": [
-          "https://www.vekselbanken.no/priser",
-          "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Utlaan-2026/Prisliste-utln-fr-13MAI2026.pdf"
-        ],
-        "smallLoansDailyCheck": true,
-        "smallLoansDynamicPage": false,
-        "mortgageUrl": [
-          "https://www.vekselbanken.no/priser",
-          "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Utlaan-2026/Prisliste-utln-fr-13MAI2026.pdf"
-        ],
-        "mortgageDailyCheck": true,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [
-          "https://www.vekselbanken.no/priser"
-        ],
-        "creditcardDailyCheck": false,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [
-          "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-produkt-og-tenester-gjeldande-fr-ny-18AUG2025.pdf"
-        ],
-        "dailyBankingDailyCheck": true,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://www.vekselbanken.no/priser",
-          "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-innskot-fr-27NOV2025.pdf"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": false,
-        "marketRegionLoans": "Local",
-        "marketRegionInfo": "Lokalbank på Voss",
-        "marketRegionDeposits": "Local",
-        "marketRegionDepositsInfo": "Lokalbank på Voss",
-        "bankHasOwnATM": true,
-        "plcRetriggerAt": null,
-        "company": {
-          "id": 40,
-          "deletedAt": null,
-          "modifiedAt": "2026-05-13T06:59:38.292Z",
-          "createdAt": "2025-10-14T11:13:32.442Z",
-          "slug": "vekselbanken",
-          "organizationNumber": "817244742",
-          "url": "https://www.vekselbanken.no/",
-          "name": "Vekselbanken",
-          "addressId": 40,
-          "phone": "56523500",
-          "modifiedBy": "Külli",
-          "leverandorId": null,
-          "activeFrom": null,
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": true,
-          "validationErrors": [
-            {
-              "code": "invalid_union",
-              "path": [
-                "bankCompany"
-              ],
-              "message": "Invalid input",
-              "unionErrors": [
-                {
-                  "name": "ZodError",
-                  "issues": [
-                    {
-                      "code": "invalid_literal",
-                      "path": [
-                        "bankCompany"
-                      ],
-                      "message": "Invalid literal value, expected false",
-                      "expected": false,
-                      "received": {
-                        "id": 40,
-                        "fax": "56512747",
-                        "email": "post@vekselbanken.no",
-                        "haggleEmail": "post@vekselbanken.no",
-                        "mortgageUrl": "https://www.vekselbanken.no/priser, https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-utln-fr-24SEP2025.pdf",
-                        "bankHasOwnATM": false,
-                        "creditcardUrl": "https://www.vekselbanken.no/priser",
-                        "smallLoansUrl": "https://www.vekselbanken.no/priser, https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-utln-fr-24SEP2025.pdf",
-                        "changeBankEmail": "post@vekselbanken.no",
-                        "dailyBankingUrl": "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-produkt-og-tenester-gjeldande-fr-ny-18AUG2025.pdf",
-                        "marketRegionInfo": "Lokalbank på Voss",
-                        "marketRegionLoans": "Local",
-                        "savingsAccountUrl": "https://www.vekselbanken.no/priser,https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-innskot-fr-2SEP2025.pdf",
-                        "mortgageDailyCheck": true,
-                        "mortgageDynamicPage": false,
-                        "creditcardDailyCheck": false,
-                        "marketRegionDeposits": "Local",
-                        "smallLoansDailyCheck": true,
-                        "creditcardDynamicPage": false,
-                        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-                        "smallLoansDynamicPage": false,
-                        "dailyBankingDailyCheck": true,
-                        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
-                        "dailyBankingDynamicPage": false,
-                        "marketRegionDepositsInfo": "Lokalbank på Voss",
-                        "savingsAccountDailyCheck": true,
-                        "savingsAccountDynamicPage": false
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "ZodError",
-                  "issues": [
-                    {
-                      "code": "invalid_type",
-                      "path": [
-                        "bankCompany",
-                        "becomeCustomerURL"
-                      ],
-                      "message": "Bli kunde URL er påkrevd",
-                      "expected": "string",
-                      "received": "undefined"
-                    },
-                    {
-                      "code": "invalid_type",
-                      "path": [
-                        "bankCompany",
-                        "changeBankURL"
-                      ],
-                      "message": "Bytte bank URL er påkrevd",
-                      "expected": "string",
-                      "received": "undefined"
-                    },
-                    {
-                      "code": "invalid_type",
-                      "path": [
-                        "bankCompany",
-                        "contactURL"
-                      ],
-                      "message": "Kontakt URL er påkrevd",
-                      "expected": "string",
-                      "received": "undefined"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      },
-      "productType": {
-        "id": 10,
-        "name": "Bankinnskudd",
-        "category": "bank"
-      },
-      "type": "DepositAccount",
-      "accountType": 1,
-      "requiresCard": false,
-      "maximumDeposit": 0,
-      "minimumDeposit": 0,
-      "intervalAccount": "rente fra første krone",
-      "intervalAccountData": [
-        {
-          "nominalInterestRate": 3.25,
-          "thresholdInterestRate": 0
-        },
-        {
-          "nominalInterestRate": 3.3,
-          "thresholdInterestRate": 100000
-        },
-        {
-          "nominalInterestRate": 3.35,
-          "thresholdInterestRate": 250000
-        }
-      ],
-      "capitalizationPeriod": 12,
-      "requiresMonthlySavingsAgreement": false
-    },
-    "effectiveInterestRateRaw": 3.299999999999992,
-    "interestAmountRaw": 4950,
-    "totalAmountRaw": 154950,
-    "effectiveInterestRate": 3.3,
-    "interestAmount": 4950,
-    "totalAmount": 154950,
-    "interestRateChangedAt": "2026-07-15T22:00:00.000Z"
-  },
-  {
-    "id": 160975,
-    "firstVersionId": 121578,
-    "oldProductId": 6284,
-    "name": "Bustad Sparing for Ungdom (BSU)",
-    "companyId": 40,
-    "companyName": "Vekselbanken",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": false,
-    "validFrom": "2026-07-15T22:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [],
-      "id": 160975,
-      "bankCompanyId": 40,
-      "productTypeId": 10,
-      "name": "Bustad Sparing for Ungdom (BSU)",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": false,
-      "isSalaryRequired": false,
-      "isCurrentVersion": true,
-      "createdAt": "2026-06-24T06:39:37.569Z",
-      "createdBy": "Norvald",
-      "deletedAt": null,
-      "modifiedAt": "2026-06-24T06:56:58.078Z",
-      "modifiedBy": "Norvald",
-      "publishFrom": "2026-07-15T22:00:00.000Z",
-      "publishTo": null,
-      "isLatestVersion": true,
-      "otherConditions": "Fra 2021 er det kun de som ikke eier bolig som får skattefradrag når de sparer i BSU.",
-      "ageFrom": 13,
-      "ageTo": 33,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": true,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": null,
-      "plcLastCheckedAt": "2026-10-02T16:05:12.894Z",
-      "bankCompany": {
-        "id": 40,
-        "fax": "56512747",
-        "email": "post@vekselbanken.no",
-        "becomeCustomerURL": "https://www.vekselbanken.no/bli-kunde",
-        "changeBankURL": "https://www.vekselbanken.no/bli-kunde",
-        "changeBankEmail": "post@vekselbanken.no",
-        "contactURL": "https://www.vekselbanken.no/kontakt-oss",
-        "haggleEmail": "post@vekselbanken.no",
-        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
-        "smallLoansUrl": [
-          "https://www.vekselbanken.no/priser",
-          "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Utlaan-2026/Prisliste-utln-fr-13MAI2026.pdf"
-        ],
-        "smallLoansDailyCheck": true,
-        "smallLoansDynamicPage": false,
-        "mortgageUrl": [
-          "https://www.vekselbanken.no/priser",
-          "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Utlaan-2026/Prisliste-utln-fr-13MAI2026.pdf"
-        ],
-        "mortgageDailyCheck": true,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [
-          "https://www.vekselbanken.no/priser"
-        ],
-        "creditcardDailyCheck": false,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [
-          "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-produkt-og-tenester-gjeldande-fr-ny-18AUG2025.pdf"
-        ],
-        "dailyBankingDailyCheck": true,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://www.vekselbanken.no/priser",
-          "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-innskot-fr-27NOV2025.pdf"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": false,
-        "marketRegionLoans": "Local",
-        "marketRegionInfo": "Lokalbank på Voss",
-        "marketRegionDeposits": "Local",
-        "marketRegionDepositsInfo": "Lokalbank på Voss",
-        "bankHasOwnATM": true,
-        "plcRetriggerAt": null,
-        "company": {
-          "id": 40,
-          "deletedAt": null,
-          "modifiedAt": "2026-05-13T06:59:38.292Z",
-          "createdAt": "2025-10-14T11:13:32.442Z",
-          "slug": "vekselbanken",
-          "organizationNumber": "817244742",
-          "url": "https://www.vekselbanken.no/",
-          "name": "Vekselbanken",
-          "addressId": 40,
-          "phone": "56523500",
-          "modifiedBy": "Külli",
-          "leverandorId": null,
-          "activeFrom": null,
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": true,
-          "validationErrors": [
-            {
-              "code": "invalid_union",
-              "path": [
-                "bankCompany"
-              ],
-              "message": "Invalid input",
-              "unionErrors": [
-                {
-                  "name": "ZodError",
-                  "issues": [
-                    {
-                      "code": "invalid_literal",
-                      "path": [
-                        "bankCompany"
-                      ],
-                      "message": "Invalid literal value, expected false",
-                      "expected": false,
-                      "received": {
-                        "id": 40,
-                        "fax": "56512747",
-                        "email": "post@vekselbanken.no",
-                        "haggleEmail": "post@vekselbanken.no",
-                        "mortgageUrl": "https://www.vekselbanken.no/priser, https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-utln-fr-24SEP2025.pdf",
-                        "bankHasOwnATM": false,
-                        "creditcardUrl": "https://www.vekselbanken.no/priser",
-                        "smallLoansUrl": "https://www.vekselbanken.no/priser, https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-utln-fr-24SEP2025.pdf",
-                        "changeBankEmail": "post@vekselbanken.no",
-                        "dailyBankingUrl": "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-produkt-og-tenester-gjeldande-fr-ny-18AUG2025.pdf",
-                        "marketRegionInfo": "Lokalbank på Voss",
-                        "marketRegionLoans": "Local",
-                        "savingsAccountUrl": "https://www.vekselbanken.no/priser,https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-innskot-fr-2SEP2025.pdf",
-                        "mortgageDailyCheck": true,
-                        "mortgageDynamicPage": false,
-                        "creditcardDailyCheck": false,
-                        "marketRegionDeposits": "Local",
-                        "smallLoansDailyCheck": true,
-                        "creditcardDynamicPage": false,
-                        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-                        "smallLoansDynamicPage": false,
-                        "dailyBankingDailyCheck": true,
-                        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
-                        "dailyBankingDynamicPage": false,
-                        "marketRegionDepositsInfo": "Lokalbank på Voss",
-                        "savingsAccountDailyCheck": true,
-                        "savingsAccountDynamicPage": false
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "ZodError",
-                  "issues": [
-                    {
-                      "code": "invalid_type",
-                      "path": [
-                        "bankCompany",
-                        "becomeCustomerURL"
-                      ],
-                      "message": "Bli kunde URL er påkrevd",
-                      "expected": "string",
-                      "received": "undefined"
-                    },
-                    {
-                      "code": "invalid_type",
-                      "path": [
-                        "bankCompany",
-                        "changeBankURL"
-                      ],
-                      "message": "Bytte bank URL er påkrevd",
-                      "expected": "string",
-                      "received": "undefined"
-                    },
-                    {
-                      "code": "invalid_type",
-                      "path": [
-                        "bankCompany",
-                        "contactURL"
-                      ],
-                      "message": "Kontakt URL er påkrevd",
-                      "expected": "string",
-                      "received": "undefined"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      },
-      "productType": {
-        "id": 10,
-        "name": "Bankinnskudd",
-        "category": "bank"
-      },
-      "type": "DepositAccount",
-      "accountType": 4,
-      "requiresCard": false,
-      "maximumDeposit": 300000,
-      "minimumDeposit": 0,
-      "intervalAccount": "nei",
-      "intervalAccountData": [
-        {
-          "nominalInterestRate": 6.2,
-          "thresholdInterestRate": 0
-        }
-      ],
-      "capitalizationPeriod": 12,
-      "numberOfFreeWithdrawalsPerYear": 0,
-      "requiresMonthlySavingsAgreement": false
-    },
-    "effectiveInterestRateRaw": 6.2000000000000055,
-    "interestAmountRaw": 9300,
-    "totalAmountRaw": 159300,
-    "effectiveInterestRate": 6.2,
-    "interestAmount": 9300,
-    "totalAmount": 159300,
-    "interestRateChangedAt": "2026-07-15T22:00:00.000Z"
-  },
-  {
     "id": 160991,
     "firstVersionId": 127172,
     "oldProductId": 222838,
@@ -40928,7 +40237,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:27:20.418Z",
+      "plcLastCheckedAt": "2026-12-03T17:08:13.142Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -41083,7 +40392,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:27:20.418Z",
+      "plcLastCheckedAt": "2026-12-03T17:08:13.142Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -41230,7 +40539,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:27:20.418Z",
+      "plcLastCheckedAt": "2026-12-03T17:08:13.142Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -41376,7 +40685,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:27:20.418Z",
+      "plcLastCheckedAt": "2026-12-03T17:08:13.142Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -41518,7 +40827,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:27:20.418Z",
+      "plcLastCheckedAt": "2026-12-03T17:08:13.142Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -44925,7 +44234,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:31:35.216Z",
+      "plcLastCheckedAt": "2026-12-03T17:02:31.800Z",
       "bankCompany": {
         "id": 140,
         "fax": "55919910",
@@ -45072,7 +44381,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:31:35.216Z",
+      "plcLastCheckedAt": "2026-12-03T17:02:31.800Z",
       "bankCompany": {
         "id": 140,
         "fax": "55919910",
@@ -45219,7 +44528,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:31:35.216Z",
+      "plcLastCheckedAt": "2026-12-03T17:02:31.800Z",
       "bankCompany": {
         "id": 140,
         "fax": "55919910",
@@ -45361,7 +44670,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:31:35.216Z",
+      "plcLastCheckedAt": "2026-12-03T17:02:31.800Z",
       "bankCompany": {
         "id": 140,
         "fax": "55919910",
@@ -45500,7 +44809,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:31:35.216Z",
+      "plcLastCheckedAt": "2026-12-03T17:02:31.800Z",
       "bankCompany": {
         "id": 140,
         "fax": "55919910",
@@ -45643,7 +44952,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:30:57.115Z",
+      "plcLastCheckedAt": "2026-12-03T17:31:42.821Z",
       "bankCompany": {
         "id": 137,
         "fax": "",
@@ -45780,7 +45089,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-23T17:04:51.406Z",
+      "plcLastCheckedAt": "2026-12-03T17:17:27.345Z",
       "bankCompany": {
         "id": 88,
         "fax": "32087021",
@@ -45929,7 +45238,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-23T17:04:51.406Z",
+      "plcLastCheckedAt": "2026-12-03T17:17:27.345Z",
       "bankCompany": {
         "id": 88,
         "fax": "32087021",
@@ -46071,7 +45380,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-23T17:04:51.406Z",
+      "plcLastCheckedAt": "2026-12-03T17:17:27.345Z",
       "bankCompany": {
         "id": 88,
         "fax": "32087021",
@@ -46209,7 +45518,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-23T17:04:51.406Z",
+      "plcLastCheckedAt": "2026-12-03T17:17:27.345Z",
       "bankCompany": {
         "id": 88,
         "fax": "32087021",
@@ -46355,7 +45664,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-23T17:04:51.406Z",
+      "plcLastCheckedAt": "2026-12-03T17:17:27.345Z",
       "bankCompany": {
         "id": 88,
         "fax": "32087021",
@@ -47480,7 +46789,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:04:26.356Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:12.322Z",
       "bankCompany": {
         "id": 272,
         "fax": "",
@@ -49038,7 +48347,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:21:08.123Z",
+      "plcLastCheckedAt": "2026-12-03T17:20:32.640Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -50972,7 +50281,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:27:20.418Z",
+      "plcLastCheckedAt": "2026-12-03T17:08:13.142Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -54316,7 +53625,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:21:08.123Z",
+      "plcLastCheckedAt": "2026-12-03T17:20:32.640Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -54765,7 +54074,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-03T00:05:21.602Z",
+      "plcLastCheckedAt": "2026-12-04T00:06:36.932Z",
       "bankCompany": {
         "id": 317,
         "fax": "32201165",
@@ -54937,7 +54246,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-03T00:05:21.602Z",
+      "plcLastCheckedAt": "2026-12-04T00:06:36.932Z",
       "bankCompany": {
         "id": 317,
         "fax": "32201165",
@@ -55103,7 +54412,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-03T00:05:21.602Z",
+      "plcLastCheckedAt": "2026-12-04T00:06:36.932Z",
       "bankCompany": {
         "id": 317,
         "fax": "32201165",
@@ -55517,7 +54826,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:25:17.411Z",
+      "plcLastCheckedAt": "2026-12-03T17:16:29.923Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -55764,155 +55073,6 @@
     "interestAmount": 6600,
     "totalAmount": 156600,
     "interestRateChangedAt": "2026-07-12T22:00:00.000Z"
-  },
-  {
-    "id": 161994,
-    "firstVersionId": 156361,
-    "oldProductId": null,
-    "name": "MedlemSpar",
-    "companyId": 140,
-    "companyName": "Fana Sparebank",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": true,
-    "validFrom": "2026-08-30T22:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [
-        {
-          "id": 330,
-          "name": "Bergen og Hordaland Turlag",
-          "type": "Other"
-        },
-        {
-          "id": 331,
-          "name": "BOB ",
-          "type": "HousingAssociation"
-        }
-      ],
-      "id": 161994,
-      "bankCompanyId": 140,
-      "productTypeId": 10,
-      "name": "MedlemSpar",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": true,
-      "isSalaryRequired": false,
-      "isCurrentVersion": true,
-      "createdAt": "2026-08-31T15:53:51.033Z",
-      "createdBy": "Nina",
-      "deletedAt": null,
-      "modifiedAt": "2026-09-01T07:27:47.874Z",
-      "modifiedBy": "Nina",
-      "publishFrom": "2026-08-30T22:00:00.000Z",
-      "publishTo": null,
-      "isLatestVersion": false,
-      "otherConditions": "Du må være medlem i BOB eller Bergen - og Hordaland Turlag. Det er ikke mulig å bestille kort på kontoen, og kontoen har lik pris for betalingstjenester som våre øvrige sparekontoer. Du finner prisene under \"Betalingstjenester\" i vår prisliste. Kontoen har ingen beløps- eller uttaksbegrensninger. ",
-      "ageFrom": 18,
-      "ageTo": 100,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": null,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:31:35.216Z",
-      "bankCompany": {
-        "id": 140,
-        "fax": "55919910",
-        "email": "post@fanasparebank.no",
-        "becomeCustomerURL": "https://www.fanasparebank.no/privat/bli-kunde/",
-        "changeBankURL": "https://www.fanasparebank.no/privat/bli-kunde/",
-        "changeBankEmail": "post@fanasparebank.no",
-        "contactURL": "https://www.fanasparebank.no/privat/kontakt/",
-        "haggleEmail": "post@fanasparebank.no",
-        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd  opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no \r\n",
-        "smallLoansUrl": [
-          "https://www.fanasparebank.no/privat/priser-og-vilkar"
-        ],
-        "smallLoansDailyCheck": true,
-        "smallLoansDynamicPage": false,
-        "mortgageUrl": [
-          "https://www.fanasparebank.no/privat/priser-og-vilkar",
-          "https://www.fanasparebank.no/privat/bob"
-        ],
-        "mortgageDailyCheck": true,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [
-          "https://www.fanasparebank.no/privat/priser-og-vilkar"
-        ],
-        "creditcardDailyCheck": true,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [
-          "https://www.fanasparebank.no/privat/priser-og-vilkar"
-        ],
-        "dailyBankingDailyCheck": true,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://www.fanasparebank.no/privat/priser-og-vilkar"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": false,
-        "marketRegionLoans": "NationWide",
-        "marketRegionInfo": "Vi er en lokal sparebank med hovedkontor på Nesttun i Bergen, vi har også kontorer i Kaigaten (Bergen sentrum) og på Os. Vi tilbyr en rekke produkter innenfor lån, forsikring og sparing, i tillegg vanlige banktjenester. Gjennom å yte litt ekstra for kundene våre, får vi gode tilbakemeldinger på god service, gunstige betingelser og at alle kunder får sin egen rådgiver. ",
-        "marketRegionDeposits": "NationWide",
-        "marketRegionDepositsInfo": "Vi er en lokal sparebank med hovedkontor på Nesttun i Bergen, vi har også kontorer i Kaigaten (Bergen sentrum) og på Os. Vi tilbyr en rekke produkter innenfor lån, forsikring og sparing, i tillegg vanlige banktjenester. Gjennom å yte litt ekstra for kundene våre, får vi gode tilbakemeldinger på god service, gunstige betingelser og at alle kunder får sin egen rådgiver. ",
-        "bankHasOwnATM": false,
-        "plcRetriggerAt": null,
-        "company": {
-          "id": 140,
-          "deletedAt": null,
-          "modifiedAt": "2026-03-12T07:37:33.390Z",
-          "createdAt": "2025-10-14T11:13:33.147Z",
-          "slug": "fana_sparebank",
-          "organizationNumber": "937896859",
-          "url": "https://www.fanasparebank.no",
-          "name": "Fana Sparebank",
-          "addressId": 140,
-          "phone": "915 03411",
-          "modifiedBy": "Külli",
-          "leverandorId": null,
-          "activeFrom": null,
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": true,
-          "validationErrors": null
-        }
-      },
-      "productType": {
-        "id": 10,
-        "name": "Bankinnskudd",
-        "category": "bank"
-      },
-      "type": "DepositAccount",
-      "accountType": 1,
-      "requiresCard": false,
-      "maximumDeposit": 0,
-      "minimumDeposit": 0,
-      "intervalAccount": "rente pr intervall",
-      "intervalAccountData": [
-        {
-          "nominalInterestRate": 4.25,
-          "thresholdInterestRate": 0
-        }
-      ],
-      "capitalizationPeriod": 12,
-      "requiresMonthlySavingsAgreement": false
-    },
-    "effectiveInterestRateRaw": 4.249999999999998,
-    "interestAmountRaw": 6375,
-    "totalAmountRaw": 156375,
-    "effectiveInterestRate": 4.25,
-    "interestAmount": 6375,
-    "totalAmount": 156375,
-    "interestRateChangedAt": "2026-07-26T22:00:00.000Z"
   },
   {
     "id": 162066,
@@ -59003,7 +58163,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:14:35.974Z",
+      "plcLastCheckedAt": "2026-12-03T17:16:18.360Z",
       "bankCompany": {
         "id": 209,
         "fax": "",
@@ -59145,7 +58305,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:14:35.974Z",
+      "plcLastCheckedAt": "2026-12-03T17:16:18.360Z",
       "bankCompany": {
         "id": 209,
         "fax": "",
@@ -59286,7 +58446,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:14:35.974Z",
+      "plcLastCheckedAt": "2026-12-03T17:16:18.360Z",
       "bankCompany": {
         "id": 209,
         "fax": "",
@@ -59428,7 +58588,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:14:35.974Z",
+      "plcLastCheckedAt": "2026-12-03T17:16:18.360Z",
       "bankCompany": {
         "id": 209,
         "fax": "",
@@ -59569,7 +58729,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:14:35.974Z",
+      "plcLastCheckedAt": "2026-12-03T17:16:18.360Z",
       "bankCompany": {
         "id": 209,
         "fax": "",
@@ -59707,7 +58867,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:02:21.075Z",
+      "plcLastCheckedAt": "2026-12-03T17:09:26.545Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -59872,7 +59032,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:02:21.075Z",
+      "plcLastCheckedAt": "2026-12-03T17:09:26.545Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -60041,7 +59201,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:02:21.075Z",
+      "plcLastCheckedAt": "2026-12-03T17:09:26.545Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -60205,7 +59365,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:02:21.075Z",
+      "plcLastCheckedAt": "2026-12-03T17:09:26.545Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -61193,7 +60353,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:25:05.624Z",
+      "plcLastCheckedAt": "2026-12-03T17:03:03.742Z",
       "bankCompany": {
         "id": 277,
         "fax": "",
@@ -61361,7 +60521,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:14:35.974Z",
+      "plcLastCheckedAt": "2026-12-03T17:16:18.360Z",
       "bankCompany": {
         "id": 209,
         "fax": "",
@@ -62286,7 +61446,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:13:37.751Z",
+      "plcLastCheckedAt": "2026-12-03T17:09:44.748Z",
       "bankCompany": {
         "id": 125,
         "fax": "38051521",
@@ -62433,7 +61593,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:13:37.751Z",
+      "plcLastCheckedAt": "2026-12-03T17:09:44.748Z",
       "bankCompany": {
         "id": 125,
         "fax": "38051521",
@@ -62571,7 +61731,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:13:37.751Z",
+      "plcLastCheckedAt": "2026-12-03T17:09:44.748Z",
       "bankCompany": {
         "id": 125,
         "fax": "38051521",
@@ -62716,7 +61876,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:13:37.751Z",
+      "plcLastCheckedAt": "2026-12-03T17:09:44.748Z",
       "bankCompany": {
         "id": 125,
         "fax": "38051521",
@@ -62858,7 +62018,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:25:05.624Z",
+      "plcLastCheckedAt": "2026-12-03T17:03:03.742Z",
       "bankCompany": {
         "id": 277,
         "fax": "",
@@ -63026,7 +62186,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:25:05.624Z",
+      "plcLastCheckedAt": "2026-12-03T17:03:03.742Z",
       "bankCompany": {
         "id": 277,
         "fax": "",
@@ -63202,7 +62362,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:25:05.624Z",
+      "plcLastCheckedAt": "2026-12-03T17:03:03.742Z",
       "bankCompany": {
         "id": 277,
         "fax": "",
@@ -63373,7 +62533,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:25:05.624Z",
+      "plcLastCheckedAt": "2026-12-03T17:03:03.742Z",
       "bankCompany": {
         "id": 277,
         "fax": "",
@@ -64162,7 +63322,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:15:59.771Z",
+      "plcLastCheckedAt": "2026-12-03T17:10:06.207Z",
       "bankCompany": {
         "id": 238,
         "fax": "22865918",
@@ -64306,7 +63466,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:15:59.771Z",
+      "plcLastCheckedAt": "2026-12-03T17:10:06.207Z",
       "bankCompany": {
         "id": 238,
         "fax": "22865918",
@@ -64450,7 +63610,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:15:59.771Z",
+      "plcLastCheckedAt": "2026-12-03T17:10:06.207Z",
       "bankCompany": {
         "id": 238,
         "fax": "22865918",
@@ -65615,7 +64775,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:29:27.816Z",
+      "plcLastCheckedAt": "2026-12-03T17:28:24.773Z",
       "bankCompany": {
         "id": 80,
         "fax": "",
@@ -65785,7 +64945,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:29:27.816Z",
+      "plcLastCheckedAt": "2026-12-03T17:28:24.773Z",
       "bankCompany": {
         "id": 80,
         "fax": "",
@@ -65951,7 +65111,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:29:27.816Z",
+      "plcLastCheckedAt": "2026-12-03T17:28:24.773Z",
       "bankCompany": {
         "id": 80,
         "fax": "",
@@ -66117,7 +65277,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:29:27.816Z",
+      "plcLastCheckedAt": "2026-12-03T17:28:24.773Z",
       "bankCompany": {
         "id": 80,
         "fax": "",
@@ -66290,7 +65450,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:29:27.816Z",
+      "plcLastCheckedAt": "2026-12-03T17:28:24.773Z",
       "bankCompany": {
         "id": 80,
         "fax": "",
@@ -66463,7 +65623,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:29:27.816Z",
+      "plcLastCheckedAt": "2026-12-03T17:28:24.773Z",
       "bankCompany": {
         "id": 80,
         "fax": "",
@@ -66628,7 +65788,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:29:27.816Z",
+      "plcLastCheckedAt": "2026-12-03T17:28:24.773Z",
       "bankCompany": {
         "id": 80,
         "fax": "",
@@ -67039,154 +66199,6 @@
     "interestRateChangedAt": "2026-09-30T22:00:00.000Z"
   },
   {
-    "id": 163487,
-    "firstVersionId": 135442,
-    "oldProductId": 258863,
-    "name": "Fastrenteinnskudd 12 mnd",
-    "companyId": 39,
-    "companyName": "SpareBank 1 SMN",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": false,
-    "validFrom": "2026-09-30T22:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [],
-      "id": 163487,
-      "bankCompanyId": 39,
-      "productTypeId": 10,
-      "name": "Fastrenteinnskudd 12 mnd",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": false,
-      "isSalaryRequired": false,
-      "isCurrentVersion": true,
-      "createdAt": "2026-09-30T11:38:03.563Z",
-      "createdBy": "Gina",
-      "deletedAt": null,
-      "modifiedAt": "2026-10-01T07:57:39.392Z",
-      "modifiedBy": "Gina",
-      "publishFrom": "2026-09-30T22:00:00.000Z",
-      "publishTo": null,
-      "isLatestVersion": true,
-      "otherConditions": "Hvis du har et større sparebeløp kan du få høyere rente ved å binde renta i et fastrenteinnskudd. Minste sparebeløp er 25.000 kroner. Fordeler med fastrenteinnskudd: Innskuddet og renten bindes i en avtalt periode. Renten i bindingsperioden påvirkes ikke selv om renten i markedet endres. Du vet på forhånd hva du får i avkastning. Velg mellom bindingstid på 6 eller 12 måneder. For å opprette fastrenteinnskudd må du være eller bli kunde i SpareBank 1 SMN og ha ønsket sparebeløp på en sparekonto hos oss. Har du BankID fra før kan du bruke denne til å åpne kundeforhold og fastrenteinnskudd på bankens nettsider.",
-      "ageFrom": 18,
-      "ageTo": 100,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": true,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:16:17.337Z",
-      "bankCompany": {
-        "id": 39,
-        "fax": "73585810",
-        "email": "smn@smn.no",
-        "becomeCustomerURL": "https://www.sparebank1.no/nb/smn/privat.html",
-        "changeBankURL": "https://www.sparebank1.no/nb/smn/privat.html",
-        "changeBankEmail": "smn@smn.no",
-        "contactURL": "https://www.sparebank1.no/nb/smn/privat.html",
-        "haggleEmail": "smn@smn.no",
-        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
-        "smallLoansUrl": [
-          "https://www.sparebank1.no/nb/smn/privat/kundeservice/bestill/prisliste.html",
-          "https://www.sparebank1.no/nb/smn/privat/lofavor/lofavor-prisliste.html",
-          "https://www.sparebank1.no/nb/smn/privat/tobb/tobb-prisliste.html"
-        ],
-        "smallLoansDailyCheck": true,
-        "smallLoansDynamicPage": false,
-        "mortgageUrl": [
-          "https://www.sparebank1.no/nb/smn/privat/kundeservice/bestill/prisliste.html",
-          "https://www.sparebank1.no/nb/smn/privat/lofavor/lofavor-prisliste.html",
-          "https://www.sparebank1.no/nb/smn/privat/tobb/tobb-prisliste.html"
-        ],
-        "mortgageDailyCheck": true,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [
-          "https://www.sparebank1.no/nb/smn/privat/kundeservice/bestill/prisliste.html",
-          "https://www.sparebank1.no/nb/smn/privat/lofavor/lofavor-prisliste.html",
-          "https://www.sparebank1.no/nb/smn/privat/tobb/tobb-prisliste.html"
-        ],
-        "creditcardDailyCheck": true,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [
-          "https://www.sparebank1.no/nb/smn/privat/kundeservice/bestill/prisliste.html",
-          "https://www.sparebank1.no/nb/smn/privat/lofavor/lofavor-prisliste.html",
-          "https://www.sparebank1.no/nb/smn/privat/tobb/tobb-prisliste.html"
-        ],
-        "dailyBankingDailyCheck": true,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://www.sparebank1.no/nb/smn/privat/kundeservice/bestill/prisliste.html",
-          "https://www.sparebank1.no/nb/smn/privat/lofavor/lofavor-prisliste.html",
-          "https://www.sparebank1.no/nb/smn/privat/tobb/tobb-prisliste.html"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": false,
-        "marketRegionLoans": "NationWide",
-        "marketRegionInfo": "SpareBank 1 SMN er en selvstendig sparebank med lokal forankring. Vi er ledende bank i Trøndelag og på Nordvestlandet, samtidig som vi har kunder over hele landet.         ",
-        "marketRegionDeposits": "NationWide",
-        "marketRegionDepositsInfo": "SpareBank 1 SMN er en selvstendig sparebank med lokal forankring. Vi er ledende bank i Trøndelag og på Nordvestlandet, samtidig som vi har kunder over hele landet.",
-        "bankHasOwnATM": false,
-        "plcRetriggerAt": null,
-        "company": {
-          "id": 39,
-          "deletedAt": null,
-          "modifiedAt": "2025-12-01T14:02:53.592Z",
-          "createdAt": "2025-10-14T11:13:32.437Z",
-          "slug": "sparebank_1_smn",
-          "organizationNumber": "937901003",
-          "url": "https://www.sparebank1.no/nb/smn/privat.html",
-          "name": "SpareBank 1 SMN",
-          "addressId": 39,
-          "phone": "07300",
-          "modifiedBy": "Gina",
-          "leverandorId": null,
-          "activeFrom": null,
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": true,
-          "validationErrors": null
-        }
-      },
-      "productType": {
-        "id": 10,
-        "name": "Bankinnskudd",
-        "category": "bank"
-      },
-      "type": "DepositAccount",
-      "accountType": 8,
-      "requiresCard": false,
-      "maximumDeposit": 50000000,
-      "minimumDeposit": 25000,
-      "intervalAccount": "nei",
-      "intervalAccountData": [
-        {
-          "nominalInterestRate": 4.9,
-          "thresholdInterestRate": 25000
-        }
-      ],
-      "capitalizationPeriod": 12,
-      "numberOfFreeWithdrawalsPerYear": 0,
-      "requiresMonthlySavingsAgreement": false
-    },
-    "effectiveInterestRateRaw": 4.899999999999993,
-    "interestAmountRaw": 7350,
-    "totalAmountRaw": 157350,
-    "effectiveInterestRate": 4.9,
-    "interestAmount": 7350,
-    "totalAmount": 157350,
-    "interestRateChangedAt": "2026-09-30T22:00:00.000Z"
-  },
-  {
     "id": 163502,
     "firstVersionId": 136123,
     "oldProductId": 3444713,
@@ -67370,7 +66382,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-12T17:04:46.359Z",
+      "plcLastCheckedAt": "2026-12-03T17:24:50.039Z",
       "bankCompany": {
         "id": 358,
         "fax": "",
@@ -69317,7 +68329,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:27:20.418Z",
+      "plcLastCheckedAt": "2026-12-03T17:08:13.142Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -69460,7 +68472,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:27:20.418Z",
+      "plcLastCheckedAt": "2026-12-03T17:08:13.142Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -72590,7 +71602,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:15:59.771Z",
+      "plcLastCheckedAt": "2026-12-03T17:10:06.207Z",
       "bankCompany": {
         "id": 238,
         "fax": "22865918",
@@ -73290,7 +72302,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:18:39.754Z",
+      "plcLastCheckedAt": "2026-12-03T17:18:54.199Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -73440,7 +72452,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:18:39.754Z",
+      "plcLastCheckedAt": "2026-12-03T17:18:54.199Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -73583,7 +72595,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:18:39.754Z",
+      "plcLastCheckedAt": "2026-12-03T17:18:54.199Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -73730,7 +72742,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:18:39.754Z",
+      "plcLastCheckedAt": "2026-12-03T17:18:54.199Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -73873,7 +72885,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:10:56.482Z",
+      "plcLastCheckedAt": "2026-12-03T17:04:54.686Z",
       "bankCompany": {
         "id": 334,
         "fax": "",
@@ -75508,7 +74520,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:04:26.356Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:12.322Z",
       "bankCompany": {
         "id": 272,
         "fax": "",
@@ -76712,7 +75724,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-23T17:04:51.406Z",
+      "plcLastCheckedAt": "2026-12-03T17:17:27.345Z",
       "bankCompany": {
         "id": 88,
         "fax": "32087021",
@@ -77306,7 +76318,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:12:52.881Z",
+      "plcLastCheckedAt": "2026-12-03T17:15:50.690Z",
       "bankCompany": {
         "id": 67,
         "fax": "",
@@ -77448,7 +76460,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:12:52.881Z",
+      "plcLastCheckedAt": "2026-12-03T17:15:50.690Z",
       "bankCompany": {
         "id": 67,
         "fax": "",
@@ -77598,7 +76610,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:12:52.881Z",
+      "plcLastCheckedAt": "2026-12-03T17:15:50.690Z",
       "bankCompany": {
         "id": 67,
         "fax": "",
@@ -77735,7 +76747,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:12:52.881Z",
+      "plcLastCheckedAt": "2026-12-03T17:15:50.690Z",
       "bankCompany": {
         "id": 67,
         "fax": "",
@@ -79858,7 +78870,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-03T00:05:21.602Z",
+      "plcLastCheckedAt": "2026-12-04T00:06:36.932Z",
       "bankCompany": {
         "id": 317,
         "fax": "32201165",
@@ -80024,7 +79036,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-03T00:05:21.602Z",
+      "plcLastCheckedAt": "2026-12-04T00:06:36.932Z",
       "bankCompany": {
         "id": 317,
         "fax": "32201165",
@@ -80330,7 +79342,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:10:51.200Z",
+      "plcLastCheckedAt": "2026-12-03T17:13:40.537Z",
       "bankCompany": {
         "id": 50,
         "fax": "+47 21 08 33 68",
@@ -80497,7 +79509,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:10:51.200Z",
+      "plcLastCheckedAt": "2026-12-03T17:13:40.537Z",
       "bankCompany": {
         "id": 50,
         "fax": "+47 21 08 33 68",
@@ -80664,7 +79676,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:13:52.553Z",
+      "plcLastCheckedAt": "2026-12-03T18:22:13.383Z",
       "bankCompany": {
         "id": 291,
         "fax": "62 53 46 75",
@@ -80711,7 +79723,7 @@
         "marketRegionDeposits": "NationWide",
         "marketRegionDepositsInfo": "Gir tilbud til hele landet.",
         "bankHasOwnATM": false,
-        "plcRetriggerAt": null,
+        "plcRetriggerAt": "2026-12-03T18:16:37.870Z",
         "company": {
           "id": 291,
           "deletedAt": null,
@@ -80807,7 +79819,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:13:52.553Z",
+      "plcLastCheckedAt": "2026-12-03T18:22:13.383Z",
       "bankCompany": {
         "id": 291,
         "fax": "62 53 46 75",
@@ -80854,7 +79866,7 @@
         "marketRegionDeposits": "NationWide",
         "marketRegionDepositsInfo": "Gir tilbud til hele landet.",
         "bankHasOwnATM": false,
-        "plcRetriggerAt": null,
+        "plcRetriggerAt": "2026-12-03T18:16:37.870Z",
         "company": {
           "id": 291,
           "deletedAt": null,
@@ -80950,7 +79962,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:13:52.553Z",
+      "plcLastCheckedAt": "2026-12-03T18:22:13.383Z",
       "bankCompany": {
         "id": 291,
         "fax": "62 53 46 75",
@@ -80997,7 +80009,7 @@
         "marketRegionDeposits": "NationWide",
         "marketRegionDepositsInfo": "Gir tilbud til hele landet.",
         "bankHasOwnATM": false,
-        "plcRetriggerAt": null,
+        "plcRetriggerAt": "2026-12-03T18:16:37.870Z",
         "company": {
           "id": 291,
           "deletedAt": null,
@@ -81861,7 +80873,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:14:30.562Z",
+      "plcLastCheckedAt": "2026-12-03T17:16:04.389Z",
       "bankCompany": {
         "id": 202,
         "fax": "73855001",
@@ -82054,7 +81066,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:14:30.562Z",
+      "plcLastCheckedAt": "2026-12-03T17:16:04.389Z",
       "bankCompany": {
         "id": 202,
         "fax": "73855001",
@@ -82255,7 +81267,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:14:30.562Z",
+      "plcLastCheckedAt": "2026-12-03T17:16:04.389Z",
       "bankCompany": {
         "id": 202,
         "fax": "73855001",
@@ -82459,7 +81471,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:14:30.562Z",
+      "plcLastCheckedAt": "2026-12-03T17:16:04.389Z",
       "bankCompany": {
         "id": 202,
         "fax": "73855001",
@@ -84883,7 +83895,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:03:42.599Z",
+      "plcLastCheckedAt": "2026-12-03T17:10:46.696Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -85052,7 +84064,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:29:27.816Z",
+      "plcLastCheckedAt": "2026-12-03T17:28:24.773Z",
       "bankCompany": {
         "id": 80,
         "fax": "",
@@ -86444,7 +85456,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-23T17:31:33.576Z",
+      "plcLastCheckedAt": "2026-12-03T17:44:32.209Z",
       "bankCompany": {
         "id": 90,
         "fax": "",
@@ -86997,7 +86009,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:18:39.754Z",
+      "plcLastCheckedAt": "2026-12-03T17:18:54.199Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -87286,7 +86298,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:04:26.356Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:12.322Z",
       "bankCompany": {
         "id": 272,
         "fax": "",
@@ -87439,7 +86451,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:04:26.356Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:12.322Z",
       "bankCompany": {
         "id": 272,
         "fax": "",
@@ -87591,7 +86603,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:04:26.356Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:12.322Z",
       "bankCompany": {
         "id": 272,
         "fax": "",
@@ -87734,7 +86746,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:04:26.356Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:12.322Z",
       "bankCompany": {
         "id": 272,
         "fax": "",
@@ -87877,7 +86889,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:04:26.356Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:12.322Z",
       "bankCompany": {
         "id": 272,
         "fax": "",
@@ -89412,7 +88424,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:03:42.599Z",
+      "plcLastCheckedAt": "2026-12-03T17:10:46.696Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -89589,7 +88601,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:03:42.599Z",
+      "plcLastCheckedAt": "2026-12-03T17:10:46.696Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -89766,7 +88778,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:03:42.599Z",
+      "plcLastCheckedAt": "2026-12-03T17:10:46.696Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -89938,7 +88950,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:03:42.599Z",
+      "plcLastCheckedAt": "2026-12-03T17:10:46.696Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -90367,7 +89379,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:10:56.482Z",
+      "plcLastCheckedAt": "2026-12-03T17:04:54.686Z",
       "bankCompany": {
         "id": 334,
         "fax": "",
@@ -92611,7 +91623,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:25:17.411Z",
+      "plcLastCheckedAt": "2026-12-03T17:16:29.923Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -92750,7 +91762,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:25:17.411Z",
+      "plcLastCheckedAt": "2026-12-03T17:16:29.923Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -92890,7 +91902,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:25:17.411Z",
+      "plcLastCheckedAt": "2026-12-03T17:16:29.923Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -93752,7 +92764,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-03T00:05:21.602Z",
+      "plcLastCheckedAt": "2026-12-04T00:06:36.932Z",
       "bankCompany": {
         "id": 317,
         "fax": "32201165",
@@ -93921,7 +92933,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-03T00:05:21.602Z",
+      "plcLastCheckedAt": "2026-12-04T00:06:36.932Z",
       "bankCompany": {
         "id": 317,
         "fax": "32201165",
@@ -94090,7 +93102,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-03T00:05:21.602Z",
+      "plcLastCheckedAt": "2026-12-04T00:06:36.932Z",
       "bankCompany": {
         "id": 317,
         "fax": "32201165",
@@ -94958,7 +93970,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:27:20.418Z",
+      "plcLastCheckedAt": "2026-12-03T17:08:13.142Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -95674,7 +94686,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:06:41.575Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:50.405Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -95817,7 +94829,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:06:41.575Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:50.405Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -95960,7 +94972,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:06:41.575Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:50.405Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -96103,7 +95115,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:08:13.817Z",
+      "plcLastCheckedAt": "2026-12-03T17:12:16.172Z",
       "bankCompany": {
         "id": 161,
         "fax": "",
@@ -96426,7 +95438,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:31:35.216Z",
+      "plcLastCheckedAt": "2026-12-03T17:02:31.800Z",
       "bankCompany": {
         "id": 140,
         "fax": "55919910",
@@ -96565,7 +95577,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:31:35.216Z",
+      "plcLastCheckedAt": "2026-12-03T17:02:31.800Z",
       "bankCompany": {
         "id": 140,
         "fax": "55919910",
@@ -96984,7 +95996,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:31:35.216Z",
+      "plcLastCheckedAt": "2026-12-03T17:02:31.800Z",
       "bankCompany": {
         "id": 140,
         "fax": "55919910",
@@ -97123,7 +96135,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:25:05.624Z",
+      "plcLastCheckedAt": "2026-12-03T17:03:03.742Z",
       "bankCompany": {
         "id": 277,
         "fax": "",
@@ -97291,7 +96303,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:25:05.624Z",
+      "plcLastCheckedAt": "2026-12-03T17:03:03.742Z",
       "bankCompany": {
         "id": 277,
         "fax": "",
@@ -97459,7 +96471,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:25:05.624Z",
+      "plcLastCheckedAt": "2026-12-03T17:03:03.742Z",
       "bankCompany": {
         "id": 277,
         "fax": "",
@@ -99845,7 +98857,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:12:52.881Z",
+      "plcLastCheckedAt": "2026-12-03T17:15:50.690Z",
       "bankCompany": {
         "id": 67,
         "fax": "",
@@ -99983,7 +98995,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:12:52.881Z",
+      "plcLastCheckedAt": "2026-12-03T17:15:50.690Z",
       "bankCompany": {
         "id": 67,
         "fax": "",
@@ -100452,7 +99464,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:04:26.356Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:12.322Z",
       "bankCompany": {
         "id": 272,
         "fax": "",
@@ -101045,7 +100057,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:03:42.599Z",
+      "plcLastCheckedAt": "2026-12-03T17:10:46.696Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -101214,7 +100226,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:03:42.599Z",
+      "plcLastCheckedAt": "2026-12-03T17:10:46.696Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -101548,7 +100560,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:10:51.200Z",
+      "plcLastCheckedAt": "2026-12-03T17:13:40.537Z",
       "bankCompany": {
         "id": 50,
         "fax": "+47 21 08 33 68",
@@ -101718,7 +100730,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:10:51.200Z",
+      "plcLastCheckedAt": "2026-12-03T17:13:40.537Z",
       "bankCompany": {
         "id": 50,
         "fax": "+47 21 08 33 68",
@@ -102344,7 +101356,7 @@
       "modifiedBy": "Synne",
       "publishFrom": "2026-11-26T23:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "- Ingen ytterligere innskudd er mulig etter av fastrenteavtalen er inngått \n- Uttak i bindingsperioden eller avslutning i sin helhet før bindingsperioden er over medfører et uttaksgebyr tilsvarende 2 % av uttaksbeløpet, beregnet fra uttakstidspunktet frem \n   til bindingstidens sluttdato\n- Når spareperioden er over kan du velge å inngå en ny fastrenteavtale. Hvis du velger å ikke gjøre dette overføres pengene automatisk til Sparekonto pluss.  \n- Fastrentetilbudet er avhengig av rentemarekdet og kan bli endret eller annullert med øyeblikkelig virkning uten forhåndsvarsel\n- Inngåtte fastrenter kan ikke endres",
       "ageFrom": 18,
       "ageTo": 100,
@@ -102357,7 +101369,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:02:21.075Z",
+      "plcLastCheckedAt": "2026-12-03T17:09:26.545Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -102657,7 +101669,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:17:52.413Z",
+      "plcLastCheckedAt": "2026-12-03T17:07:12.904Z",
       "bankCompany": {
         "id": 151,
         "fax": "56 99 92 05",
@@ -102794,7 +101806,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:17:52.413Z",
+      "plcLastCheckedAt": "2026-12-03T17:07:12.904Z",
       "bankCompany": {
         "id": 151,
         "fax": "56 99 92 05",
@@ -102931,7 +101943,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:17:52.413Z",
+      "plcLastCheckedAt": "2026-12-03T17:07:12.904Z",
       "bankCompany": {
         "id": 151,
         "fax": "56 99 92 05",
@@ -103023,142 +102035,6 @@
     "interestRateChangedAt": "2026-11-25T23:00:00.000Z"
   },
   {
-    "id": 166555,
-    "firstVersionId": 122919,
-    "oldProductId": 1208980,
-    "name": "Sparekonto",
-    "companyId": 151,
-    "companyName": "Avarda Bank AB NUF ",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": false,
-    "validFrom": "2026-11-25T23:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [],
-      "id": 166555,
-      "bankCompanyId": 151,
-      "productTypeId": 10,
-      "name": "Sparekonto",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": false,
-      "isSalaryRequired": false,
-      "isCurrentVersion": true,
-      "createdAt": "2026-11-26T12:58:42.711Z",
-      "createdBy": "Olivia",
-      "deletedAt": null,
-      "modifiedAt": "2026-11-27T13:07:15.841Z",
-      "modifiedBy": "Olivia",
-      "publishFrom": "2026-11-25T23:00:00.000Z",
-      "publishTo": null,
-      "isLatestVersion": true,
-      "otherConditions": "Du kan ta ut ditt sparebeløp når du vil, ved å benytte deg av vår uttaksblankett. Ønsker du å ta ut pengene dine må du bruke denne linken: \r\nhttps://tfbank.no/media/8d92b264e047ed6/uttaksblankett_tf-sparekonto_pdf.pdf\r\n\r\nInnskudd til TF Bank sparekonto foretas fra kundens konto i annen norsk bank. Det er nødvendig at kunden er disponent av konto som innbetalinger kommer fra. Kunden benytter TF Bank sitt kontonummer med sitt tilhørende og unike KID-nummer.",
-      "ageFrom": 18,
-      "ageTo": 100,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": true,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:17:52.413Z",
-      "bankCompany": {
-        "id": 151,
-        "fax": "56 99 92 05",
-        "email": "innskudd@tfbank.no",
-        "becomeCustomerURL": "https://tfbank.no/",
-        "changeBankURL": "https://tfbank.no/",
-        "changeBankEmail": "innskudd@tfbank.no",
-        "contactURL": "https://tfbank.no/",
-        "haggleEmail": "innskudd@tfbank.no",
-        "securityDepositAmount": "Innskudd opptil 1 050 000 SEK er sikret gjennom den svenske innskuddsgarantiordningen, mens alt overskytende opp til 2 mill. NOK er dekket av den norske innskuddsordningen.",
-        "depositGuaranteeSchema": "Innskudd opptil 1 050 000 SEK er sikret gjennom den svenske innskuddsgarantiordningen, mens alt overskytende opp til 2 mill. NOK er dekket av den norske innskuddsordningen.\r\nLes mer: www.bankenessikringsfond.no",
-        "smallLoansUrl": [
-          "https://tfbank.no/lan/forbrukslan"
-        ],
-        "smallLoansDailyCheck": true,
-        "smallLoansDynamicPage": false,
-        "mortgageUrl": [
-          "https://tfbank.no/"
-        ],
-        "mortgageDailyCheck": true,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [],
-        "creditcardDailyCheck": false,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [
-          "https://tfbank.no/"
-        ],
-        "dailyBankingDailyCheck": true,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://tfbank.no/innskudd/sparekonto",
-          "https://tfbank.no/innskudd/fastrentekonto"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": false,
-        "marketRegionLoans": "NationWide",
-        "marketRegionInfo": "Selskapet driver landsdekkende utlånsvirksomhet og er engasjert i forbruksfinansiering, boligfinansiering, bilfinansiering,  samt leasingfinansiering.\r\n\r\nProduktspekteret er rettet mot personkundemarkedet og næringsmarkedet.",
-        "marketRegionDeposits": "NationWide",
-        "marketRegionDepositsInfo": "Selskapet driver landsdekkende utlånsvirksomhet og er engasjert i forbruksfinansiering, boligfinansiering, bilfinansiering,  samt leasingfinansiering.\r\n\r\nProduktspekteret er rettet mot personkundemarkedet og næringsmarkedet.",
-        "bankHasOwnATM": false,
-        "plcRetriggerAt": null,
-        "company": {
-          "id": 151,
-          "deletedAt": null,
-          "modifiedAt": "2026-07-02T13:09:47.958Z",
-          "createdAt": "2025-10-14T11:13:33.202Z",
-          "slug": "avarda_bank_ab_nuf_",
-          "organizationNumber": "923194592",
-          "url": "https://tfbank.no/",
-          "name": "Avarda Bank AB NUF ",
-          "addressId": 151,
-          "phone": "05115",
-          "modifiedBy": "Külli",
-          "leverandorId": null,
-          "activeFrom": null,
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": true,
-          "validationErrors": null
-        }
-      },
-      "productType": {
-        "id": 10,
-        "name": "Bankinnskudd",
-        "category": "bank"
-      },
-      "type": "DepositAccount",
-      "accountType": 1,
-      "requiresCard": false,
-      "maximumDeposit": 2000000,
-      "minimumDeposit": 0,
-      "intervalAccount": "nei",
-      "intervalAccountData": [
-        {
-          "nominalInterestRate": 4.66,
-          "thresholdInterestRate": 0
-        }
-      ],
-      "capitalizationPeriod": 1,
-      "requiresMonthlySavingsAgreement": false
-    },
-    "effectiveInterestRateRaw": 4.760829519024634,
-    "interestAmountRaw": 7141,
-    "totalAmountRaw": 157141,
-    "effectiveInterestRate": 4.76,
-    "interestAmount": 7141,
-    "totalAmount": 157141,
-    "interestRateChangedAt": "2026-11-25T23:00:00.000Z"
-  },
-  {
     "id": 166578,
     "firstVersionId": 114927,
     "oldProductId": 3561677,
@@ -103204,7 +102080,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:13:37.751Z",
+      "plcLastCheckedAt": "2026-12-03T17:09:44.748Z",
       "bankCompany": {
         "id": 125,
         "fax": "38051521",
@@ -103342,7 +102218,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:13:37.751Z",
+      "plcLastCheckedAt": "2026-12-03T17:09:44.748Z",
       "bankCompany": {
         "id": 125,
         "fax": "38051521",
@@ -105109,7 +103985,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:13:52.553Z",
+      "plcLastCheckedAt": "2026-12-03T18:22:13.383Z",
       "bankCompany": {
         "id": 291,
         "fax": "62 53 46 75",
@@ -105156,7 +104032,7 @@
         "marketRegionDeposits": "NationWide",
         "marketRegionDepositsInfo": "Gir tilbud til hele landet.",
         "bankHasOwnATM": false,
-        "plcRetriggerAt": null,
+        "plcRetriggerAt": "2026-12-03T18:16:37.870Z",
         "company": {
           "id": 291,
           "deletedAt": null,
@@ -105256,7 +104132,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:13:52.553Z",
+      "plcLastCheckedAt": "2026-12-03T18:22:13.383Z",
       "bankCompany": {
         "id": 291,
         "fax": "62 53 46 75",
@@ -105303,7 +104179,7 @@
         "marketRegionDeposits": "NationWide",
         "marketRegionDepositsInfo": "Gir tilbud til hele landet.",
         "bankHasOwnATM": false,
-        "plcRetriggerAt": null,
+        "plcRetriggerAt": "2026-12-03T18:16:37.870Z",
         "company": {
           "id": 291,
           "deletedAt": null,
@@ -105399,7 +104275,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:13:52.553Z",
+      "plcLastCheckedAt": "2026-12-03T18:22:13.383Z",
       "bankCompany": {
         "id": 291,
         "fax": "62 53 46 75",
@@ -105446,7 +104322,7 @@
         "marketRegionDeposits": "NationWide",
         "marketRegionDepositsInfo": "Gir tilbud til hele landet.",
         "bankHasOwnATM": false,
-        "plcRetriggerAt": null,
+        "plcRetriggerAt": "2026-12-03T18:16:37.870Z",
         "company": {
           "id": 291,
           "deletedAt": null,
@@ -105550,7 +104426,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:13:52.553Z",
+      "plcLastCheckedAt": "2026-12-03T18:22:13.383Z",
       "bankCompany": {
         "id": 291,
         "fax": "62 53 46 75",
@@ -105597,7 +104473,7 @@
         "marketRegionDeposits": "NationWide",
         "marketRegionDepositsInfo": "Gir tilbud til hele landet.",
         "bankHasOwnATM": false,
-        "plcRetriggerAt": null,
+        "plcRetriggerAt": "2026-12-03T18:16:37.870Z",
         "company": {
           "id": 291,
           "deletedAt": null,
@@ -105693,7 +104569,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:13:52.553Z",
+      "plcLastCheckedAt": "2026-12-03T18:22:13.383Z",
       "bankCompany": {
         "id": 291,
         "fax": "62 53 46 75",
@@ -105740,7 +104616,7 @@
         "marketRegionDeposits": "NationWide",
         "marketRegionDepositsInfo": "Gir tilbud til hele landet.",
         "bankHasOwnATM": false,
-        "plcRetriggerAt": null,
+        "plcRetriggerAt": "2026-12-03T18:16:37.870Z",
         "company": {
           "id": 291,
           "deletedAt": null,
@@ -108487,7 +107363,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:04:26.356Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:12.322Z",
       "bankCompany": {
         "id": 272,
         "fax": "",
@@ -111102,7 +109978,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:06:41.575Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:50.405Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -111244,7 +110120,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:06:41.575Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:50.405Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -111391,7 +110267,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:06:41.575Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:50.405Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -111534,7 +110410,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:06:41.575Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:50.405Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -111677,7 +110553,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:06:41.575Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:50.405Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -111824,7 +110700,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:06:41.575Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:50.405Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -111971,7 +110847,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:06:41.575Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:50.405Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -112113,7 +110989,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:06:41.575Z",
+      "plcLastCheckedAt": "2026-12-03T17:11:50.405Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -112255,7 +111131,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:11:43.647Z",
+      "plcLastCheckedAt": "2026-12-03T17:15:23.819Z",
       "bankCompany": {
         "id": 189,
         "fax": "",
@@ -112347,5 +111223,981 @@
     "interestAmount": 6900,
     "totalAmount": 156900,
     "interestRateChangedAt": "2026-09-25T22:00:00.000Z"
+  },
+  {
+    "id": 167026,
+    "firstVersionId": 156361,
+    "oldProductId": null,
+    "name": "MedlemSpar",
+    "companyId": 140,
+    "companyName": "Fana Sparebank",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": true,
+    "validFrom": "2026-12-02T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [
+        {
+          "id": 330,
+          "name": "Bergen og Hordaland Turlag",
+          "type": "Other"
+        },
+        {
+          "id": 332,
+          "name": "Vebl",
+          "type": "HousingAssociation"
+        }
+      ],
+      "id": 167026,
+      "bankCompanyId": 140,
+      "productTypeId": 10,
+      "name": "MedlemSpar",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": true,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-12-03T07:22:35.555Z",
+      "createdBy": "Nina",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-03T12:45:38.314Z",
+      "modifiedBy": "Nina",
+      "publishFrom": "2026-12-02T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "Du må være medlem i BOB eller Bergen - og Hordaland Turlag. Det er ikke mulig å bestille kort på kontoen, og kontoen har lik pris for betalingstjenester som våre øvrige sparekontoer. Du finner prisene under \"Betalingstjenester\" i vår prisliste. Kontoen har ingen beløps- eller uttaksbegrensninger. ",
+      "ageFrom": 18,
+      "ageTo": 100,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": null,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": "2026-12-03T17:02:31.800Z",
+      "bankCompany": {
+        "id": 140,
+        "fax": "55919910",
+        "email": "post@fanasparebank.no",
+        "becomeCustomerURL": "https://www.fanasparebank.no/privat/bli-kunde/",
+        "changeBankURL": "https://www.fanasparebank.no/privat/bli-kunde/",
+        "changeBankEmail": "post@fanasparebank.no",
+        "contactURL": "https://www.fanasparebank.no/privat/kontakt/",
+        "haggleEmail": "post@fanasparebank.no",
+        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
+        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd  opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no \r\n",
+        "smallLoansUrl": [
+          "https://www.fanasparebank.no/privat/priser-og-vilkar"
+        ],
+        "smallLoansDailyCheck": true,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://www.fanasparebank.no/privat/priser-og-vilkar",
+          "https://www.fanasparebank.no/privat/bob"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [
+          "https://www.fanasparebank.no/privat/priser-og-vilkar"
+        ],
+        "creditcardDailyCheck": true,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [
+          "https://www.fanasparebank.no/privat/priser-og-vilkar"
+        ],
+        "dailyBankingDailyCheck": true,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://www.fanasparebank.no/privat/priser-og-vilkar"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "NationWide",
+        "marketRegionInfo": "Vi er en lokal sparebank med hovedkontor på Nesttun i Bergen, vi har også kontorer i Kaigaten (Bergen sentrum) og på Os. Vi tilbyr en rekke produkter innenfor lån, forsikring og sparing, i tillegg vanlige banktjenester. Gjennom å yte litt ekstra for kundene våre, får vi gode tilbakemeldinger på god service, gunstige betingelser og at alle kunder får sin egen rådgiver. ",
+        "marketRegionDeposits": "NationWide",
+        "marketRegionDepositsInfo": "Vi er en lokal sparebank med hovedkontor på Nesttun i Bergen, vi har også kontorer i Kaigaten (Bergen sentrum) og på Os. Vi tilbyr en rekke produkter innenfor lån, forsikring og sparing, i tillegg vanlige banktjenester. Gjennom å yte litt ekstra for kundene våre, får vi gode tilbakemeldinger på god service, gunstige betingelser og at alle kunder får sin egen rådgiver. ",
+        "bankHasOwnATM": false,
+        "plcRetriggerAt": null,
+        "company": {
+          "id": 140,
+          "deletedAt": null,
+          "modifiedAt": "2026-03-12T07:37:33.390Z",
+          "createdAt": "2025-10-14T11:13:33.147Z",
+          "slug": "fana_sparebank",
+          "organizationNumber": "937896859",
+          "url": "https://www.fanasparebank.no",
+          "name": "Fana Sparebank",
+          "addressId": 140,
+          "phone": "915 03411",
+          "modifiedBy": "Külli",
+          "leverandorId": null,
+          "activeFrom": null,
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": null
+        }
+      },
+      "productType": {
+        "id": 10,
+        "name": "Bankinnskudd",
+        "category": "bank"
+      },
+      "type": "DepositAccount",
+      "accountType": 1,
+      "requiresCard": false,
+      "maximumDeposit": 0,
+      "minimumDeposit": 0,
+      "intervalAccount": "rente pr intervall",
+      "intervalAccountData": [
+        {
+          "nominalInterestRate": 4.25,
+          "thresholdInterestRate": 0
+        }
+      ],
+      "capitalizationPeriod": 12,
+      "requiresMonthlySavingsAgreement": false
+    },
+    "effectiveInterestRateRaw": 4.249999999999998,
+    "interestAmountRaw": 6375,
+    "totalAmountRaw": 156375,
+    "effectiveInterestRate": 4.25,
+    "interestAmount": 6375,
+    "totalAmount": 156375,
+    "interestRateChangedAt": "2026-07-26T22:00:00.000Z"
+  },
+  {
+    "id": 167034,
+    "firstVersionId": 118778,
+    "oldProductId": 697830,
+    "name": "BSU Pluss",
+    "companyId": 40,
+    "companyName": "Vekselbanken",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-02T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 167034,
+      "bankCompanyId": 40,
+      "productTypeId": 10,
+      "name": "BSU Pluss",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-12-03T13:00:16.359Z",
+      "createdBy": "Norvald",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-03T13:22:07.621Z",
+      "modifiedBy": "Norvald",
+      "publishFrom": "2026-12-02T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "BSU ekstrem er vårt produkt der du får like gode vilkår som vanleg BSU, men der du ikkje får skattefordelen. Produktet er meint for dei som sparer til budstad, men som har fylt opp sin vanlege BSU konto. Du må vera under 34 år.",
+      "ageFrom": 13,
+      "ageTo": 33,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": true,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": "2026-12-03T17:06:51.702Z",
+      "bankCompany": {
+        "id": 40,
+        "fax": "56512747",
+        "email": "post@vekselbanken.no",
+        "becomeCustomerURL": "https://www.vekselbanken.no/bli-kunde",
+        "changeBankURL": "https://www.vekselbanken.no/bli-kunde",
+        "changeBankEmail": "post@vekselbanken.no",
+        "contactURL": "https://www.vekselbanken.no/kontakt-oss",
+        "haggleEmail": "post@vekselbanken.no",
+        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
+        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
+        "smallLoansUrl": [
+          "https://www.vekselbanken.no/priser",
+          "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Utlaan-2026/Prisliste-utln-fr-13MAI2026.pdf"
+        ],
+        "smallLoansDailyCheck": true,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://www.vekselbanken.no/priser",
+          "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Utlaan-2026/Prisliste-utln-fr-13MAI2026.pdf"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [
+          "https://www.vekselbanken.no/priser"
+        ],
+        "creditcardDailyCheck": false,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [
+          "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-produkt-og-tenester-gjeldande-fr-ny-18AUG2025.pdf"
+        ],
+        "dailyBankingDailyCheck": true,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://www.vekselbanken.no/priser",
+          "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-innskot-fr-27NOV2025.pdf"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "Local",
+        "marketRegionInfo": "Lokalbank på Voss",
+        "marketRegionDeposits": "Local",
+        "marketRegionDepositsInfo": "Lokalbank på Voss",
+        "bankHasOwnATM": true,
+        "plcRetriggerAt": null,
+        "company": {
+          "id": 40,
+          "deletedAt": null,
+          "modifiedAt": "2026-05-13T06:59:38.292Z",
+          "createdAt": "2025-10-14T11:13:32.442Z",
+          "slug": "vekselbanken",
+          "organizationNumber": "817244742",
+          "url": "https://www.vekselbanken.no/",
+          "name": "Vekselbanken",
+          "addressId": 40,
+          "phone": "56523500",
+          "modifiedBy": "Külli",
+          "leverandorId": null,
+          "activeFrom": null,
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": [
+            {
+              "code": "invalid_union",
+              "path": [
+                "bankCompany"
+              ],
+              "message": "Invalid input",
+              "unionErrors": [
+                {
+                  "name": "ZodError",
+                  "issues": [
+                    {
+                      "code": "invalid_literal",
+                      "path": [
+                        "bankCompany"
+                      ],
+                      "message": "Invalid literal value, expected false",
+                      "expected": false,
+                      "received": {
+                        "id": 40,
+                        "fax": "56512747",
+                        "email": "post@vekselbanken.no",
+                        "haggleEmail": "post@vekselbanken.no",
+                        "mortgageUrl": "https://www.vekselbanken.no/priser, https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-utln-fr-24SEP2025.pdf",
+                        "bankHasOwnATM": false,
+                        "creditcardUrl": "https://www.vekselbanken.no/priser",
+                        "smallLoansUrl": "https://www.vekselbanken.no/priser, https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-utln-fr-24SEP2025.pdf",
+                        "changeBankEmail": "post@vekselbanken.no",
+                        "dailyBankingUrl": "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-produkt-og-tenester-gjeldande-fr-ny-18AUG2025.pdf",
+                        "marketRegionInfo": "Lokalbank på Voss",
+                        "marketRegionLoans": "Local",
+                        "savingsAccountUrl": "https://www.vekselbanken.no/priser,https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-innskot-fr-2SEP2025.pdf",
+                        "mortgageDailyCheck": true,
+                        "mortgageDynamicPage": false,
+                        "creditcardDailyCheck": false,
+                        "marketRegionDeposits": "Local",
+                        "smallLoansDailyCheck": true,
+                        "creditcardDynamicPage": false,
+                        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
+                        "smallLoansDynamicPage": false,
+                        "dailyBankingDailyCheck": true,
+                        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
+                        "dailyBankingDynamicPage": false,
+                        "marketRegionDepositsInfo": "Lokalbank på Voss",
+                        "savingsAccountDailyCheck": true,
+                        "savingsAccountDynamicPage": false
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "ZodError",
+                  "issues": [
+                    {
+                      "code": "invalid_type",
+                      "path": [
+                        "bankCompany",
+                        "becomeCustomerURL"
+                      ],
+                      "message": "Bli kunde URL er påkrevd",
+                      "expected": "string",
+                      "received": "undefined"
+                    },
+                    {
+                      "code": "invalid_type",
+                      "path": [
+                        "bankCompany",
+                        "changeBankURL"
+                      ],
+                      "message": "Bytte bank URL er påkrevd",
+                      "expected": "string",
+                      "received": "undefined"
+                    },
+                    {
+                      "code": "invalid_type",
+                      "path": [
+                        "bankCompany",
+                        "contactURL"
+                      ],
+                      "message": "Kontakt URL er påkrevd",
+                      "expected": "string",
+                      "received": "undefined"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "productType": {
+        "id": 10,
+        "name": "Bankinnskudd",
+        "category": "bank"
+      },
+      "type": "DepositAccount",
+      "accountType": 2,
+      "requiresCard": false,
+      "maximumDeposit": 150000,
+      "minimumDeposit": 0,
+      "intervalAccount": "nei",
+      "intervalAccountData": [
+        {
+          "nominalInterestRate": 6.45,
+          "thresholdInterestRate": 0
+        }
+      ],
+      "capitalizationPeriod": 12,
+      "numberOfFreeWithdrawalsPerYear": 0,
+      "requiresMonthlySavingsAgreement": false
+    },
+    "effectiveInterestRateRaw": 6.45,
+    "interestAmountRaw": 9675,
+    "totalAmountRaw": 159675,
+    "effectiveInterestRate": 6.45,
+    "interestAmount": 9675,
+    "totalAmount": 159675,
+    "interestRateChangedAt": "2026-12-02T23:00:00.000Z"
+  },
+  {
+    "id": 167036,
+    "firstVersionId": 123866,
+    "oldProductId": 6274,
+    "name": "Sparekonto",
+    "companyId": 40,
+    "companyName": "Vekselbanken",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-02T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 167036,
+      "bankCompanyId": 40,
+      "productTypeId": 10,
+      "name": "Sparekonto",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-12-03T13:01:38.259Z",
+      "createdBy": "Norvald",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-03T13:22:44.200Z",
+      "modifiedBy": "Norvald",
+      "publishFrom": "2026-12-02T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "Rente avheng av innestående. Fri bruk.",
+      "ageFrom": 0,
+      "ageTo": 100,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": true,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": "2026-12-03T17:06:51.702Z",
+      "bankCompany": {
+        "id": 40,
+        "fax": "56512747",
+        "email": "post@vekselbanken.no",
+        "becomeCustomerURL": "https://www.vekselbanken.no/bli-kunde",
+        "changeBankURL": "https://www.vekselbanken.no/bli-kunde",
+        "changeBankEmail": "post@vekselbanken.no",
+        "contactURL": "https://www.vekselbanken.no/kontakt-oss",
+        "haggleEmail": "post@vekselbanken.no",
+        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
+        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
+        "smallLoansUrl": [
+          "https://www.vekselbanken.no/priser",
+          "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Utlaan-2026/Prisliste-utln-fr-13MAI2026.pdf"
+        ],
+        "smallLoansDailyCheck": true,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://www.vekselbanken.no/priser",
+          "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Utlaan-2026/Prisliste-utln-fr-13MAI2026.pdf"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [
+          "https://www.vekselbanken.no/priser"
+        ],
+        "creditcardDailyCheck": false,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [
+          "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-produkt-og-tenester-gjeldande-fr-ny-18AUG2025.pdf"
+        ],
+        "dailyBankingDailyCheck": true,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://www.vekselbanken.no/priser",
+          "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-innskot-fr-27NOV2025.pdf"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "Local",
+        "marketRegionInfo": "Lokalbank på Voss",
+        "marketRegionDeposits": "Local",
+        "marketRegionDepositsInfo": "Lokalbank på Voss",
+        "bankHasOwnATM": true,
+        "plcRetriggerAt": null,
+        "company": {
+          "id": 40,
+          "deletedAt": null,
+          "modifiedAt": "2026-05-13T06:59:38.292Z",
+          "createdAt": "2025-10-14T11:13:32.442Z",
+          "slug": "vekselbanken",
+          "organizationNumber": "817244742",
+          "url": "https://www.vekselbanken.no/",
+          "name": "Vekselbanken",
+          "addressId": 40,
+          "phone": "56523500",
+          "modifiedBy": "Külli",
+          "leverandorId": null,
+          "activeFrom": null,
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": [
+            {
+              "code": "invalid_union",
+              "path": [
+                "bankCompany"
+              ],
+              "message": "Invalid input",
+              "unionErrors": [
+                {
+                  "name": "ZodError",
+                  "issues": [
+                    {
+                      "code": "invalid_literal",
+                      "path": [
+                        "bankCompany"
+                      ],
+                      "message": "Invalid literal value, expected false",
+                      "expected": false,
+                      "received": {
+                        "id": 40,
+                        "fax": "56512747",
+                        "email": "post@vekselbanken.no",
+                        "haggleEmail": "post@vekselbanken.no",
+                        "mortgageUrl": "https://www.vekselbanken.no/priser, https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-utln-fr-24SEP2025.pdf",
+                        "bankHasOwnATM": false,
+                        "creditcardUrl": "https://www.vekselbanken.no/priser",
+                        "smallLoansUrl": "https://www.vekselbanken.no/priser, https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-utln-fr-24SEP2025.pdf",
+                        "changeBankEmail": "post@vekselbanken.no",
+                        "dailyBankingUrl": "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-produkt-og-tenester-gjeldande-fr-ny-18AUG2025.pdf",
+                        "marketRegionInfo": "Lokalbank på Voss",
+                        "marketRegionLoans": "Local",
+                        "savingsAccountUrl": "https://www.vekselbanken.no/priser,https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-innskot-fr-2SEP2025.pdf",
+                        "mortgageDailyCheck": true,
+                        "mortgageDynamicPage": false,
+                        "creditcardDailyCheck": false,
+                        "marketRegionDeposits": "Local",
+                        "smallLoansDailyCheck": true,
+                        "creditcardDynamicPage": false,
+                        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
+                        "smallLoansDynamicPage": false,
+                        "dailyBankingDailyCheck": true,
+                        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
+                        "dailyBankingDynamicPage": false,
+                        "marketRegionDepositsInfo": "Lokalbank på Voss",
+                        "savingsAccountDailyCheck": true,
+                        "savingsAccountDynamicPage": false
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "ZodError",
+                  "issues": [
+                    {
+                      "code": "invalid_type",
+                      "path": [
+                        "bankCompany",
+                        "becomeCustomerURL"
+                      ],
+                      "message": "Bli kunde URL er påkrevd",
+                      "expected": "string",
+                      "received": "undefined"
+                    },
+                    {
+                      "code": "invalid_type",
+                      "path": [
+                        "bankCompany",
+                        "changeBankURL"
+                      ],
+                      "message": "Bytte bank URL er påkrevd",
+                      "expected": "string",
+                      "received": "undefined"
+                    },
+                    {
+                      "code": "invalid_type",
+                      "path": [
+                        "bankCompany",
+                        "contactURL"
+                      ],
+                      "message": "Kontakt URL er påkrevd",
+                      "expected": "string",
+                      "received": "undefined"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "productType": {
+        "id": 10,
+        "name": "Bankinnskudd",
+        "category": "bank"
+      },
+      "type": "DepositAccount",
+      "accountType": 1,
+      "requiresCard": false,
+      "maximumDeposit": 0,
+      "minimumDeposit": 0,
+      "intervalAccount": "rente fra første krone",
+      "intervalAccountData": [
+        {
+          "nominalInterestRate": 3.5,
+          "thresholdInterestRate": 0
+        },
+        {
+          "nominalInterestRate": 3.55,
+          "thresholdInterestRate": 100000
+        },
+        {
+          "nominalInterestRate": 3.6,
+          "thresholdInterestRate": 250000
+        }
+      ],
+      "capitalizationPeriod": 12,
+      "requiresMonthlySavingsAgreement": false
+    },
+    "effectiveInterestRateRaw": 3.5500000000000087,
+    "interestAmountRaw": 5325,
+    "totalAmountRaw": 155325,
+    "effectiveInterestRate": 3.55,
+    "interestAmount": 5325,
+    "totalAmount": 155325,
+    "interestRateChangedAt": "2026-12-02T23:00:00.000Z"
+  },
+  {
+    "id": 167041,
+    "firstVersionId": 121578,
+    "oldProductId": 6284,
+    "name": "Bustad Sparing for Ungdom (BSU)",
+    "companyId": 40,
+    "companyName": "Vekselbanken",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-02T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 167041,
+      "bankCompanyId": 40,
+      "productTypeId": 10,
+      "name": "Bustad Sparing for Ungdom (BSU)",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-12-03T13:05:31.789Z",
+      "createdBy": "Norvald",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-03T13:28:08.445Z",
+      "modifiedBy": "Norvald",
+      "publishFrom": "2026-12-02T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "Fra 2021 er det kun de som ikke eier bolig som får skattefradrag når de sparer i BSU.",
+      "ageFrom": 13,
+      "ageTo": 33,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": true,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": "2026-12-03T17:06:51.702Z",
+      "bankCompany": {
+        "id": 40,
+        "fax": "56512747",
+        "email": "post@vekselbanken.no",
+        "becomeCustomerURL": "https://www.vekselbanken.no/bli-kunde",
+        "changeBankURL": "https://www.vekselbanken.no/bli-kunde",
+        "changeBankEmail": "post@vekselbanken.no",
+        "contactURL": "https://www.vekselbanken.no/kontakt-oss",
+        "haggleEmail": "post@vekselbanken.no",
+        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
+        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
+        "smallLoansUrl": [
+          "https://www.vekselbanken.no/priser",
+          "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Utlaan-2026/Prisliste-utln-fr-13MAI2026.pdf"
+        ],
+        "smallLoansDailyCheck": true,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://www.vekselbanken.no/priser",
+          "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Utlaan-2026/Prisliste-utln-fr-13MAI2026.pdf"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [
+          "https://www.vekselbanken.no/priser"
+        ],
+        "creditcardDailyCheck": false,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [
+          "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-produkt-og-tenester-gjeldande-fr-ny-18AUG2025.pdf"
+        ],
+        "dailyBankingDailyCheck": true,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://www.vekselbanken.no/priser",
+          "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-innskot-fr-27NOV2025.pdf"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "Local",
+        "marketRegionInfo": "Lokalbank på Voss",
+        "marketRegionDeposits": "Local",
+        "marketRegionDepositsInfo": "Lokalbank på Voss",
+        "bankHasOwnATM": true,
+        "plcRetriggerAt": null,
+        "company": {
+          "id": 40,
+          "deletedAt": null,
+          "modifiedAt": "2026-05-13T06:59:38.292Z",
+          "createdAt": "2025-10-14T11:13:32.442Z",
+          "slug": "vekselbanken",
+          "organizationNumber": "817244742",
+          "url": "https://www.vekselbanken.no/",
+          "name": "Vekselbanken",
+          "addressId": 40,
+          "phone": "56523500",
+          "modifiedBy": "Külli",
+          "leverandorId": null,
+          "activeFrom": null,
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": [
+            {
+              "code": "invalid_union",
+              "path": [
+                "bankCompany"
+              ],
+              "message": "Invalid input",
+              "unionErrors": [
+                {
+                  "name": "ZodError",
+                  "issues": [
+                    {
+                      "code": "invalid_literal",
+                      "path": [
+                        "bankCompany"
+                      ],
+                      "message": "Invalid literal value, expected false",
+                      "expected": false,
+                      "received": {
+                        "id": 40,
+                        "fax": "56512747",
+                        "email": "post@vekselbanken.no",
+                        "haggleEmail": "post@vekselbanken.no",
+                        "mortgageUrl": "https://www.vekselbanken.no/priser, https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-utln-fr-24SEP2025.pdf",
+                        "bankHasOwnATM": false,
+                        "creditcardUrl": "https://www.vekselbanken.no/priser",
+                        "smallLoansUrl": "https://www.vekselbanken.no/priser, https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-utln-fr-24SEP2025.pdf",
+                        "changeBankEmail": "post@vekselbanken.no",
+                        "dailyBankingUrl": "https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-produkt-og-tenester-gjeldande-fr-ny-18AUG2025.pdf",
+                        "marketRegionInfo": "Lokalbank på Voss",
+                        "marketRegionLoans": "Local",
+                        "savingsAccountUrl": "https://www.vekselbanken.no/priser,https://www.vekselbanken.no/-/media/banker/vekselbanken/prisliste-lan-innskot-og-tenester/Prisliste-innskot-fr-2SEP2025.pdf",
+                        "mortgageDailyCheck": true,
+                        "mortgageDynamicPage": false,
+                        "creditcardDailyCheck": false,
+                        "marketRegionDeposits": "Local",
+                        "smallLoansDailyCheck": true,
+                        "creditcardDynamicPage": false,
+                        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
+                        "smallLoansDynamicPage": false,
+                        "dailyBankingDailyCheck": true,
+                        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
+                        "dailyBankingDynamicPage": false,
+                        "marketRegionDepositsInfo": "Lokalbank på Voss",
+                        "savingsAccountDailyCheck": true,
+                        "savingsAccountDynamicPage": false
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "ZodError",
+                  "issues": [
+                    {
+                      "code": "invalid_type",
+                      "path": [
+                        "bankCompany",
+                        "becomeCustomerURL"
+                      ],
+                      "message": "Bli kunde URL er påkrevd",
+                      "expected": "string",
+                      "received": "undefined"
+                    },
+                    {
+                      "code": "invalid_type",
+                      "path": [
+                        "bankCompany",
+                        "changeBankURL"
+                      ],
+                      "message": "Bytte bank URL er påkrevd",
+                      "expected": "string",
+                      "received": "undefined"
+                    },
+                    {
+                      "code": "invalid_type",
+                      "path": [
+                        "bankCompany",
+                        "contactURL"
+                      ],
+                      "message": "Kontakt URL er påkrevd",
+                      "expected": "string",
+                      "received": "undefined"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "productType": {
+        "id": 10,
+        "name": "Bankinnskudd",
+        "category": "bank"
+      },
+      "type": "DepositAccount",
+      "accountType": 4,
+      "requiresCard": false,
+      "maximumDeposit": 300000,
+      "minimumDeposit": 0,
+      "intervalAccount": "nei",
+      "intervalAccountData": [
+        {
+          "nominalInterestRate": 6.45,
+          "thresholdInterestRate": 0
+        }
+      ],
+      "capitalizationPeriod": 12,
+      "numberOfFreeWithdrawalsPerYear": 0,
+      "requiresMonthlySavingsAgreement": false
+    },
+    "effectiveInterestRateRaw": 6.45,
+    "interestAmountRaw": 9675,
+    "totalAmountRaw": 159675,
+    "effectiveInterestRate": 6.45,
+    "interestAmount": 9675,
+    "totalAmount": 159675,
+    "interestRateChangedAt": "2026-12-02T23:00:00.000Z"
+  },
+  {
+    "id": 167042,
+    "firstVersionId": 122919,
+    "oldProductId": 1208980,
+    "name": "Sparekonto",
+    "companyId": 151,
+    "companyName": "Avarda Bank AB NUF ",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-02T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 167042,
+      "bankCompanyId": 151,
+      "productTypeId": 10,
+      "name": "Sparekonto",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-12-03T13:51:00.053Z",
+      "createdBy": "Olivia",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-03T14:00:20.921Z",
+      "modifiedBy": "Olivia",
+      "publishFrom": "2026-12-02T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "Du kan ta ut ditt sparebeløp når du vil, ved å benytte deg av vår uttaksblankett. Ønsker du å ta ut pengene dine må du bruke denne linken: \r\nhttps://tfbank.no/media/8d92b264e047ed6/uttaksblankett_tf-sparekonto_pdf.pdf\r\n\r\nInnskudd til TF Bank sparekonto foretas fra kundens konto i annen norsk bank. Det er nødvendig at kunden er disponent av konto som innbetalinger kommer fra. Kunden benytter TF Bank sitt kontonummer med sitt tilhørende og unike KID-nummer.",
+      "ageFrom": 18,
+      "ageTo": 100,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": true,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": "2026-12-03T17:07:12.904Z",
+      "bankCompany": {
+        "id": 151,
+        "fax": "56 99 92 05",
+        "email": "innskudd@tfbank.no",
+        "becomeCustomerURL": "https://tfbank.no/",
+        "changeBankURL": "https://tfbank.no/",
+        "changeBankEmail": "innskudd@tfbank.no",
+        "contactURL": "https://tfbank.no/",
+        "haggleEmail": "innskudd@tfbank.no",
+        "securityDepositAmount": "Innskudd opptil 1 050 000 SEK er sikret gjennom den svenske innskuddsgarantiordningen, mens alt overskytende opp til 2 mill. NOK er dekket av den norske innskuddsordningen.",
+        "depositGuaranteeSchema": "Innskudd opptil 1 050 000 SEK er sikret gjennom den svenske innskuddsgarantiordningen, mens alt overskytende opp til 2 mill. NOK er dekket av den norske innskuddsordningen.\r\nLes mer: www.bankenessikringsfond.no",
+        "smallLoansUrl": [
+          "https://tfbank.no/lan/forbrukslan"
+        ],
+        "smallLoansDailyCheck": true,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://tfbank.no/"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [],
+        "creditcardDailyCheck": false,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [
+          "https://tfbank.no/"
+        ],
+        "dailyBankingDailyCheck": true,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://tfbank.no/innskudd/sparekonto",
+          "https://tfbank.no/innskudd/fastrentekonto"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "NationWide",
+        "marketRegionInfo": "Selskapet driver landsdekkende utlånsvirksomhet og er engasjert i forbruksfinansiering, boligfinansiering, bilfinansiering,  samt leasingfinansiering.\r\n\r\nProduktspekteret er rettet mot personkundemarkedet og næringsmarkedet.",
+        "marketRegionDeposits": "NationWide",
+        "marketRegionDepositsInfo": "Selskapet driver landsdekkende utlånsvirksomhet og er engasjert i forbruksfinansiering, boligfinansiering, bilfinansiering,  samt leasingfinansiering.\r\n\r\nProduktspekteret er rettet mot personkundemarkedet og næringsmarkedet.",
+        "bankHasOwnATM": false,
+        "plcRetriggerAt": null,
+        "company": {
+          "id": 151,
+          "deletedAt": null,
+          "modifiedAt": "2026-07-02T13:09:47.958Z",
+          "createdAt": "2025-10-14T11:13:33.202Z",
+          "slug": "avarda_bank_ab_nuf_",
+          "organizationNumber": "923194592",
+          "url": "https://tfbank.no/",
+          "name": "Avarda Bank AB NUF ",
+          "addressId": 151,
+          "phone": "05115",
+          "modifiedBy": "Külli",
+          "leverandorId": null,
+          "activeFrom": null,
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": null
+        }
+      },
+      "productType": {
+        "id": 10,
+        "name": "Bankinnskudd",
+        "category": "bank"
+      },
+      "type": "DepositAccount",
+      "accountType": 1,
+      "requiresCard": false,
+      "maximumDeposit": 2000000,
+      "minimumDeposit": 0,
+      "intervalAccount": "nei",
+      "intervalAccountData": [
+        {
+          "nominalInterestRate": 4.67,
+          "thresholdInterestRate": 0
+        }
+      ],
+      "capitalizationPeriod": 1,
+      "requiresMonthlySavingsAgreement": false
+    },
+    "effectiveInterestRateRaw": 4.7712655536849224,
+    "interestAmountRaw": 7157,
+    "totalAmountRaw": 157157,
+    "effectiveInterestRate": 4.77,
+    "interestAmount": 7157,
+    "totalAmount": 157157,
+    "interestRateChangedAt": "2026-12-02T23:00:00.000Z"
   }
 ]
