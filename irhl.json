@@ -707,58 +707,64 @@
           "validated": false,
           "validationErrors": [
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "becomeCustomerURL"
               ],
-              "message": "Ugyldig URL",
-              "validation": "url"
+              "format": "url",
+              "message": "Ugyldig URL"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "becomeCustomerURL"
               ],
+              "format": "regex",
+              "origin": "string",
               "message": "Ugyldig URL",
-              "validation": "regex"
+              "pattern": "/^https?:\\/\\//i"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "changeBankURL"
               ],
-              "message": "Ugyldig URL",
-              "validation": "url"
+              "format": "url",
+              "message": "Ugyldig URL"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "changeBankURL"
               ],
+              "format": "regex",
+              "origin": "string",
               "message": "Ugyldig URL",
-              "validation": "regex"
+              "pattern": "/^https?:\\/\\//i"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "contactURL"
               ],
-              "message": "Ugyldig URL",
-              "validation": "url"
+              "format": "url",
+              "message": "Ugyldig URL"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "contactURL"
               ],
+              "format": "regex",
+              "origin": "string",
               "message": "Ugyldig URL",
-              "validation": "regex"
+              "pattern": "/^https?:\\/\\//i"
             }
           ]
         }
@@ -2136,7 +2142,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-07T17:14:40.569Z",
+      "plcLastCheckedAt": "2026-12-08T17:24:52.568Z",
       "bankCompany": {
         "id": 161,
         "fax": "",
@@ -3471,7 +3477,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-07T17:03:32.573Z",
+      "plcLastCheckedAt": "2026-12-08T17:14:28.051Z",
       "bankCompany": {
         "id": 272,
         "fax": "",
@@ -3673,7 +3679,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-07T17:07:39.320Z",
+      "plcLastCheckedAt": "2026-12-08T17:08:47.831Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -3874,7 +3880,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-04T17:08:40.651Z",
+      "plcLastCheckedAt": "2026-12-08T17:17:11.938Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -4085,7 +4091,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-04T17:08:40.651Z",
+      "plcLastCheckedAt": "2026-12-08T17:17:11.938Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -4357,58 +4363,64 @@
           "validated": false,
           "validationErrors": [
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "becomeCustomerURL"
               ],
-              "message": "Ugyldig URL",
-              "validation": "url"
+              "format": "url",
+              "message": "Ugyldig URL"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "becomeCustomerURL"
               ],
+              "format": "regex",
+              "origin": "string",
               "message": "Ugyldig URL",
-              "validation": "regex"
+              "pattern": "/^https?:\\/\\//i"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "changeBankURL"
               ],
-              "message": "Ugyldig URL",
-              "validation": "url"
+              "format": "url",
+              "message": "Ugyldig URL"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "changeBankURL"
               ],
+              "format": "regex",
+              "origin": "string",
               "message": "Ugyldig URL",
-              "validation": "regex"
+              "pattern": "/^https?:\\/\\//i"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "contactURL"
               ],
-              "message": "Ugyldig URL",
-              "validation": "url"
+              "format": "url",
+              "message": "Ugyldig URL"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "contactURL"
               ],
+              "format": "regex",
+              "origin": "string",
               "message": "Ugyldig URL",
-              "validation": "regex"
+              "pattern": "/^https?:\\/\\//i"
             }
           ]
         }
@@ -4585,58 +4597,64 @@
           "validated": false,
           "validationErrors": [
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "becomeCustomerURL"
               ],
-              "message": "Ugyldig URL",
-              "validation": "url"
+              "format": "url",
+              "message": "Ugyldig URL"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "becomeCustomerURL"
               ],
+              "format": "regex",
+              "origin": "string",
               "message": "Ugyldig URL",
-              "validation": "regex"
+              "pattern": "/^https?:\\/\\//i"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "changeBankURL"
               ],
-              "message": "Ugyldig URL",
-              "validation": "url"
+              "format": "url",
+              "message": "Ugyldig URL"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "changeBankURL"
               ],
+              "format": "regex",
+              "origin": "string",
               "message": "Ugyldig URL",
-              "validation": "regex"
+              "pattern": "/^https?:\\/\\//i"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "contactURL"
               ],
-              "message": "Ugyldig URL",
-              "validation": "url"
+              "format": "url",
+              "message": "Ugyldig URL"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "contactURL"
               ],
+              "format": "regex",
+              "origin": "string",
               "message": "Ugyldig URL",
-              "validation": "regex"
+              "pattern": "/^https?:\\/\\//i"
             }
           ]
         }
@@ -4751,7 +4769,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-04T17:17:28.822Z",
+      "plcLastCheckedAt": "2026-12-08T17:07:27.728Z",
       "bankCompany": {
         "id": 51,
         "fax": "35962601",
@@ -4943,7 +4961,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-03T17:10:46.696Z",
+      "plcLastCheckedAt": "2026-12-08T17:24:32.868Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -5360,7 +5378,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-07T17:03:32.573Z",
+      "plcLastCheckedAt": "2026-12-08T17:14:28.051Z",
       "bankCompany": {
         "id": 272,
         "fax": "",
@@ -5971,7 +5989,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-07T17:03:32.573Z",
+      "plcLastCheckedAt": "2026-12-08T17:14:28.051Z",
       "bankCompany": {
         "id": 272,
         "fax": "",
@@ -6166,7 +6184,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-07T17:03:32.573Z",
+      "plcLastCheckedAt": "2026-12-08T17:14:28.051Z",
       "bankCompany": {
         "id": 272,
         "fax": "",
@@ -6361,7 +6379,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-04T17:04:28.223Z",
+      "plcLastCheckedAt": "2026-12-08T17:13:18.857Z",
       "bankCompany": {
         "id": 238,
         "fax": "22865918",
@@ -6541,7 +6559,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-04T17:04:28.223Z",
+      "plcLastCheckedAt": "2026-12-08T17:13:18.857Z",
       "bankCompany": {
         "id": 238,
         "fax": "22865918",
@@ -6720,7 +6738,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-04T17:04:28.223Z",
+      "plcLastCheckedAt": "2026-12-08T17:13:18.857Z",
       "bankCompany": {
         "id": 238,
         "fax": "22865918",
@@ -6894,7 +6912,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-23T17:01:34.581Z",
+      "plcLastCheckedAt": "2026-12-08T17:01:00.609Z",
       "bankCompany": {
         "id": 38,
         "fax": "62971171",
@@ -7871,7 +7889,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-07T17:23:25.057Z",
+      "plcLastCheckedAt": "2026-12-08T17:30:08.228Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -8082,7 +8100,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-07T17:23:25.057Z",
+      "plcLastCheckedAt": "2026-12-08T17:30:08.228Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -8606,7 +8624,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-04T17:04:28.223Z",
+      "plcLastCheckedAt": "2026-12-08T17:13:18.857Z",
       "bankCompany": {
         "id": 238,
         "fax": "22865918",
@@ -9049,7 +9067,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-05T17:19:02.681Z",
+      "plcLastCheckedAt": "2026-12-08T17:12:39.404Z",
       "bankCompany": {
         "id": 75,
         "fax": "+ 47 38 32 00 01",
@@ -9319,7 +9337,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-05T17:19:02.681Z",
+      "plcLastCheckedAt": "2026-12-08T17:12:39.404Z",
       "bankCompany": {
         "id": 75,
         "fax": "+ 47 38 32 00 01",
@@ -10017,7 +10035,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-12T17:14:45.289Z",
+      "plcLastCheckedAt": "2026-12-08T17:32:19.672Z",
       "bankCompany": {
         "id": 41,
         "fax": "769 111 01",
@@ -11102,7 +11120,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-07T17:01:31.258Z",
+      "plcLastCheckedAt": "2026-12-08T17:20:53.172Z",
       "bankCompany": {
         "id": 40,
         "fax": "56512747",
@@ -11563,7 +11581,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-05T17:01:54.534Z",
+      "plcLastCheckedAt": "2026-12-08T17:18:20.296Z",
       "bankCompany": {
         "id": 246,
         "fax": "62949101",
@@ -11803,7 +11821,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-04T17:20:59.417Z",
+      "plcLastCheckedAt": "2026-12-08T17:19:29.570Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -11993,7 +12011,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-04T17:20:59.417Z",
+      "plcLastCheckedAt": "2026-12-08T17:19:29.570Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -12649,7 +12667,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-04T17:20:59.417Z",
+      "plcLastCheckedAt": "2026-12-08T17:19:29.570Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -12865,7 +12883,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-04T17:20:59.417Z",
+      "plcLastCheckedAt": "2026-12-08T17:19:29.570Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -13081,7 +13099,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-04T17:05:17.888Z",
+      "plcLastCheckedAt": "2026-12-08T17:19:36.236Z",
       "bankCompany": {
         "id": 361,
         "fax": "",
@@ -13361,7 +13379,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-04T17:05:17.888Z",
+      "plcLastCheckedAt": "2026-12-08T17:19:36.236Z",
       "bankCompany": {
         "id": 361,
         "fax": "",
@@ -13641,7 +13659,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-07T17:52:31.036Z",
+      "plcLastCheckedAt": "2026-12-08T17:52:06.759Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -13854,7 +13872,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-07T17:52:31.036Z",
+      "plcLastCheckedAt": "2026-12-08T17:52:06.759Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -14605,7 +14623,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-06T17:06:24.807Z",
+      "plcLastCheckedAt": "2026-12-08T17:13:42.299Z",
       "bankCompany": {
         "id": 333,
         "fax": "55600100",
@@ -14781,7 +14799,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-06T17:06:24.807Z",
+      "plcLastCheckedAt": "2026-12-08T17:13:42.299Z",
       "bankCompany": {
         "id": 333,
         "fax": "55600100",
@@ -15603,7 +15621,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-25T17:28:20.866Z",
+      "plcLastCheckedAt": "2026-12-08T17:18:47.912Z",
       "bankCompany": {
         "id": 42,
         "fax": "72409001",
@@ -15777,7 +15795,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-25T17:28:20.866Z",
+      "plcLastCheckedAt": "2026-12-08T17:18:47.912Z",
       "bankCompany": {
         "id": 42,
         "fax": "72409001",
@@ -16572,7 +16590,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:33:19.859Z",
+      "plcLastCheckedAt": "2026-12-08T17:09:07.709Z",
       "bankCompany": {
         "id": 222,
         "fax": "72830050",
@@ -16634,58 +16652,64 @@
           "validated": false,
           "validationErrors": [
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "becomeCustomerURL"
               ],
-              "message": "Ugyldig URL",
-              "validation": "url"
+              "format": "url",
+              "message": "Ugyldig URL"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "becomeCustomerURL"
               ],
+              "format": "regex",
+              "origin": "string",
               "message": "Ugyldig URL",
-              "validation": "regex"
+              "pattern": "/^https?:\\/\\//i"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "changeBankURL"
               ],
-              "message": "Ugyldig URL",
-              "validation": "url"
+              "format": "url",
+              "message": "Ugyldig URL"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "changeBankURL"
               ],
+              "format": "regex",
+              "origin": "string",
               "message": "Ugyldig URL",
-              "validation": "regex"
+              "pattern": "/^https?:\\/\\//i"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "contactURL"
               ],
-              "message": "Ugyldig URL",
-              "validation": "url"
+              "format": "url",
+              "message": "Ugyldig URL"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "contactURL"
               ],
+              "format": "regex",
+              "origin": "string",
               "message": "Ugyldig URL",
-              "validation": "regex"
+              "pattern": "/^https?:\\/\\//i"
             }
           ]
         }
@@ -16803,7 +16827,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-07T17:20:27.708Z",
+      "plcLastCheckedAt": "2026-12-08T17:14:57.552Z",
       "bankCompany": {
         "id": 67,
         "fax": "",
@@ -17725,7 +17749,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:27:53.091Z",
+      "plcLastCheckedAt": "2026-12-09T00:03:01.960Z",
       "bankCompany": {
         "id": 220,
         "fax": "",
@@ -17980,7 +18004,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:27:53.091Z",
+      "plcLastCheckedAt": "2026-12-09T00:03:01.960Z",
       "bankCompany": {
         "id": 220,
         "fax": "",
@@ -18235,7 +18259,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-07T17:50:41.426Z",
+      "plcLastCheckedAt": "2026-12-08T17:05:32.998Z",
       "bankCompany": {
         "id": 60,
         "fax": "73531521",
@@ -18458,7 +18482,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-07T17:50:41.426Z",
+      "plcLastCheckedAt": "2026-12-08T17:05:32.998Z",
       "bankCompany": {
         "id": 60,
         "fax": "73531521",
@@ -18665,7 +18689,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-04T17:17:45.838Z",
+      "plcLastCheckedAt": "2026-12-08T17:02:52.414Z",
       "bankCompany": {
         "id": 88,
         "fax": "32087021",
@@ -18947,7 +18971,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-07T17:27:37.220Z",
+      "plcLastCheckedAt": "2026-12-08T17:01:53.013Z",
       "bankCompany": {
         "id": 130,
         "fax": "37 26 92 01",
@@ -19216,7 +19240,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": null,
+      "plcLastCheckedAt": "2026-12-08T17:04:04.819Z",
       "bankCompany": {
         "id": 193,
         "fax": "",
@@ -19592,7 +19616,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": null,
+      "plcLastCheckedAt": "2026-12-08T17:04:08.964Z",
       "bankCompany": {
         "id": 313,
         "fax": "32757601",
@@ -19799,7 +19823,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:21:36.584Z",
+      "plcLastCheckedAt": "2026-12-08T17:28:27.722Z",
       "bankCompany": {
         "id": 156,
         "fax": "62494123",
@@ -21514,97 +21538,45 @@
               "path": [
                 "bankCompany"
               ],
-              "message": "Invalid input",
-              "unionErrors": [
-                {
-                  "name": "ZodError",
-                  "issues": [
-                    {
-                      "code": "invalid_literal",
-                      "path": [
-                        "bankCompany"
-                      ],
-                      "message": "Invalid literal value, expected false",
-                      "expected": false,
-                      "received": {
-                        "id": 105,
-                        "fax": "",
-                        "email": "post@valdressparebank.no",
-                        "haggleEmail": "post@valdressparebank.no",
-                        "mortgageUrl": [
-                          "https://www.valdressparebank.no/priser"
-                        ],
-                        "bankHasOwnATM": false,
-                        "creditcardUrl": [
-                          "https://www.valdressparebank.no/priser"
-                        ],
-                        "smallLoansUrl": [
-                          "https://www.valdressparebank.no/priser"
-                        ],
-                        "plcRetriggerAt": null,
-                        "changeBankEmail": "post@valdressparebank.no",
-                        "dailyBankingUrl": [
-                          "https://www.valdressparebank.no/priser"
-                        ],
-                        "marketRegionInfo": "Vårt primærområde for boliglån er  Valdres. Vi gir også boliglån til utflyttede fra vårt primærområde.",
-                        "marketRegionLoans": "Local",
-                        "savingsAccountUrl": [
-                          "https://www.valdressparebank.no/priser"
-                        ],
-                        "mortgageDailyCheck": true,
-                        "mortgageDynamicPage": false,
-                        "creditcardDailyCheck": true,
-                        "marketRegionDeposits": "Local",
-                        "smallLoansDailyCheck": true,
-                        "creditcardDynamicPage": false,
-                        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-                        "smallLoansDynamicPage": false,
-                        "dailyBankingDailyCheck": true,
-                        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank. Les mer: www.bankenessikringsfond.no",
-                        "dailyBankingDynamicPage": false,
-                        "marketRegionDepositsInfo": "Vårt primære markedsområde er  Valdres. Vi yter også banktjenester for utflyttede fra vårt primærområde. ",
-                        "savingsAccountDailyCheck": true,
-                        "savingsAccountDynamicPage": false
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "ZodError",
-                  "issues": [
-                    {
-                      "code": "invalid_type",
-                      "path": [
-                        "bankCompany",
-                        "becomeCustomerURL"
-                      ],
-                      "message": "Bli kunde URL er påkrevd",
-                      "expected": "string",
-                      "received": "undefined"
-                    },
-                    {
-                      "code": "invalid_type",
-                      "path": [
-                        "bankCompany",
-                        "changeBankURL"
-                      ],
-                      "message": "Bytte bank URL er påkrevd",
-                      "expected": "string",
-                      "received": "undefined"
-                    },
-                    {
-                      "code": "invalid_type",
-                      "path": [
-                        "bankCompany",
-                        "contactURL"
-                      ],
-                      "message": "Kontakt URL er påkrevd",
-                      "expected": "string",
-                      "received": "undefined"
-                    }
-                  ]
-                }
-              ]
+              "errors": [
+                [
+                  {
+                    "code": "invalid_value",
+                    "path": [],
+                    "values": [
+                      false
+                    ],
+                    "message": "Invalid input: expected false"
+                  }
+                ],
+                [
+                  {
+                    "code": "invalid_type",
+                    "path": [
+                      "becomeCustomerURL"
+                    ],
+                    "message": "Bli kunde URL er påkrevd",
+                    "expected": "string"
+                  },
+                  {
+                    "code": "invalid_type",
+                    "path": [
+                      "changeBankURL"
+                    ],
+                    "message": "Bytte bank URL er påkrevd",
+                    "expected": "string"
+                  },
+                  {
+                    "code": "invalid_type",
+                    "path": [
+                      "contactURL"
+                    ],
+                    "message": "Kontakt URL er påkrevd",
+                    "expected": "string"
+                  }
+                ]
+              ],
+              "message": "Invalid input"
             }
           ]
         }
@@ -21786,97 +21758,45 @@
               "path": [
                 "bankCompany"
               ],
-              "message": "Invalid input",
-              "unionErrors": [
-                {
-                  "name": "ZodError",
-                  "issues": [
-                    {
-                      "code": "invalid_literal",
-                      "path": [
-                        "bankCompany"
-                      ],
-                      "message": "Invalid literal value, expected false",
-                      "expected": false,
-                      "received": {
-                        "id": 105,
-                        "fax": "",
-                        "email": "post@valdressparebank.no",
-                        "haggleEmail": "post@valdressparebank.no",
-                        "mortgageUrl": [
-                          "https://www.valdressparebank.no/priser"
-                        ],
-                        "bankHasOwnATM": false,
-                        "creditcardUrl": [
-                          "https://www.valdressparebank.no/priser"
-                        ],
-                        "smallLoansUrl": [
-                          "https://www.valdressparebank.no/priser"
-                        ],
-                        "plcRetriggerAt": null,
-                        "changeBankEmail": "post@valdressparebank.no",
-                        "dailyBankingUrl": [
-                          "https://www.valdressparebank.no/priser"
-                        ],
-                        "marketRegionInfo": "Vårt primærområde for boliglån er  Valdres. Vi gir også boliglån til utflyttede fra vårt primærområde.",
-                        "marketRegionLoans": "Local",
-                        "savingsAccountUrl": [
-                          "https://www.valdressparebank.no/priser"
-                        ],
-                        "mortgageDailyCheck": true,
-                        "mortgageDynamicPage": false,
-                        "creditcardDailyCheck": true,
-                        "marketRegionDeposits": "Local",
-                        "smallLoansDailyCheck": true,
-                        "creditcardDynamicPage": false,
-                        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-                        "smallLoansDynamicPage": false,
-                        "dailyBankingDailyCheck": true,
-                        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank. Les mer: www.bankenessikringsfond.no",
-                        "dailyBankingDynamicPage": false,
-                        "marketRegionDepositsInfo": "Vårt primære markedsområde er  Valdres. Vi yter også banktjenester for utflyttede fra vårt primærområde. ",
-                        "savingsAccountDailyCheck": true,
-                        "savingsAccountDynamicPage": false
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "ZodError",
-                  "issues": [
-                    {
-                      "code": "invalid_type",
-                      "path": [
-                        "bankCompany",
-                        "becomeCustomerURL"
-                      ],
-                      "message": "Bli kunde URL er påkrevd",
-                      "expected": "string",
-                      "received": "undefined"
-                    },
-                    {
-                      "code": "invalid_type",
-                      "path": [
-                        "bankCompany",
-                        "changeBankURL"
-                      ],
-                      "message": "Bytte bank URL er påkrevd",
-                      "expected": "string",
-                      "received": "undefined"
-                    },
-                    {
-                      "code": "invalid_type",
-                      "path": [
-                        "bankCompany",
-                        "contactURL"
-                      ],
-                      "message": "Kontakt URL er påkrevd",
-                      "expected": "string",
-                      "received": "undefined"
-                    }
-                  ]
-                }
-              ]
+              "errors": [
+                [
+                  {
+                    "code": "invalid_value",
+                    "path": [],
+                    "values": [
+                      false
+                    ],
+                    "message": "Invalid input: expected false"
+                  }
+                ],
+                [
+                  {
+                    "code": "invalid_type",
+                    "path": [
+                      "becomeCustomerURL"
+                    ],
+                    "message": "Bli kunde URL er påkrevd",
+                    "expected": "string"
+                  },
+                  {
+                    "code": "invalid_type",
+                    "path": [
+                      "changeBankURL"
+                    ],
+                    "message": "Bytte bank URL er påkrevd",
+                    "expected": "string"
+                  },
+                  {
+                    "code": "invalid_type",
+                    "path": [
+                      "contactURL"
+                    ],
+                    "message": "Kontakt URL er påkrevd",
+                    "expected": "string"
+                  }
+                ]
+              ],
+              "message": "Invalid input"
             }
           ]
         }
@@ -23392,7 +23312,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-04T17:43:53.091Z",
+      "plcLastCheckedAt": "2026-12-08T17:47:28.331Z",
       "bankCompany": {
         "id": 145,
         "fax": "",
@@ -23841,7 +23761,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:30:10.728Z",
+      "plcLastCheckedAt": "2026-12-08T17:20:10.758Z",
       "bankCompany": {
         "id": 66,
         "fax": "56520310",
@@ -24033,7 +23953,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-03T00:03:14.399Z",
+      "plcLastCheckedAt": "2026-12-09T00:08:37.523Z",
       "bankCompany": {
         "id": 281,
         "fax": "",
@@ -24233,7 +24153,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-03T00:03:14.399Z",
+      "plcLastCheckedAt": "2026-12-09T00:08:37.523Z",
       "bankCompany": {
         "id": 281,
         "fax": "",
@@ -24433,7 +24353,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-03T00:03:14.399Z",
+      "plcLastCheckedAt": "2026-12-09T00:08:37.523Z",
       "bankCompany": {
         "id": 281,
         "fax": "",
@@ -24633,7 +24553,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-03T00:03:14.399Z",
+      "plcLastCheckedAt": "2026-12-09T00:08:37.523Z",
       "bankCompany": {
         "id": 281,
         "fax": "",
@@ -25667,7 +25587,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:25:53.863Z",
+      "plcLastCheckedAt": "2026-12-08T17:11:23.322Z",
       "bankCompany": {
         "id": 280,
         "fax": "32023901",
@@ -26628,7 +26548,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-07T17:04:44.723Z",
+      "plcLastCheckedAt": "2026-12-08T17:23:57.085Z",
       "bankCompany": {
         "id": 194,
         "fax": "32113301",
@@ -26839,7 +26759,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-07T17:04:44.723Z",
+      "plcLastCheckedAt": "2026-12-08T17:23:57.085Z",
       "bankCompany": {
         "id": 194,
         "fax": "32113301",
@@ -27113,94 +27033,45 @@
               "path": [
                 "bankCompany"
               ],
-              "message": "Invalid input",
-              "unionErrors": [
-                {
-                  "name": "ZodError",
-                  "issues": [
-                    {
-                      "code": "invalid_literal",
-                      "path": [
-                        "bankCompany"
-                      ],
-                      "message": "Invalid literal value, expected false",
-                      "expected": false,
-                      "received": {
-                        "id": 187,
-                        "fax": "72404000",
-                        "email": "post@oppdalsbanken.no",
-                        "haggleEmail": "post@oppdalsbanken.no",
-                        "mortgageUrl": [
-                          "https://oppdalsbanken.no/priser"
-                        ],
-                        "bankHasOwnATM": false,
-                        "creditcardUrl": [],
-                        "smallLoansUrl": [],
-                        "plcRetriggerAt": null,
-                        "changeBankEmail": "post@oppdalsbanken.no",
-                        "dailyBankingUrl": [
-                          "https://oppdalsbanken.no/priser"
-                        ],
-                        "marketRegionInfo": "Vi skal være det naturlige bankvalget for alle i Oppdal og vi skal være en viktig bidragsyter og medspiller for å utvikle bygda videre.\r\n            ",
-                        "marketRegionLoans": "NationWide",
-                        "savingsAccountUrl": [
-                          "https://oppdalsbanken.no/priser",
-                          "https://www.oppdalsbanken.no/dagligbank/fastrentekonto"
-                        ],
-                        "mortgageDailyCheck": false,
-                        "mortgageDynamicPage": false,
-                        "creditcardDailyCheck": false,
-                        "marketRegionDeposits": "NationWide",
-                        "smallLoansDailyCheck": false,
-                        "creditcardDynamicPage": false,
-                        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-                        "smallLoansDynamicPage": false,
-                        "dailyBankingDailyCheck": false,
-                        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
-                        "dailyBankingDynamicPage": false,
-                        "marketRegionDepositsInfo": "Vi skal være det naturlige bankvalget for alle i Oppdal og vi skal være en viktig bidragsyter og medspiller for å utvikle bygda videre.\r\n            ",
-                        "savingsAccountDailyCheck": true,
-                        "savingsAccountDynamicPage": false
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "ZodError",
-                  "issues": [
-                    {
-                      "code": "invalid_type",
-                      "path": [
-                        "bankCompany",
-                        "becomeCustomerURL"
-                      ],
-                      "message": "Bli kunde URL er påkrevd",
-                      "expected": "string",
-                      "received": "undefined"
-                    },
-                    {
-                      "code": "invalid_type",
-                      "path": [
-                        "bankCompany",
-                        "changeBankURL"
-                      ],
-                      "message": "Bytte bank URL er påkrevd",
-                      "expected": "string",
-                      "received": "undefined"
-                    },
-                    {
-                      "code": "invalid_type",
-                      "path": [
-                        "bankCompany",
-                        "contactURL"
-                      ],
-                      "message": "Kontakt URL er påkrevd",
-                      "expected": "string",
-                      "received": "undefined"
-                    }
-                  ]
-                }
-              ]
+              "errors": [
+                [
+                  {
+                    "code": "invalid_value",
+                    "path": [],
+                    "values": [
+                      false
+                    ],
+                    "message": "Invalid input: expected false"
+                  }
+                ],
+                [
+                  {
+                    "code": "invalid_type",
+                    "path": [
+                      "becomeCustomerURL"
+                    ],
+                    "message": "Bli kunde URL er påkrevd",
+                    "expected": "string"
+                  },
+                  {
+                    "code": "invalid_type",
+                    "path": [
+                      "changeBankURL"
+                    ],
+                    "message": "Bytte bank URL er påkrevd",
+                    "expected": "string"
+                  },
+                  {
+                    "code": "invalid_type",
+                    "path": [
+                      "contactURL"
+                    ],
+                    "message": "Kontakt URL er påkrevd",
+                    "expected": "string"
+                  }
+                ]
+              ],
+              "message": "Invalid input"
             }
           ]
         }
@@ -27394,58 +27265,64 @@
           "validated": false,
           "validationErrors": [
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "becomeCustomerURL"
               ],
-              "message": "Ugyldig URL",
-              "validation": "url"
+              "format": "url",
+              "message": "Ugyldig URL"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "becomeCustomerURL"
               ],
+              "format": "regex",
+              "origin": "string",
               "message": "Ugyldig URL",
-              "validation": "regex"
+              "pattern": "/^https?:\\/\\//i"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "changeBankURL"
               ],
-              "message": "Ugyldig URL",
-              "validation": "url"
+              "format": "url",
+              "message": "Ugyldig URL"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "changeBankURL"
               ],
+              "format": "regex",
+              "origin": "string",
               "message": "Ugyldig URL",
-              "validation": "regex"
+              "pattern": "/^https?:\\/\\//i"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "contactURL"
               ],
-              "message": "Ugyldig URL",
-              "validation": "url"
+              "format": "url",
+              "message": "Ugyldig URL"
             },
             {
-              "code": "invalid_string",
+              "code": "invalid_format",
               "path": [
                 "bankCompany",
                 "contactURL"
               ],
+              "format": "regex",
+              "origin": "string",
               "message": "Ugyldig URL",
-              "validation": "regex"
+              "pattern": "/^https?:\\/\\//i"
             }
           ]
         }
@@ -27730,7 +27607,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": null,
+      "plcLastCheckedAt": "2026-12-08T17:12:14.192Z",
       "bankCompany": {
         "id": 180,
         "fax": "",
@@ -27953,7 +27830,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": null,
+      "plcLastCheckedAt": "2026-12-08T17:14:57.552Z",
       "bankCompany": {
         "id": 67,
         "fax": "",
