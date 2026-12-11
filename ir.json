@@ -332,7 +332,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-03T17:31:42.821Z",
+      "plcLastCheckedAt": "2026-12-11T17:40:45.412Z",
       "bankCompany": {
         "id": 137,
         "fax": "",
@@ -2938,7 +2938,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:03:35.426Z",
+      "plcLastCheckedAt": "2026-12-11T17:04:45.546Z",
       "bankCompany": {
         "id": 156,
         "fax": "62494123",
@@ -3418,7 +3418,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:08:36.632Z",
+      "plcLastCheckedAt": "2026-12-11T17:09:21.605Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -3582,7 +3582,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:08:36.632Z",
+      "plcLastCheckedAt": "2026-12-11T17:09:21.605Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -5275,7 +5275,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:13:09.110Z",
+      "plcLastCheckedAt": "2026-12-11T17:14:14.131Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -7452,7 +7452,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:20:48.125Z",
+      "plcLastCheckedAt": "2026-12-11T17:20:55.481Z",
       "bankCompany": {
         "id": 34,
         "fax": "",
@@ -7948,7 +7948,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-04T17:49:27.272Z",
+      "plcLastCheckedAt": "2026-12-11T17:58:36.233Z",
       "bankCompany": {
         "id": 153,
         "fax": "72 52 30 41",
@@ -9950,7 +9950,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-04T17:49:27.272Z",
+      "plcLastCheckedAt": "2026-12-11T17:58:36.233Z",
       "bankCompany": {
         "id": 153,
         "fax": "72 52 30 41",
@@ -10615,7 +10615,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:02:14.850Z",
+      "plcLastCheckedAt": "2026-12-11T17:02:12.215Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -10771,7 +10771,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:02:14.850Z",
+      "plcLastCheckedAt": "2026-12-11T17:02:12.215Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -10918,7 +10918,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:02:14.850Z",
+      "plcLastCheckedAt": "2026-12-11T17:02:12.215Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -11206,7 +11206,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T00:02:30.183Z",
+      "plcLastCheckedAt": "2026-12-11T00:03:22.818Z",
       "bankCompany": {
         "id": 293,
         "fax": "74312861",
@@ -11345,7 +11345,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T00:02:30.183Z",
+      "plcLastCheckedAt": "2026-12-11T00:03:22.818Z",
       "bankCompany": {
         "id": 293,
         "fax": "74312861",
@@ -12651,7 +12651,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:02:46.938Z",
+      "plcLastCheckedAt": "2026-12-11T17:03:08.408Z",
       "bankCompany": {
         "id": 284,
         "fax": "",
@@ -12790,7 +12790,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:02:46.938Z",
+      "plcLastCheckedAt": "2026-12-11T17:03:08.408Z",
       "bankCompany": {
         "id": 284,
         "fax": "",
@@ -12929,7 +12929,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:02:46.938Z",
+      "plcLastCheckedAt": "2026-12-11T17:03:08.408Z",
       "bankCompany": {
         "id": 284,
         "fax": "",
@@ -15131,7 +15131,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-10-14T03:38:19.930Z",
+      "plcLastCheckedAt": "2026-12-11T04:33:33.947Z",
       "bankCompany": {
         "id": 111,
         "fax": "35962661",
@@ -15409,7 +15409,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-09T17:03:59.603Z",
+      "plcLastCheckedAt": "2026-12-11T17:04:26.963Z",
       "bankCompany": {
         "id": 88,
         "fax": "32087021",
@@ -15696,7 +15696,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:34:42.129Z",
+      "plcLastCheckedAt": "2026-12-11T17:36:04.806Z",
       "bankCompany": {
         "id": 259,
         "fax": "21 54 44 01",
@@ -16273,7 +16273,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-09T17:23:08.352Z",
+      "plcLastCheckedAt": "2026-12-11T17:23:26.510Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -16422,7 +16422,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-09T17:23:08.352Z",
+      "plcLastCheckedAt": "2026-12-11T17:23:26.510Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -16580,7 +16580,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:32:25.025Z",
+      "plcLastCheckedAt": "2026-12-11T17:33:53.331Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -17019,7 +17019,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:32:25.025Z",
+      "plcLastCheckedAt": "2026-12-11T17:33:53.331Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -17333,7 +17333,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:03:35.426Z",
+      "plcLastCheckedAt": "2026-12-11T17:04:45.546Z",
       "bankCompany": {
         "id": 156,
         "fax": "62494123",
@@ -18194,7 +18194,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:25:09.019Z",
+      "plcLastCheckedAt": "2026-12-11T17:26:46.927Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -18338,7 +18338,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:25:09.019Z",
+      "plcLastCheckedAt": "2026-12-11T17:26:46.927Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -20491,7 +20491,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:55:04.276Z",
+      "plcLastCheckedAt": "2026-12-11T17:56:36.243Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -20863,7 +20863,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:24:35.205Z",
+      "plcLastCheckedAt": "2026-12-11T17:26:16.987Z",
       "bankCompany": {
         "id": 235,
         "fax": "",
@@ -21089,7 +21089,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:24:35.205Z",
+      "plcLastCheckedAt": "2026-12-11T17:26:16.987Z",
       "bankCompany": {
         "id": 235,
         "fax": "",
@@ -22547,7 +22547,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:44:24.821Z",
+      "plcLastCheckedAt": "2026-12-11T17:46:01.967Z",
       "bankCompany": {
         "id": 242,
         "fax": "74 80 26 30",
@@ -22714,7 +22714,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:44:24.821Z",
+      "plcLastCheckedAt": "2026-12-11T17:46:01.967Z",
       "bankCompany": {
         "id": 242,
         "fax": "74 80 26 30",
@@ -22881,7 +22881,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-04T17:04:49.760Z",
+      "plcLastCheckedAt": "2026-12-11T17:13:37.142Z",
       "bankCompany": {
         "id": 277,
         "fax": "",
@@ -23050,7 +23050,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:38:14.910Z",
+      "plcLastCheckedAt": "2026-12-11T17:46:12.665Z",
       "bankCompany": {
         "id": 335,
         "fax": "",
@@ -23217,7 +23217,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:38:14.910Z",
+      "plcLastCheckedAt": "2026-12-11T17:46:12.665Z",
       "bankCompany": {
         "id": 335,
         "fax": "",
@@ -25465,7 +25465,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:02:46.938Z",
+      "plcLastCheckedAt": "2026-12-11T17:03:08.408Z",
       "bankCompany": {
         "id": 284,
         "fax": "",
@@ -27857,7 +27857,7 @@
       "modifiedBy": "Ole Jacob",
       "publishFrom": "2026-04-23T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Dersom antall uttak per år overstiger 12, gjøres videre uttak gebyrfritt ved å kontakte banken.",
       "ageFrom": 18,
       "ageTo": 100,
@@ -28365,7 +28365,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:02:14.850Z",
+      "plcLastCheckedAt": "2026-12-11T17:02:12.215Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -31325,7 +31325,7 @@
       "modifiedBy": "Pål-Fredrik",
       "publishFrom": "2026-08-03T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Alle uttak eller avslutning av konto krever 31 dagers oppsigelse.",
       "ageFrom": 18,
       "ageTo": 100,
@@ -31347,7 +31347,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-10-14T03:38:19.930Z",
+      "plcLastCheckedAt": "2026-12-11T04:33:33.947Z",
       "bankCompany": {
         "id": 111,
         "fax": "35962661",
@@ -31475,7 +31475,7 @@
       "modifiedBy": "Pål-Fredrik",
       "publishFrom": "2026-08-03T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "",
       "ageFrom": 18,
       "ageTo": 100,
@@ -31497,7 +31497,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-10-14T03:38:19.930Z",
+      "plcLastCheckedAt": "2026-12-11T04:33:33.947Z",
       "bankCompany": {
         "id": 111,
         "fax": "35962661",
@@ -31625,7 +31625,7 @@
       "modifiedBy": "Pål-Fredrik",
       "publishFrom": "2026-08-03T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Ingen uttaksbegrensninger",
       "ageFrom": 18,
       "ageTo": 100,
@@ -31647,7 +31647,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-10-14T03:38:19.930Z",
+      "plcLastCheckedAt": "2026-12-11T04:33:33.947Z",
       "bankCompany": {
         "id": 111,
         "fax": "35962661",
@@ -32854,7 +32854,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:25:19.881Z",
+      "plcLastCheckedAt": "2026-12-11T17:24:40.477Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -33003,7 +33003,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:25:19.881Z",
+      "plcLastCheckedAt": "2026-12-11T17:24:40.477Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -33475,7 +33475,7 @@
       "modifiedBy": "Arild",
       "publishFrom": "2026-07-13T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Renten gjelder fra første krone når saldo overstiger angitt beløpsgrense. 12 frie uttak pr. år i tillegg til fjorårets rente. Ved uttak utover dette belastes 0,5% av uttaksbeløpet.",
       "ageFrom": 0,
       "ageTo": 100,
@@ -33497,7 +33497,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:55:04.276Z",
+      "plcLastCheckedAt": "2026-12-11T17:56:36.243Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -33640,7 +33640,7 @@
       "modifiedBy": "Arild",
       "publishFrom": "2026-07-13T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Sparekonto UNG kan man ha helt til man er 33 år. Da erstattet produktet med Sparekonto 34+",
       "ageFrom": 0,
       "ageTo": 33,
@@ -33662,7 +33662,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:55:04.276Z",
+      "plcLastCheckedAt": "2026-12-11T17:56:36.243Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -33793,7 +33793,7 @@
       "modifiedBy": "Arild",
       "publishFrom": "2026-07-13T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Renten gjelder fra første krone når saldo overstiger angitt beløpsgrense. 6 frie uttak pr. år i tillegg til fjorårets rente. Ved uttak utover dette belastes 0,5% av uttaksbeløpet.",
       "ageFrom": 0,
       "ageTo": 100,
@@ -33815,7 +33815,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:55:04.276Z",
+      "plcLastCheckedAt": "2026-12-11T17:56:36.243Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -33958,7 +33958,7 @@
       "modifiedBy": "Arild",
       "publishFrom": "2026-07-13T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "For å opprette/ha BSUx2 må du være over 15 år og ha en aktiv ordinær BSU konto i Spareskillingsbanken.\r\n• Maks. sparebeløp, årlig og totalt, er samme som for ordinær BSU konto.\r\n• Bruk av oppsparte midler på BSUx2 følger samme vilkår som ordinær BSU konto (boligformål).\r\n• Dersom kontrakten brytes (dvs. uttak til annet enn boligformål eller overføring til annen bank) beregnes et uttaksgebyr tilsvarende tilleggsrenter som er lagt til kontoen tidligere år og som er opptjent inneværende år. Grunnrenten, som beholdes, tilsvarer vanlig sparerente.\r\n• Uttak til boligformål må meldes til banken minst 30 dager før uttak.\r\n• BSUx2 forrentes med grunnrenten når kontoeier passerer 34 år.\r\n• BSUx2 gir ikke skattefradrag.",
       "ageFrom": 15,
       "ageTo": 33,
@@ -33980,7 +33980,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:55:04.276Z",
+      "plcLastCheckedAt": "2026-12-11T17:56:36.243Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -34111,7 +34111,7 @@
       "modifiedBy": "Arild",
       "publishFrom": "2026-07-13T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Fra 2021 er det kun de som ikke eier bolig som får skattefradrag når de sparer i BSU.",
       "ageFrom": 13,
       "ageTo": 33,
@@ -34133,7 +34133,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:55:04.276Z",
+      "plcLastCheckedAt": "2026-12-11T17:56:36.243Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -34264,7 +34264,7 @@
       "modifiedBy": "Arild",
       "publishFrom": "2026-07-13T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Uttak må meldes banken minimum 31 dager før uttak. Hele eller deler av innestående Beløp kan sies opp. Det kan kun være en aktiv oppsigelse på samme tid. Ved uttak uten oppsigelse belastes 3,0% av uttaksbeløpet. Renten gjelder fra første krone når saldo overstiger angitt beløpsgrense.",
       "ageFrom": 0,
       "ageTo": 100,
@@ -34286,7 +34286,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:55:04.276Z",
+      "plcLastCheckedAt": "2026-12-11T17:56:36.243Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -34609,7 +34609,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:44:24.821Z",
+      "plcLastCheckedAt": "2026-12-11T17:46:01.967Z",
       "bankCompany": {
         "id": 242,
         "fax": "74 80 26 30",
@@ -34766,7 +34766,7 @@
       "modifiedBy": "Lars",
       "publishFrom": "2026-07-21T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Spare+ er trygg og forutsigbar sparing til god rente og uten risiko. Ønsker du å ta ut penger, er det bare å gi oss beskjed 31 dager før du ønsker pengene utbetalt.",
       "ageFrom": 18,
       "ageTo": 100,
@@ -34926,7 +34926,7 @@
       "modifiedBy": "Lars",
       "publishFrom": "2026-07-21T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "En depositumskonto opprettes ved leie av bolig, og disponeres av utleier og leietaker i fellesskap. For å opprette depositumskonto må husleien betales til en konto hos oss. Kontoen blir opprettet på bakgrunn av leiekontrakten. Vi må ha kopi av leiekontrakten for å opprette kontoen. Ved opprettelse av depositumskonto må fødsels- eller organisasjonsnummer på alle parter være med. Når leieforholdet opphører må begge parter avslutte kontoen skriftlig. Rentene utbetales til leietaker sammen med depositumsbeløpet, eller etter avtale. Det forutsettes at utleier er kunde hos oss ved opprettelse av depositumskonto.",
       "ageFrom": 18,
       "ageTo": 100,
@@ -35079,7 +35079,7 @@
       "modifiedBy": "Lars",
       "publishFrom": "2026-07-21T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Høyrentekontoen passer for deg som ønsker en god rente på sparepengene dine. Vi har ingen bindingstid, og 4 gebyrfrie uttak i året. Hvis du allerede er kunde, kan du selv opprette Høyrentekontoen i nettbanken under \"Konto\". Ønsker du å bli kunde må du først registrere deg, og deretter gå inn i nettbanken for å opprette Høyrentekontoen.",
       "ageFrom": 1,
       "ageTo": 100,
@@ -35686,7 +35686,7 @@
       "modifiedBy": "Kari",
       "publishFrom": "2026-07-21T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "2 gebyrfrie uttak pr. år + siste års rente, ut over dette 1 % uttaksgebyr. 1 mnd oppsigelse, gjelder også ved enkeltuttak. Maks 5.000.000,00. Minimum 100.000.",
       "ageFrom": 18,
       "ageTo": 100,
@@ -35708,7 +35708,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-23T17:01:55.256Z",
+      "plcLastCheckedAt": "2026-12-11T17:25:51.297Z",
       "bankCompany": {
         "id": 102,
         "fax": "37929201",
@@ -35845,7 +35845,7 @@
       "modifiedBy": "Kari",
       "publishFrom": "2026-07-21T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "EH-sparekonto passer for deg som ønsker å ha penger i reserve. Du får noe høyere rente enn på en vanlig brukskonto. Renten beregnes fra første krone ved passering av intervall. Man har mulighet for 12 uttak i året, i tillegg kan man fritt ta ut fjorårets rente. Uttak ut over dette 2 % gebyr.",
       "ageFrom": 0,
       "ageTo": 100,
@@ -35867,7 +35867,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-23T17:01:55.256Z",
+      "plcLastCheckedAt": "2026-12-11T17:25:51.297Z",
       "bankCompany": {
         "id": 102,
         "fax": "37929201",
@@ -35996,7 +35996,7 @@
       "modifiedBy": "Kari",
       "publishFrom": "2026-07-21T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Fordeler med BSU-konto; Høy rente fra første krone. Spare inntil 27.500 i året, dvs ca 2.292,- kroner pr. måned. Du får tilbake 20% av det årlige sparebeløpet som skattefradrag på arbeidsinntekt. Det betyr at for hver 1 000-lapp du sparer, reduseres skatten med 200 kroner. Bankens beste sparetilbud til ungdom. Får egenkapital til kjøp av bolig, eller du kan nedbetale boliglånet. Ektefeller og samboere kan opprette hver sin BSU-konto. Hvordan oppretter jeg BSU konto? Ta kontakt med banken som oppretter konto for deg. Du kan flytte BSU-konto fra en annen bank. Vi blir enige om hvor mye du ønsker å spare hver måned. Du binder deg ikke til sparebeløpet, det kan justeres om din økonomiske situasjon endrer seg. Hvorfor skal jeg spare i BSU? Myndighetene krever at du har 10% egenkapital ved boligkjøp. Totalt kan du spare 300.000,- på en BSU konto. Renter kommer i tillegg. Det lønner seg å utnytte sparingen maksimalt hvert år. Sparebeløpet og renter kan bare brukes til kjøp av ny bolig, eller til nedbetaling av lån på en bolig som var ny for deg etter at BSU-sparingen ble startet. Dersom du tar ut pengene uten å bruke dem til bolig som beskrevet, må du betale tilbake skattefordelen du har fått. Fra 2021 er det kun de som ikke eier bolig som får skattefradrag når de sparer i BSU.\n\n",
       "ageFrom": 13,
       "ageTo": 33,
@@ -36020,7 +36020,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-23T17:01:55.256Z",
+      "plcLastCheckedAt": "2026-12-11T17:25:51.297Z",
       "bankCompany": {
         "id": 102,
         "fax": "37929201",
@@ -36145,7 +36145,7 @@
       "modifiedBy": "Nina",
       "publishFrom": "2026-07-26T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Sparekonto er en sparekonto som gir en trygg plassering samtidig som det er den av våre standard innskuddsprodukter som gir høyest rente. Det er innlagt stigende rente med stigende beløp. Sparekonto er beregnet for deg som vil starte sparingen uansett beløpsstørrelse og uavhengig av fastlagt sparetid.",
       "ageFrom": 18,
       "ageTo": 100,
@@ -36301,7 +36301,7 @@
       "modifiedBy": "Nina",
       "publishFrom": "2026-07-26T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "",
       "ageFrom": 18,
       "ageTo": 100,
@@ -36457,7 +36457,7 @@
       "modifiedBy": "Nina",
       "publishFrom": "2026-07-26T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Bufferkonto er en ekstra god sparekonto hvor du sparer opp penger som gir en ekstra trygghet når uforutsette hendelser og utgifter oppstår.",
       "ageFrom": 18,
       "ageTo": 100,
@@ -36756,7 +36756,7 @@
       "modifiedBy": "Nina",
       "publishFrom": "2026-07-26T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "",
       "ageFrom": 18,
       "ageTo": 100,
@@ -36908,7 +36908,7 @@
       "modifiedBy": "Nina",
       "publishFrom": "2026-07-26T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Himla bra sparekonto til himla konkurransedyktig rente. Det er ikke mulig å ha et kundeforhold i Himla og Fana Sparebank samtidig.",
       "ageFrom": 18,
       "ageTo": 100,
@@ -36930,7 +36930,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-03T17:31:42.821Z",
+      "plcLastCheckedAt": "2026-12-11T17:40:45.412Z",
       "bankCompany": {
         "id": 137,
         "fax": "",
@@ -39246,7 +39246,7 @@
       "modifiedBy": "Pål",
       "publishFrom": "2026-07-29T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Max årlig sparebeløp kr 27.500 Max totalt sparebeløp kr 300.000. BSU Pluss-konto betinger BSU-konto og lønnskonto med lønnsinngang i Hegra Sparebank.",
       "ageFrom": 18,
       "ageTo": 33,
@@ -39270,7 +39270,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:44:24.821Z",
+      "plcLastCheckedAt": "2026-12-11T17:46:01.967Z",
       "bankCompany": {
         "id": 242,
         "fax": "74 80 26 30",
@@ -39423,7 +39423,7 @@
       "modifiedBy": "Pål",
       "publishFrom": "2026-07-29T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Plasseringskonto er kontoen for sparepengene dine, og for fast månedlig sparing for bygging av bufferkapital. Sparepengene dine setter du på plasseringskonto med god rente. Vi anbefaler fast månedlig sparing til plasseringskontoen for å bygge opp bufferkapital. På plasseringskontoen får du rente avhengig av hvor stort beløp som står på kontoen. Renten beregnes fra første krone, og avhenger av hvor stort beløp du har innestående på kontoen. Jo større innskudd, desto bedre rente.",
       "ageFrom": 0,
       "ageTo": 150,
@@ -39445,7 +39445,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:44:24.821Z",
+      "plcLastCheckedAt": "2026-12-11T17:46:01.967Z",
       "bankCompany": {
         "id": 242,
         "fax": "74 80 26 30",
@@ -39606,7 +39606,7 @@
       "modifiedBy": "Pål",
       "publishFrom": "2026-07-29T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "",
       "ageFrom": 18,
       "ageTo": 100,
@@ -39628,7 +39628,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:44:24.821Z",
+      "plcLastCheckedAt": "2026-12-11T17:46:01.967Z",
       "bankCompany": {
         "id": 242,
         "fax": "74 80 26 30",
@@ -39792,7 +39792,7 @@
       "modifiedBy": "Pål",
       "publishFrom": "2026-07-29T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Konto betinger brukskonto med lønnsinngang.\r\nStart månedlig sparing til BSU! Med et trekk på 2292 kroner hver måned fyller du BSU-kvoten og får 2 750 kroner i fradrag på skatten - hvert år du sparer! Samtidig opparbeider du deg egenkapital til boligkjøp - og lånerett i banken den dagen du skal kjøpe din første bolig! Boligsparing for ungdom er for kunder under 34 år, og som har skattbar inntekt. Kontoen gir svært god rente, samtidig som du får skattefradrag på 20 % av det beløpet du sparer hvert år. Du kan trekke fra inntil 2 750 kroner på skatten hvert år du sparer i BSU! Max sparing pr år er 27 500 kroner. Skattefradrag på 20% av årlig sparebeløp. Max totalt sparebeløp er 300 000 kroner. Du avgjør selv om og hvor mye du vil spare hvert år. Du kan spare i BSU til og med det året du fyller 33 år. Innskuddet kan bare brukes til boligformål, og kontoen må være åpnet før du kjøper boligen du skal bruke innskuddet på. Tips: Foreldre kan selvsagt legge inn fast sparing til BSU-konto for sine voksne barn dersom de unge har stram økonomi og liten sparemulighet. Det er da den personen BSU-kontoen står på som får skattefradraget. Gavemottakeren må ha skattbar inntekt for å kunne nyttiggjøre seg skattefradraget i BSU-ordningen. Fra 2021 er det kun de som ikke eier bolig som får skattefradrag når de sparer i BSU.",
       "ageFrom": 13,
       "ageTo": 33,
@@ -39814,7 +39814,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:44:24.821Z",
+      "plcLastCheckedAt": "2026-12-11T17:46:01.967Z",
       "bankCompany": {
         "id": 242,
         "fax": "74 80 26 30",
@@ -40602,7 +40602,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:24:35.205Z",
+      "plcLastCheckedAt": "2026-12-11T17:26:16.987Z",
       "bankCompany": {
         "id": 235,
         "fax": "",
@@ -40835,7 +40835,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:24:35.205Z",
+      "plcLastCheckedAt": "2026-12-11T17:26:16.987Z",
       "bankCompany": {
         "id": 235,
         "fax": "",
@@ -41084,7 +41084,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:24:35.205Z",
+      "plcLastCheckedAt": "2026-12-11T17:26:16.987Z",
       "bankCompany": {
         "id": 235,
         "fax": "",
@@ -41534,7 +41534,7 @@
       "modifiedBy": "Elin",
       "publishFrom": "2026-08-19T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "•Du må være 15 år eller eldre \n•Du må ha BSU-konto fra før \n•Samme rente som BSU-konto \n•Du kan ikke ta ut pengene via kontoen i nettbanken \n•En måneds oppsigelse på beløp \n•Må brukes til boligformål, på lik linje som vanlig BSU \n•Etter uttak, kan kontoen ikke videreføres \n•Maks sparebeløp pr år for BSU Pluss: 27.500,- og 300.000,- totalt \n- Etter fylte 34 år sperres konto for innskudd og overføres til sparekonto.\n•Ved brudd vil opptjente renter bortfalle utover det som tilbys på ordinær sparekonto \n\n•Du må være 15 år eller eldre \n•Du må ha BSU-konto fra før \n•Samme rente som BSU-konto \n•Du kan ikke ta ut pengene via kontoen i nettbanken \n•En måneds oppsigelse på beløp \n•Må brukes til boligformål, på lik linje som vanlig BSU \n•Etter uttak, kan kontoen ikke videreføres \n•Maks sparebeløp pr år for BSU Pluss: 27.500,- og 300.000,- totalt \n- Etter fylte 34 år sperres konto for innskudd og overføres til sparekonto.\n•Ved brudd vil opptjente renter bortfalle utover det som tilbys på ordinær sparekonto \n\n",
       "ageFrom": 0,
       "ageTo": 33,
@@ -41727,7 +41727,7 @@
       "modifiedBy": "Elin",
       "publishFrom": "2026-08-19T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "",
       "ageFrom": 18,
       "ageTo": 100,
@@ -42310,7 +42310,7 @@
       "modifiedBy": "Elin",
       "publishFrom": "2026-08-19T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Sparekonto Ubekymra har 12 gebyrfrie uttak pr år, 2 % uttaksgebyr etter det. Overføring mellom egne konti regnes som uttak.",
       "ageFrom": 18,
       "ageTo": 100,
@@ -42525,7 +42525,7 @@
       "modifiedBy": "Elin",
       "publishFrom": "2026-08-19T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Tradisjonell banksparing er det beste alternativet når du ønsker størst mulig trygghet og tilgjengelighet for pengene dine. En sparekonto egner seg når du skal spare til noe bestemt eller for å ha pengar tilgjengelig dersom uforutsette utgifter skulle oppstå. Rente og sparevilkår kan variere. Du får bedre betingelser desto mer du sparer. Rente fra første krone, 12 gebyrfrie uttak pr. år, 2 % uttaksgebyr etter det.",
       "ageFrom": 0,
       "ageTo": 100,
@@ -42734,7 +42734,7 @@
       "modifiedBy": "Elin",
       "publishFrom": "2026-08-19T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Med BSU blir veien kortere til din egen bolig. Du kan spare inntil kr 300.000,- pluss renter i egenkapital, og hvert år kan du få inntil kr 2.750,- i skattefradrag. Du kan spare til og med det året du er 33 år. BSU-sparing gir deg gode lånevilkår. Fra 2021 er det kun de som ikke eier bolig som får skattefradrag når de sparer i BSU.",
       "ageFrom": 13,
       "ageTo": 33,
@@ -42949,7 +42949,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-09T17:23:08.352Z",
+      "plcLastCheckedAt": "2026-12-11T17:23:26.510Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -43088,7 +43088,7 @@
       "modifiedBy": "Kari",
       "publishFrom": "2026-08-18T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Vilkår\n •gjelder for deg mellom 13 og 33 år (du kan spare tom det året du fyller 33 år)\n•du må ha ordinær BSU fra før\n•maks sparebeløp pr år kr 27.500,- og totalt kr 300.000\n•det er ikke skattefradrag på BSU Pluss\n•oppsparte midler på BSU Pluss skal kun brukes til boligformål\n•ved brudd på avtalen vil kontoen gjøres om til en ordinær sparekonto med ordinær rente og videre sparing er ikke tillatt. Kontoen belastes med et uttaksgebyr på 2,25%\n\nFor å ta ut pengene og avslutte kontoen må banken varsles skriftlig minst 31 dager i forkant.\n\nVed fylte 34 år blir renta 3,50 %",
       "ageFrom": 13,
       "ageTo": 33,
@@ -43113,7 +43113,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-23T17:01:55.256Z",
+      "plcLastCheckedAt": "2026-12-11T17:25:51.297Z",
       "bankCompany": {
         "id": 102,
         "fax": "37929201",
@@ -43782,7 +43782,7 @@
       "modifiedBy": "Elin",
       "publishFrom": "2026-08-20T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Oppsigelses tid på konto er 1 måned",
       "ageFrom": 0,
       "ageTo": 100,
@@ -44001,7 +44001,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:25:19.881Z",
+      "plcLastCheckedAt": "2026-12-11T17:24:40.477Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -47972,7 +47972,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:08:36.632Z",
+      "plcLastCheckedAt": "2026-12-11T17:09:21.605Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -48146,7 +48146,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:08:36.632Z",
+      "plcLastCheckedAt": "2026-12-11T17:09:21.605Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -48324,7 +48324,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:08:36.632Z",
+      "plcLastCheckedAt": "2026-12-11T17:09:21.605Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -48497,7 +48497,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:08:36.632Z",
+      "plcLastCheckedAt": "2026-12-11T17:09:21.605Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -50329,7 +50329,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-04T17:04:49.760Z",
+      "plcLastCheckedAt": "2026-12-11T17:13:37.142Z",
       "bankCompany": {
         "id": 277,
         "fax": "",
@@ -52108,7 +52108,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-04T17:04:49.760Z",
+      "plcLastCheckedAt": "2026-12-11T17:13:37.142Z",
       "bankCompany": {
         "id": 277,
         "fax": "",
@@ -52285,7 +52285,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-04T17:04:49.760Z",
+      "plcLastCheckedAt": "2026-12-11T17:13:37.142Z",
       "bankCompany": {
         "id": 277,
         "fax": "",
@@ -52470,7 +52470,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-04T17:04:49.760Z",
+      "plcLastCheckedAt": "2026-12-11T17:13:37.142Z",
       "bankCompany": {
         "id": 277,
         "fax": "",
@@ -52650,7 +52650,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-04T17:04:49.760Z",
+      "plcLastCheckedAt": "2026-12-11T17:13:37.142Z",
       "bankCompany": {
         "id": 277,
         "fax": "",
@@ -56251,7 +56251,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:02:14.850Z",
+      "plcLastCheckedAt": "2026-12-11T17:02:12.215Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -58905,7 +58905,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-04T17:49:27.272Z",
+      "plcLastCheckedAt": "2026-12-11T17:58:36.233Z",
       "bankCompany": {
         "id": 153,
         "fax": "72 52 30 41",
@@ -59062,7 +59062,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-04T17:49:27.272Z",
+      "plcLastCheckedAt": "2026-12-11T17:58:36.233Z",
       "bankCompany": {
         "id": 153,
         "fax": "72 52 30 41",
@@ -62672,7 +62672,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-04T17:49:27.272Z",
+      "plcLastCheckedAt": "2026-12-11T17:58:36.233Z",
       "bankCompany": {
         "id": 153,
         "fax": "72 52 30 41",
@@ -62819,7 +62819,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-04T17:49:27.272Z",
+      "plcLastCheckedAt": "2026-12-11T17:58:36.233Z",
       "bankCompany": {
         "id": 153,
         "fax": "72 52 30 41",
@@ -62969,7 +62969,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:32:25.025Z",
+      "plcLastCheckedAt": "2026-12-11T17:33:53.331Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -63128,7 +63128,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:32:25.025Z",
+      "plcLastCheckedAt": "2026-12-11T17:33:53.331Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -63280,7 +63280,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:32:25.025Z",
+      "plcLastCheckedAt": "2026-12-11T17:33:53.331Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -63436,7 +63436,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:32:25.025Z",
+      "plcLastCheckedAt": "2026-12-11T17:33:53.331Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -67246,7 +67246,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-09T17:03:59.603Z",
+      "plcLastCheckedAt": "2026-12-11T17:04:26.963Z",
       "bankCompany": {
         "id": 88,
         "fax": "32087021",
@@ -70129,7 +70129,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-09T17:03:59.603Z",
+      "plcLastCheckedAt": "2026-12-11T17:04:26.963Z",
       "bankCompany": {
         "id": 88,
         "fax": "32087021",
@@ -70287,7 +70287,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-09T17:03:59.603Z",
+      "plcLastCheckedAt": "2026-12-11T17:04:26.963Z",
       "bankCompany": {
         "id": 88,
         "fax": "32087021",
@@ -70438,7 +70438,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-09T17:03:59.603Z",
+      "plcLastCheckedAt": "2026-12-11T17:04:26.963Z",
       "bankCompany": {
         "id": 88,
         "fax": "32087021",
@@ -70585,7 +70585,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-09T17:03:59.603Z",
+      "plcLastCheckedAt": "2026-12-11T17:04:26.963Z",
       "bankCompany": {
         "id": 88,
         "fax": "32087021",
@@ -70740,7 +70740,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-09T17:03:59.603Z",
+      "plcLastCheckedAt": "2026-12-11T17:04:26.963Z",
       "bankCompany": {
         "id": 88,
         "fax": "32087021",
@@ -72286,7 +72286,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:34:42.129Z",
+      "plcLastCheckedAt": "2026-12-11T17:36:04.806Z",
       "bankCompany": {
         "id": 259,
         "fax": "21 54 44 01",
@@ -72435,7 +72435,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:21:42.345Z",
+      "plcLastCheckedAt": "2026-12-11T17:23:09.028Z",
       "bankCompany": {
         "id": 50,
         "fax": "+47 21 08 33 68",
@@ -72611,7 +72611,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:21:42.345Z",
+      "plcLastCheckedAt": "2026-12-11T17:23:09.028Z",
       "bankCompany": {
         "id": 50,
         "fax": "+47 21 08 33 68",
@@ -74902,7 +74902,7 @@
       "modifiedBy": "Ole Jacob",
       "publishFrom": "2026-10-06T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "For høyrentekonto 31 dager gjelder 31 dagers varslingfrist ved uttak, midlene overføres 31 dager etter registrert uttak. Dersom uttak må gjøres tidligere påløper gebyr på 2% av uttaksbeløpet. Vilkårene gjelder for innskudd mellom 50.000 og 2.000.000, innskudd under 50.000 og over 2.500.000 forrentes med 2 % for hele innskuddet.\nKraft Bank tar imot innskudd på opptil 2 millioner kroner per innskyter.",
       "ageFrom": 18,
       "ageTo": 100,
@@ -75074,7 +75074,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:03:35.426Z",
+      "plcLastCheckedAt": "2026-12-11T17:04:45.546Z",
       "bankCompany": {
         "id": 156,
         "fax": "62494123",
@@ -75231,7 +75231,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:03:35.426Z",
+      "plcLastCheckedAt": "2026-12-11T17:04:45.546Z",
       "bankCompany": {
         "id": 156,
         "fax": "62494123",
@@ -75384,7 +75384,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:03:35.426Z",
+      "plcLastCheckedAt": "2026-12-11T17:04:45.546Z",
       "bankCompany": {
         "id": 156,
         "fax": "62494123",
@@ -75536,7 +75536,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:03:35.426Z",
+      "plcLastCheckedAt": "2026-12-11T17:04:45.546Z",
       "bankCompany": {
         "id": 156,
         "fax": "62494123",
@@ -75689,7 +75689,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:03:35.426Z",
+      "plcLastCheckedAt": "2026-12-11T17:04:45.546Z",
       "bankCompany": {
         "id": 156,
         "fax": "62494123",
@@ -75841,7 +75841,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:03:35.426Z",
+      "plcLastCheckedAt": "2026-12-11T17:04:45.546Z",
       "bankCompany": {
         "id": 156,
         "fax": "62494123",
@@ -75994,7 +75994,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:03:35.426Z",
+      "plcLastCheckedAt": "2026-12-11T17:04:45.546Z",
       "bankCompany": {
         "id": 156,
         "fax": "62494123",
@@ -76155,7 +76155,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:03:35.426Z",
+      "plcLastCheckedAt": "2026-12-11T17:04:45.546Z",
       "bankCompany": {
         "id": 156,
         "fax": "62494123",
@@ -77271,7 +77271,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:02:46.938Z",
+      "plcLastCheckedAt": "2026-12-11T17:03:08.408Z",
       "bankCompany": {
         "id": 284,
         "fax": "",
@@ -77420,7 +77420,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:02:46.938Z",
+      "plcLastCheckedAt": "2026-12-11T17:03:08.408Z",
       "bankCompany": {
         "id": 284,
         "fax": "",
@@ -77558,7 +77558,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:02:46.938Z",
+      "plcLastCheckedAt": "2026-12-11T17:03:08.408Z",
       "bankCompany": {
         "id": 284,
         "fax": "",
@@ -77712,7 +77712,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:02:46.938Z",
+      "plcLastCheckedAt": "2026-12-11T17:03:08.408Z",
       "bankCompany": {
         "id": 284,
         "fax": "",
@@ -79102,7 +79102,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:13:09.110Z",
+      "plcLastCheckedAt": "2026-12-11T17:14:14.131Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -80896,7 +80896,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T00:01:22.126Z",
+      "plcLastCheckedAt": "2026-12-11T00:02:26.936Z",
       "bankCompany": {
         "id": 85,
         "fax": "37 93 72 60",
@@ -81043,7 +81043,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T00:01:22.126Z",
+      "plcLastCheckedAt": "2026-12-11T00:02:26.936Z",
       "bankCompany": {
         "id": 85,
         "fax": "37 93 72 60",
@@ -81190,7 +81190,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T00:01:22.126Z",
+      "plcLastCheckedAt": "2026-12-11T00:02:26.936Z",
       "bankCompany": {
         "id": 85,
         "fax": "37 93 72 60",
@@ -81345,7 +81345,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T00:01:22.126Z",
+      "plcLastCheckedAt": "2026-12-11T00:02:26.936Z",
       "bankCompany": {
         "id": 85,
         "fax": "37 93 72 60",
@@ -81491,7 +81491,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T00:01:22.126Z",
+      "plcLastCheckedAt": "2026-12-11T00:02:26.936Z",
       "bankCompany": {
         "id": 85,
         "fax": "37 93 72 60",
@@ -81937,7 +81937,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:32:25.025Z",
+      "plcLastCheckedAt": "2026-12-11T17:33:53.331Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -83983,7 +83983,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:24:35.205Z",
+      "plcLastCheckedAt": "2026-12-11T17:26:16.987Z",
       "bankCompany": {
         "id": 235,
         "fax": "",
@@ -84221,7 +84221,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-01T17:38:14.910Z",
+      "plcLastCheckedAt": "2026-12-11T17:46:12.665Z",
       "bankCompany": {
         "id": 335,
         "fax": "",
@@ -84402,7 +84402,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-01T17:38:14.910Z",
+      "plcLastCheckedAt": "2026-12-11T17:46:12.665Z",
       "bankCompany": {
         "id": 335,
         "fax": "",
@@ -84579,7 +84579,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-01T17:38:14.910Z",
+      "plcLastCheckedAt": "2026-12-11T17:46:12.665Z",
       "bankCompany": {
         "id": 335,
         "fax": "",
@@ -84754,7 +84754,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-01T17:38:14.910Z",
+      "plcLastCheckedAt": "2026-12-11T17:46:12.665Z",
       "bankCompany": {
         "id": 335,
         "fax": "",
@@ -84937,7 +84937,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:13:09.110Z",
+      "plcLastCheckedAt": "2026-12-11T17:14:14.131Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -85123,7 +85123,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:13:09.110Z",
+      "plcLastCheckedAt": "2026-12-11T17:14:14.131Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -85309,7 +85309,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:13:09.110Z",
+      "plcLastCheckedAt": "2026-12-11T17:14:14.131Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -85490,7 +85490,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:13:09.110Z",
+      "plcLastCheckedAt": "2026-12-11T17:14:14.131Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -87995,7 +87995,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:25:19.881Z",
+      "plcLastCheckedAt": "2026-12-11T17:24:40.477Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -88143,7 +88143,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:25:19.881Z",
+      "plcLastCheckedAt": "2026-12-11T17:24:40.477Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -88292,7 +88292,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:25:19.881Z",
+      "plcLastCheckedAt": "2026-12-11T17:24:40.477Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -88441,7 +88441,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T00:02:30.183Z",
+      "plcLastCheckedAt": "2026-12-11T00:03:22.818Z",
       "bankCompany": {
         "id": 293,
         "fax": "74312861",
@@ -90339,7 +90339,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-23T17:01:55.256Z",
+      "plcLastCheckedAt": "2026-12-11T17:25:51.297Z",
       "bankCompany": {
         "id": 102,
         "fax": "37929201",
@@ -90486,7 +90486,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-23T17:01:55.256Z",
+      "plcLastCheckedAt": "2026-12-11T17:25:51.297Z",
       "bankCompany": {
         "id": 102,
         "fax": "37929201",
@@ -90948,7 +90948,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:25:09.019Z",
+      "plcLastCheckedAt": "2026-12-11T17:26:46.927Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -91100,7 +91100,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:25:09.019Z",
+      "plcLastCheckedAt": "2026-12-11T17:26:46.927Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -91252,7 +91252,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:25:09.019Z",
+      "plcLastCheckedAt": "2026-12-11T17:26:46.927Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -91404,7 +91404,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:18:58.889Z",
+      "plcLastCheckedAt": "2026-12-11T17:19:38.676Z",
       "bankCompany": {
         "id": 161,
         "fax": "",
@@ -92041,7 +92041,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:34:42.129Z",
+      "plcLastCheckedAt": "2026-12-11T17:36:04.806Z",
       "bankCompany": {
         "id": 259,
         "fax": "21 54 44 01",
@@ -92190,7 +92190,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:34:42.129Z",
+      "plcLastCheckedAt": "2026-12-11T17:36:04.806Z",
       "bankCompany": {
         "id": 259,
         "fax": "21 54 44 01",
@@ -92487,7 +92487,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-04T17:04:49.760Z",
+      "plcLastCheckedAt": "2026-12-11T17:13:37.142Z",
       "bankCompany": {
         "id": 277,
         "fax": "",
@@ -92664,7 +92664,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-04T17:04:49.760Z",
+      "plcLastCheckedAt": "2026-12-11T17:13:37.142Z",
       "bankCompany": {
         "id": 277,
         "fax": "",
@@ -92841,7 +92841,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-04T17:04:49.760Z",
+      "plcLastCheckedAt": "2026-12-11T17:13:37.142Z",
       "bankCompany": {
         "id": 277,
         "fax": "",
@@ -95846,7 +95846,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-23T17:01:55.256Z",
+      "plcLastCheckedAt": "2026-12-11T17:25:51.297Z",
       "bankCompany": {
         "id": 102,
         "fax": "37929201",
@@ -96145,7 +96145,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:24:35.205Z",
+      "plcLastCheckedAt": "2026-12-11T17:26:16.987Z",
       "bankCompany": {
         "id": 235,
         "fax": "",
@@ -96379,7 +96379,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:24:35.205Z",
+      "plcLastCheckedAt": "2026-12-11T17:26:16.987Z",
       "bankCompany": {
         "id": 235,
         "fax": "",
@@ -96613,7 +96613,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:13:09.110Z",
+      "plcLastCheckedAt": "2026-12-11T17:14:14.131Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -96791,7 +96791,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:13:09.110Z",
+      "plcLastCheckedAt": "2026-12-11T17:14:14.131Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -96969,7 +96969,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:20:48.125Z",
+      "plcLastCheckedAt": "2026-12-11T17:20:55.481Z",
       "bankCompany": {
         "id": 34,
         "fax": "",
@@ -97143,7 +97143,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:21:42.345Z",
+      "plcLastCheckedAt": "2026-12-11T17:23:09.028Z",
       "bankCompany": {
         "id": 50,
         "fax": "+47 21 08 33 68",
@@ -97322,7 +97322,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:21:42.345Z",
+      "plcLastCheckedAt": "2026-12-11T17:23:09.028Z",
       "bankCompany": {
         "id": 50,
         "fax": "+47 21 08 33 68",
@@ -98873,7 +98873,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:02:14.850Z",
+      "plcLastCheckedAt": "2026-12-11T17:02:12.215Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -99030,7 +99030,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:02:14.850Z",
+      "plcLastCheckedAt": "2026-12-11T17:02:12.215Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -99201,7 +99201,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:02:14.850Z",
+      "plcLastCheckedAt": "2026-12-11T17:02:12.215Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -99358,7 +99358,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:02:14.850Z",
+      "plcLastCheckedAt": "2026-12-11T17:02:12.215Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -106786,7 +106786,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:03:35.426Z",
+      "plcLastCheckedAt": "2026-12-11T17:04:45.546Z",
       "bankCompany": {
         "id": 156,
         "fax": "62494123",
@@ -106939,7 +106939,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:03:35.426Z",
+      "plcLastCheckedAt": "2026-12-11T17:04:45.546Z",
       "bankCompany": {
         "id": 156,
         "fax": "62494123",
@@ -107092,7 +107092,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:25:09.019Z",
+      "plcLastCheckedAt": "2026-12-11T17:26:46.927Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -107243,7 +107243,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:25:09.019Z",
+      "plcLastCheckedAt": "2026-12-11T17:26:46.927Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -107399,7 +107399,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:25:09.019Z",
+      "plcLastCheckedAt": "2026-12-11T17:26:46.927Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -107551,7 +107551,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:25:09.019Z",
+      "plcLastCheckedAt": "2026-12-11T17:26:46.927Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -107703,7 +107703,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:25:09.019Z",
+      "plcLastCheckedAt": "2026-12-11T17:26:46.927Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -107859,7 +107859,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:25:09.019Z",
+      "plcLastCheckedAt": "2026-12-11T17:26:46.927Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -108015,7 +108015,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:25:09.019Z",
+      "plcLastCheckedAt": "2026-12-11T17:26:46.927Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -108166,7 +108166,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:25:09.019Z",
+      "plcLastCheckedAt": "2026-12-11T17:26:46.927Z",
       "bankCompany": {
         "id": 299,
         "fax": "61218001",
@@ -108454,7 +108454,7 @@
       "modifiedBy": "Nina",
       "publishFrom": "2026-12-02T23:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Du må være medlem i BOB eller Bergen - og Hordaland Turlag. Det er ikke mulig å bestille kort på kontoen, og kontoen har lik pris for betalingstjenester som våre øvrige sparekontoer. Du finner prisene under \"Betalingstjenester\" i vår prisliste. Kontoen har ingen beløps- eller uttaksbegrensninger. ",
       "ageFrom": 18,
       "ageTo": 100,
@@ -108623,7 +108623,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:08:36.632Z",
+      "plcLastCheckedAt": "2026-12-11T17:09:21.605Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -114632,7 +114632,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-09T17:23:08.352Z",
+      "plcLastCheckedAt": "2026-12-11T17:23:26.510Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -114797,7 +114797,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-09T17:23:08.352Z",
+      "plcLastCheckedAt": "2026-12-11T17:23:26.510Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -114954,7 +114954,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-09T17:23:08.352Z",
+      "plcLastCheckedAt": "2026-12-11T17:23:26.510Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -115093,7 +115093,7 @@
       "modifiedBy": "Joar",
       "publishFrom": "2026-12-09T23:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Namdalskonto er sparekonto uten bindingstid. 12 gebyrfrie uttak i løpet av ett år, deretter gebyr på kr 100,- pr uttak.",
       "ageFrom": 0,
       "ageTo": 100,
@@ -115115,7 +115115,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T00:02:30.183Z",
+      "plcLastCheckedAt": "2026-12-11T00:03:22.818Z",
       "bankCompany": {
         "id": 293,
         "fax": "74312861",
@@ -115256,7 +115256,7 @@
       "modifiedBy": "Joar",
       "publishFrom": "2026-12-09T23:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "12 gebyrfrie uttak i året + foregående års rente, deretter \r\nkr 100,- i gebyr pr uttak",
       "ageFrom": 0,
       "ageTo": 33,
@@ -115278,7 +115278,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T00:02:30.183Z",
+      "plcLastCheckedAt": "2026-12-11T00:03:22.818Z",
       "bankCompany": {
         "id": 293,
         "fax": "74312861",
@@ -115403,7 +115403,7 @@
       "modifiedBy": "Joar",
       "publishFrom": "2026-12-09T23:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "",
       "ageFrom": 18,
       "ageTo": 100,
@@ -115425,7 +115425,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T00:02:30.183Z",
+      "plcLastCheckedAt": "2026-12-11T00:03:22.818Z",
       "bankCompany": {
         "id": 293,
         "fax": "74312861",
@@ -115586,7 +115586,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T00:02:30.183Z",
+      "plcLastCheckedAt": "2026-12-11T00:03:22.818Z",
       "bankCompany": {
         "id": 293,
         "fax": "74312861",
@@ -115735,7 +115735,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T00:02:30.183Z",
+      "plcLastCheckedAt": "2026-12-11T00:03:22.818Z",
       "bankCompany": {
         "id": 293,
         "fax": "74312861",
@@ -116640,7 +116640,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:02:14.850Z",
+      "plcLastCheckedAt": "2026-12-11T17:02:12.215Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
