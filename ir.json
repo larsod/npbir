@@ -688,7 +688,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-26T17:02:59.514Z",
+      "plcLastCheckedAt": "2026-12-14T17:16:10.381Z",
       "bankCompany": {
         "id": 47,
         "fax": "21 30 52 11",
@@ -853,7 +853,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-26T17:02:59.514Z",
+      "plcLastCheckedAt": "2026-12-14T17:16:10.381Z",
       "bankCompany": {
         "id": 47,
         "fax": "21 30 52 11",
@@ -1018,7 +1018,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-26T17:02:59.514Z",
+      "plcLastCheckedAt": "2026-12-14T17:16:10.381Z",
       "bankCompany": {
         "id": 47,
         "fax": "21 30 52 11",
@@ -1183,7 +1183,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-26T17:02:59.514Z",
+      "plcLastCheckedAt": "2026-12-14T17:16:10.381Z",
       "bankCompany": {
         "id": 47,
         "fax": "21 30 52 11",
@@ -1351,7 +1351,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-26T17:02:59.514Z",
+      "plcLastCheckedAt": "2026-12-14T17:16:10.381Z",
       "bankCompany": {
         "id": 47,
         "fax": "21 30 52 11",
@@ -3418,7 +3418,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-13T17:10:26.290Z",
+      "plcLastCheckedAt": "2026-12-14T17:10:42.989Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -3582,7 +3582,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-13T17:10:26.290Z",
+      "plcLastCheckedAt": "2026-12-14T17:10:42.989Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -4487,7 +4487,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-09T17:01:31.290Z",
+      "plcLastCheckedAt": "2026-12-14T17:03:45.718Z",
       "bankCompany": {
         "id": 38,
         "fax": "62971171",
@@ -4627,7 +4627,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-09T17:01:31.290Z",
+      "plcLastCheckedAt": "2026-12-14T17:03:45.718Z",
       "bankCompany": {
         "id": 38,
         "fax": "62971171",
@@ -5275,7 +5275,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-11T17:14:14.131Z",
+      "plcLastCheckedAt": "2026-12-14T17:17:06.526Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -7079,7 +7079,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-26T17:05:23.930Z",
+      "plcLastCheckedAt": "2026-12-13T17:26:54.248Z",
       "bankCompany": {
         "id": 264,
         "fax": "23 00 08 47",
@@ -7229,7 +7229,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:28:43.769Z",
+      "plcLastCheckedAt": "2026-12-14T17:33:10.831Z",
       "bankCompany": {
         "id": 70,
         "fax": "24 02 81 10",
@@ -10615,7 +10615,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:02:27.259Z",
+      "plcLastCheckedAt": "2026-12-14T17:04:32.577Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -10771,7 +10771,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:02:27.259Z",
+      "plcLastCheckedAt": "2026-12-14T17:04:32.577Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -10918,7 +10918,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-12T17:02:27.259Z",
+      "plcLastCheckedAt": "2026-12-14T17:04:32.577Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -12063,7 +12063,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-26T17:05:23.930Z",
+      "plcLastCheckedAt": "2026-12-13T17:26:54.248Z",
       "bankCompany": {
         "id": 264,
         "fax": "23 00 08 47",
@@ -15131,7 +15131,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-11T04:33:33.947Z",
+      "plcLastCheckedAt": "2026-12-14T17:00:25.440Z",
       "bankCompany": {
         "id": 111,
         "fax": "35962661",
@@ -15409,7 +15409,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-11T17:04:26.963Z",
+      "plcLastCheckedAt": "2026-12-14T17:06:08.667Z",
       "bankCompany": {
         "id": 88,
         "fax": "32087021",
@@ -16580,7 +16580,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:34:24.947Z",
+      "plcLastCheckedAt": "2026-12-14T17:35:31.745Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -17019,7 +17019,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-12T17:34:24.947Z",
+      "plcLastCheckedAt": "2026-12-14T17:35:31.745Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -17478,7 +17478,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:17:28.684Z",
+      "plcLastCheckedAt": "2026-12-14T17:23:10.945Z",
       "bankCompany": {
         "id": 306,
         "fax": "22484050",
@@ -18654,7 +18654,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-08T17:09:07.709Z",
+      "plcLastCheckedAt": "2026-12-14T17:15:25.524Z",
       "bankCompany": {
         "id": 222,
         "fax": "72830050",
@@ -18854,7 +18854,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-08T17:09:07.709Z",
+      "plcLastCheckedAt": "2026-12-14T17:15:25.524Z",
       "bankCompany": {
         "id": 222,
         "fax": "72830050",
@@ -20147,7 +20147,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:32:26.718Z",
+      "plcLastCheckedAt": "2026-12-14T17:36:20.608Z",
       "bankCompany": {
         "id": 349,
         "fax": "22208833",
@@ -20347,7 +20347,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:06:07.863Z",
+      "plcLastCheckedAt": "2026-12-14T17:07:38.389Z",
       "bankCompany": {
         "id": 159,
         "fax": "61 21 90 01",
@@ -20491,7 +20491,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-11T17:56:36.243Z",
+      "plcLastCheckedAt": "2026-12-13T17:57:16.071Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -23537,7 +23537,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-05T17:12:50.121Z",
+      "plcLastCheckedAt": "2026-12-14T17:46:24.872Z",
       "bankCompany": {
         "id": 58,
         "fax": "",
@@ -25127,7 +25127,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-05T17:12:50.121Z",
+      "plcLastCheckedAt": "2026-12-14T17:46:24.872Z",
       "bankCompany": {
         "id": 58,
         "fax": "",
@@ -25294,7 +25294,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-05T17:12:50.121Z",
+      "plcLastCheckedAt": "2026-12-14T17:46:24.872Z",
       "bankCompany": {
         "id": 58,
         "fax": "",
@@ -26221,7 +26221,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:04:28.044Z",
+      "plcLastCheckedAt": "2026-12-14T09:47:22.883Z",
       "bankCompany": {
         "id": 93,
         "fax": "22 54 86 03",
@@ -26247,18 +26247,19 @@
         "mortgageDynamicPage": false,
         "creditcardUrl": [
           "https://www.resursbank.no/betale/kredittkort",
-          "https://nordbykortet.no/kundeservice",
-          "https://nordbykortet.no/om-kortet"
+          "https://www.resursbank.no/kredittkort"
         ],
         "creditcardDailyCheck": true,
         "creditcardDynamicPage": false,
         "dailyBankingUrl": [
-          "https://www.resursbank.no/dokument-og-skjemaer"
+          "https://www.resursbank.no/dokument-og-skjemaer",
+          "https://www.resursbank.no/bufferkonto"
         ],
         "dailyBankingDailyCheck": true,
         "dailyBankingDynamicPage": false,
         "savingsAccountUrl": [
-          "https://www.resursbank.no/dokument-og-skjemaer"
+          "https://www.resursbank.no/dokument-og-skjemaer",
+          "https://www.resursbank.no/bufferkonto"
         ],
         "savingsAccountDailyCheck": true,
         "savingsAccountDynamicPage": false,
@@ -26267,11 +26268,11 @@
         "marketRegionDeposits": "Local",
         "marketRegionDepositsInfo": "Vi holder til på Havnelageret i Oslo",
         "bankHasOwnATM": false,
-        "plcRetriggerAt": null,
+        "plcRetriggerAt": "2026-12-14T09:45:46.211Z",
         "company": {
           "id": 93,
           "deletedAt": null,
-          "modifiedAt": "2026-04-10T07:43:59.488Z",
+          "modifiedAt": "2026-12-14T09:49:25.198Z",
           "createdAt": "2025-10-14T11:13:32.915Z",
           "slug": "resurs_bank_ab_nuf",
           "organizationNumber": "984150865",
@@ -26279,7 +26280,7 @@
           "name": "Resurs Bank AB NUF",
           "addressId": 93,
           "phone": "22 56 37 33",
-          "modifiedBy": "Stine Marie ",
+          "modifiedBy": "Elin",
           "leverandorId": null,
           "activeFrom": null,
           "activeTo": null,
@@ -26387,7 +26388,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:16:16.423Z",
+      "plcLastCheckedAt": "2026-12-14T17:32:28.670Z",
       "bankCompany": {
         "id": 219,
         "fax": "",
@@ -26559,7 +26560,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-01T17:16:16.423Z",
+      "plcLastCheckedAt": "2026-12-14T17:32:28.670Z",
       "bankCompany": {
         "id": 219,
         "fax": "",
@@ -28012,7 +28013,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-12T17:23:51.355Z",
+      "plcLastCheckedAt": "2026-12-14T17:29:21.749Z",
       "bankCompany": {
         "id": 55,
         "fax": "70129885",
@@ -28365,7 +28366,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:02:27.259Z",
+      "plcLastCheckedAt": "2026-12-14T17:04:32.577Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -31030,7 +31031,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:23:51.355Z",
+      "plcLastCheckedAt": "2026-12-14T17:29:21.749Z",
       "bankCompany": {
         "id": 55,
         "fax": "70129885",
@@ -31291,460 +31292,6 @@
     "interestAmount": 75,
     "totalAmount": 150075,
     "interestRateChangedAt": "2020-11-30T00:00:00.000Z"
-  },
-  {
-    "id": 159866,
-    "firstVersionId": 131077,
-    "oldProductId": 1054310,
-    "name": "NORDirekte 31",
-    "companyId": 111,
-    "companyName": "NORDirekte (Skagerrak Sparebank)",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": false,
-    "validFrom": "2026-08-03T22:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [],
-      "id": 159866,
-      "bankCompanyId": 111,
-      "productTypeId": 10,
-      "name": "NORDirekte 31",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": false,
-      "isSalaryRequired": false,
-      "isCurrentVersion": true,
-      "createdAt": "2026-05-27T09:48:08.773Z",
-      "createdBy": "Pål-Fredrik",
-      "deletedAt": null,
-      "modifiedAt": "2026-05-27T12:17:38.973Z",
-      "modifiedBy": "Pål-Fredrik",
-      "publishFrom": "2026-08-03T22:00:00.000Z",
-      "publishTo": null,
-      "isLatestVersion": false,
-      "otherConditions": "Alle uttak eller avslutning av konto krever 31 dagers oppsigelse.",
-      "ageFrom": 18,
-      "ageTo": 100,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": true,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": [
-        {
-          "code": "invalid_type",
-          "path": [
-            "requiresYearlyFeeWithoutCard"
-          ],
-          "message": "Invalid input: expected nonoptional, received undefined",
-          "expected": "nonoptional"
-        }
-      ],
-      "plcLastCheckedAt": "2026-12-11T04:33:33.947Z",
-      "bankCompany": {
-        "id": 111,
-        "fax": "35962661",
-        "email": "post@nordirekte.no",
-        "becomeCustomerURL": "https://www.nordirekte.no/",
-        "changeBankURL": "https://www.nordirekte.no/",
-        "changeBankEmail": "post@nordirekte.no",
-        "contactURL": "https://www.nordirekte.no/",
-        "haggleEmail": "post@nordirekte.no",
-        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank (Skagerrak Sparebank).\r\nLes mer: www.bankenessikringsfond.no\r\n",
-        "smallLoansUrl": [
-          "https://www.nordirekte.no/priser"
-        ],
-        "smallLoansDailyCheck": true,
-        "smallLoansDynamicPage": false,
-        "mortgageUrl": [
-          "https://www.nordirekte.no/priser"
-        ],
-        "mortgageDailyCheck": true,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [
-          "https://www.nordirekte.no/priser"
-        ],
-        "creditcardDailyCheck": true,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [
-          "https://www.nordirekte.no/priser"
-        ],
-        "dailyBankingDailyCheck": true,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://www.nordirekte.no/priser"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": false,
-        "marketRegionLoans": "NationWide",
-        "marketRegionInfo": ".",
-        "marketRegionDeposits": "NationWide",
-        "marketRegionDepositsInfo": ".",
-        "bankHasOwnATM": false,
-        "plcRetriggerAt": "2026-08-11T11:04:48.713Z",
-        "company": {
-          "id": 111,
-          "deletedAt": null,
-          "modifiedAt": "2025-12-09T09:54:02.373Z",
-          "createdAt": "2025-10-14T11:13:33.002Z",
-          "slug": "nordirekte_(skagerrak_sparebank)",
-          "organizationNumber": "937891245",
-          "url": "https://www.nordirekte.no/",
-          "name": "NORDirekte (Skagerrak Sparebank)",
-          "addressId": 111,
-          "phone": "35506200",
-          "modifiedBy": "Pål-Fredrik",
-          "leverandorId": null,
-          "activeFrom": "2007-12-31T23:00:00.000Z",
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": true,
-          "validationErrors": null
-        }
-      },
-      "productType": {
-        "id": 10,
-        "name": "Bankinnskudd",
-        "category": "bank"
-      },
-      "type": "DepositAccount",
-      "accountType": 2,
-      "requiresCard": false,
-      "maximumDeposit": 0,
-      "minimumDeposit": 0,
-      "intervalAccount": "rente fra første krone",
-      "intervalAccountData": [
-        {
-          "nominalInterestRate": 1.9,
-          "thresholdInterestRate": 0
-        },
-        {
-          "nominalInterestRate": 4.7,
-          "thresholdInterestRate": 300000
-        }
-      ],
-      "capitalizationPeriod": 12,
-      "requiresMonthlySavingsAgreement": false
-    },
-    "effectiveInterestRateRaw": 1.8999999999999906,
-    "interestAmountRaw": 2850,
-    "totalAmountRaw": 152850,
-    "effectiveInterestRate": 1.9,
-    "interestAmount": 2850,
-    "totalAmount": 152850,
-    "interestRateChangedAt": "2026-08-03T22:00:00.000Z"
-  },
-  {
-    "id": 159867,
-    "firstVersionId": 141560,
-    "oldProductId": 3739665,
-    "name": "Direktespar",
-    "companyId": 111,
-    "companyName": "NORDirekte (Skagerrak Sparebank)",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": false,
-    "validFrom": "2026-08-03T22:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [],
-      "id": 159867,
-      "bankCompanyId": 111,
-      "productTypeId": 10,
-      "name": "Direktespar",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": false,
-      "isSalaryRequired": false,
-      "isCurrentVersion": true,
-      "createdAt": "2026-05-27T09:48:56.776Z",
-      "createdBy": "Pål-Fredrik",
-      "deletedAt": null,
-      "modifiedAt": "2026-05-27T12:17:28.078Z",
-      "modifiedBy": "Pål-Fredrik",
-      "publishFrom": "2026-08-03T22:00:00.000Z",
-      "publishTo": null,
-      "isLatestVersion": false,
-      "otherConditions": "",
-      "ageFrom": 18,
-      "ageTo": 100,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": true,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": [
-        {
-          "code": "invalid_type",
-          "path": [
-            "requiresYearlyFeeWithoutCard"
-          ],
-          "message": "Invalid input: expected nonoptional, received undefined",
-          "expected": "nonoptional"
-        }
-      ],
-      "plcLastCheckedAt": "2026-12-11T04:33:33.947Z",
-      "bankCompany": {
-        "id": 111,
-        "fax": "35962661",
-        "email": "post@nordirekte.no",
-        "becomeCustomerURL": "https://www.nordirekte.no/",
-        "changeBankURL": "https://www.nordirekte.no/",
-        "changeBankEmail": "post@nordirekte.no",
-        "contactURL": "https://www.nordirekte.no/",
-        "haggleEmail": "post@nordirekte.no",
-        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank (Skagerrak Sparebank).\r\nLes mer: www.bankenessikringsfond.no\r\n",
-        "smallLoansUrl": [
-          "https://www.nordirekte.no/priser"
-        ],
-        "smallLoansDailyCheck": true,
-        "smallLoansDynamicPage": false,
-        "mortgageUrl": [
-          "https://www.nordirekte.no/priser"
-        ],
-        "mortgageDailyCheck": true,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [
-          "https://www.nordirekte.no/priser"
-        ],
-        "creditcardDailyCheck": true,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [
-          "https://www.nordirekte.no/priser"
-        ],
-        "dailyBankingDailyCheck": true,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://www.nordirekte.no/priser"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": false,
-        "marketRegionLoans": "NationWide",
-        "marketRegionInfo": ".",
-        "marketRegionDeposits": "NationWide",
-        "marketRegionDepositsInfo": ".",
-        "bankHasOwnATM": false,
-        "plcRetriggerAt": "2026-08-11T11:04:48.713Z",
-        "company": {
-          "id": 111,
-          "deletedAt": null,
-          "modifiedAt": "2025-12-09T09:54:02.373Z",
-          "createdAt": "2025-10-14T11:13:33.002Z",
-          "slug": "nordirekte_(skagerrak_sparebank)",
-          "organizationNumber": "937891245",
-          "url": "https://www.nordirekte.no/",
-          "name": "NORDirekte (Skagerrak Sparebank)",
-          "addressId": 111,
-          "phone": "35506200",
-          "modifiedBy": "Pål-Fredrik",
-          "leverandorId": null,
-          "activeFrom": "2007-12-31T23:00:00.000Z",
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": true,
-          "validationErrors": null
-        }
-      },
-      "productType": {
-        "id": 10,
-        "name": "Bankinnskudd",
-        "category": "bank"
-      },
-      "type": "DepositAccount",
-      "accountType": 1,
-      "requiresCard": false,
-      "maximumDeposit": 10000000,
-      "minimumDeposit": 0,
-      "intervalAccount": "rente fra første krone",
-      "intervalAccountData": [
-        {
-          "nominalInterestRate": 1.95,
-          "thresholdInterestRate": 0
-        },
-        {
-          "nominalInterestRate": 4.6,
-          "thresholdInterestRate": 300000
-        }
-      ],
-      "capitalizationPeriod": 12,
-      "requiresMonthlySavingsAgreement": false
-    },
-    "effectiveInterestRateRaw": 1.9500000000000073,
-    "interestAmountRaw": 2925,
-    "totalAmountRaw": 152925,
-    "effectiveInterestRate": 1.95,
-    "interestAmount": 2925,
-    "totalAmount": 152925,
-    "interestRateChangedAt": "2026-08-03T22:00:00.000Z"
-  },
-  {
-    "id": 159868,
-    "firstVersionId": 125247,
-    "oldProductId": 474431,
-    "name": "Høyrente - Sparekonto",
-    "companyId": 111,
-    "companyName": "NORDirekte (Skagerrak Sparebank)",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": false,
-    "validFrom": "2026-08-03T22:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [],
-      "id": 159868,
-      "bankCompanyId": 111,
-      "productTypeId": 10,
-      "name": "Høyrente - Sparekonto",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": false,
-      "isSalaryRequired": false,
-      "isCurrentVersion": true,
-      "createdAt": "2026-05-27T09:49:50.842Z",
-      "createdBy": "Pål-Fredrik",
-      "deletedAt": null,
-      "modifiedAt": "2026-05-27T12:17:17.889Z",
-      "modifiedBy": "Pål-Fredrik",
-      "publishFrom": "2026-08-03T22:00:00.000Z",
-      "publishTo": null,
-      "isLatestVersion": false,
-      "otherConditions": "Ingen uttaksbegrensninger",
-      "ageFrom": 18,
-      "ageTo": 100,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": true,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": [
-        {
-          "code": "invalid_type",
-          "path": [
-            "requiresYearlyFeeWithoutCard"
-          ],
-          "message": "Invalid input: expected nonoptional, received undefined",
-          "expected": "nonoptional"
-        }
-      ],
-      "plcLastCheckedAt": "2026-12-11T04:33:33.947Z",
-      "bankCompany": {
-        "id": 111,
-        "fax": "35962661",
-        "email": "post@nordirekte.no",
-        "becomeCustomerURL": "https://www.nordirekte.no/",
-        "changeBankURL": "https://www.nordirekte.no/",
-        "changeBankEmail": "post@nordirekte.no",
-        "contactURL": "https://www.nordirekte.no/",
-        "haggleEmail": "post@nordirekte.no",
-        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank (Skagerrak Sparebank).\r\nLes mer: www.bankenessikringsfond.no\r\n",
-        "smallLoansUrl": [
-          "https://www.nordirekte.no/priser"
-        ],
-        "smallLoansDailyCheck": true,
-        "smallLoansDynamicPage": false,
-        "mortgageUrl": [
-          "https://www.nordirekte.no/priser"
-        ],
-        "mortgageDailyCheck": true,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [
-          "https://www.nordirekte.no/priser"
-        ],
-        "creditcardDailyCheck": true,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [
-          "https://www.nordirekte.no/priser"
-        ],
-        "dailyBankingDailyCheck": true,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://www.nordirekte.no/priser"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": false,
-        "marketRegionLoans": "NationWide",
-        "marketRegionInfo": ".",
-        "marketRegionDeposits": "NationWide",
-        "marketRegionDepositsInfo": ".",
-        "bankHasOwnATM": false,
-        "plcRetriggerAt": "2026-08-11T11:04:48.713Z",
-        "company": {
-          "id": 111,
-          "deletedAt": null,
-          "modifiedAt": "2025-12-09T09:54:02.373Z",
-          "createdAt": "2025-10-14T11:13:33.002Z",
-          "slug": "nordirekte_(skagerrak_sparebank)",
-          "organizationNumber": "937891245",
-          "url": "https://www.nordirekte.no/",
-          "name": "NORDirekte (Skagerrak Sparebank)",
-          "addressId": 111,
-          "phone": "35506200",
-          "modifiedBy": "Pål-Fredrik",
-          "leverandorId": null,
-          "activeFrom": "2007-12-31T23:00:00.000Z",
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": true,
-          "validationErrors": null
-        }
-      },
-      "productType": {
-        "id": 10,
-        "name": "Bankinnskudd",
-        "category": "bank"
-      },
-      "type": "DepositAccount",
-      "accountType": 1,
-      "requiresCard": false,
-      "maximumDeposit": 0,
-      "minimumDeposit": 0,
-      "intervalAccount": "rente fra første krone",
-      "intervalAccountData": [
-        {
-          "nominalInterestRate": 3.05,
-          "thresholdInterestRate": 0
-        },
-        {
-          "nominalInterestRate": 3.25,
-          "thresholdInterestRate": 100000
-        },
-        {
-          "nominalInterestRate": 3.45,
-          "thresholdInterestRate": 500000
-        }
-      ],
-      "capitalizationPeriod": 12,
-      "requiresMonthlySavingsAgreement": false
-    },
-    "effectiveInterestRateRaw": 3.2499999999999973,
-    "interestAmountRaw": 4875,
-    "totalAmountRaw": 154875,
-    "effectiveInterestRate": 3.25,
-    "interestAmount": 4875,
-    "totalAmount": 154875,
-    "interestRateChangedAt": "2026-08-03T22:00:00.000Z"
   },
   {
     "id": 159898,
@@ -32854,7 +32401,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:25:04.750Z",
+      "plcLastCheckedAt": "2026-12-14T17:32:49.486Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -33003,7 +32550,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:25:04.750Z",
+      "plcLastCheckedAt": "2026-12-14T17:32:49.486Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -33497,7 +33044,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-11T17:56:36.243Z",
+      "plcLastCheckedAt": "2026-12-13T17:57:16.071Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -33662,7 +33209,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-11T17:56:36.243Z",
+      "plcLastCheckedAt": "2026-12-13T17:57:16.071Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -33815,7 +33362,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-11T17:56:36.243Z",
+      "plcLastCheckedAt": "2026-12-13T17:57:16.071Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -33980,7 +33527,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-11T17:56:36.243Z",
+      "plcLastCheckedAt": "2026-12-13T17:57:16.071Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -34133,7 +33680,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-11T17:56:36.243Z",
+      "plcLastCheckedAt": "2026-12-13T17:57:16.071Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -34286,7 +33833,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-11T17:56:36.243Z",
+      "plcLastCheckedAt": "2026-12-13T17:57:16.071Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -34437,7 +33984,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-13T00:03:43.528Z",
+      "plcLastCheckedAt": "2026-12-14T17:00:18.614Z",
       "bankCompany": {
         "id": 35,
         "fax": "",
@@ -34788,7 +34335,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-26T17:05:23.930Z",
+      "plcLastCheckedAt": "2026-12-13T17:26:54.248Z",
       "bankCompany": {
         "id": 264,
         "fax": "23 00 08 47",
@@ -34948,7 +34495,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-26T17:05:23.930Z",
+      "plcLastCheckedAt": "2026-12-13T17:26:54.248Z",
       "bankCompany": {
         "id": 264,
         "fax": "23 00 08 47",
@@ -35101,7 +34648,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-26T17:05:23.930Z",
+      "plcLastCheckedAt": "2026-12-13T17:26:54.248Z",
       "bankCompany": {
         "id": 264,
         "fax": "23 00 08 47",
@@ -40438,7 +39985,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-02T17:17:28.684Z",
+      "plcLastCheckedAt": "2026-12-14T17:23:10.945Z",
       "bankCompany": {
         "id": 306,
         "fax": "22484050",
@@ -44001,7 +43548,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:25:04.750Z",
+      "plcLastCheckedAt": "2026-12-14T17:32:49.486Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -44150,7 +43697,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-02T17:17:28.684Z",
+      "plcLastCheckedAt": "2026-12-14T17:23:10.945Z",
       "bankCompany": {
         "id": 306,
         "fax": "22484050",
@@ -44313,7 +43860,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-08T17:09:07.709Z",
+      "plcLastCheckedAt": "2026-12-14T17:15:25.524Z",
       "bankCompany": {
         "id": 222,
         "fax": "72830050",
@@ -44521,7 +44068,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:23:51.355Z",
+      "plcLastCheckedAt": "2026-12-14T17:29:21.749Z",
       "bankCompany": {
         "id": 55,
         "fax": "70129885",
@@ -44698,7 +44245,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:23:51.355Z",
+      "plcLastCheckedAt": "2026-12-14T17:29:21.749Z",
       "bankCompany": {
         "id": 55,
         "fax": "70129885",
@@ -44875,7 +44422,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:23:51.355Z",
+      "plcLastCheckedAt": "2026-12-14T17:29:21.749Z",
       "bankCompany": {
         "id": 55,
         "fax": "70129885",
@@ -45195,7 +44742,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-13T00:03:43.528Z",
+      "plcLastCheckedAt": "2026-12-14T17:00:18.614Z",
       "bankCompany": {
         "id": 35,
         "fax": "",
@@ -45365,7 +44912,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-13T00:03:43.528Z",
+      "plcLastCheckedAt": "2026-12-14T17:00:18.614Z",
       "bankCompany": {
         "id": 35,
         "fax": "",
@@ -47972,7 +47519,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-13T17:10:26.290Z",
+      "plcLastCheckedAt": "2026-12-14T17:10:42.989Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -48146,7 +47693,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-13T17:10:26.290Z",
+      "plcLastCheckedAt": "2026-12-14T17:10:42.989Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -48324,7 +47871,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-13T17:10:26.290Z",
+      "plcLastCheckedAt": "2026-12-14T17:10:42.989Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -48497,7 +48044,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-13T17:10:26.290Z",
+      "plcLastCheckedAt": "2026-12-14T17:10:42.989Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -50653,7 +50200,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-01T17:32:26.718Z",
+      "plcLastCheckedAt": "2026-12-14T17:36:20.608Z",
       "bankCompany": {
         "id": 349,
         "fax": "22208833",
@@ -50872,7 +50419,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-01T17:32:26.718Z",
+      "plcLastCheckedAt": "2026-12-14T17:36:20.608Z",
       "bankCompany": {
         "id": 349,
         "fax": "22208833",
@@ -51084,7 +50631,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-01T17:32:26.718Z",
+      "plcLastCheckedAt": "2026-12-14T17:36:20.608Z",
       "bankCompany": {
         "id": 349,
         "fax": "22208833",
@@ -51292,7 +50839,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-01T17:32:26.718Z",
+      "plcLastCheckedAt": "2026-12-14T17:36:20.608Z",
       "bankCompany": {
         "id": 349,
         "fax": "22208833",
@@ -53937,7 +53484,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-02T17:17:28.684Z",
+      "plcLastCheckedAt": "2026-12-14T17:23:10.945Z",
       "bankCompany": {
         "id": 306,
         "fax": "22484050",
@@ -56251,7 +55798,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:02:27.259Z",
+      "plcLastCheckedAt": "2026-12-14T17:04:32.577Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -56722,7 +56269,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-05T17:12:50.121Z",
+      "plcLastCheckedAt": "2026-12-14T17:46:24.872Z",
       "bankCompany": {
         "id": 58,
         "fax": "",
@@ -56897,7 +56444,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-05T17:12:50.121Z",
+      "plcLastCheckedAt": "2026-12-14T17:46:24.872Z",
       "bankCompany": {
         "id": 58,
         "fax": "",
@@ -57080,7 +56627,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-05T17:12:50.121Z",
+      "plcLastCheckedAt": "2026-12-14T17:46:24.872Z",
       "bankCompany": {
         "id": 58,
         "fax": "",
@@ -57258,7 +56805,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-05T17:12:50.121Z",
+      "plcLastCheckedAt": "2026-12-14T17:46:24.872Z",
       "bankCompany": {
         "id": 58,
         "fax": "",
@@ -57433,7 +56980,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-05T17:12:50.121Z",
+      "plcLastCheckedAt": "2026-12-14T17:46:24.872Z",
       "bankCompany": {
         "id": 58,
         "fax": "",
@@ -57608,7 +57155,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-05T17:12:50.121Z",
+      "plcLastCheckedAt": "2026-12-14T17:46:24.872Z",
       "bankCompany": {
         "id": 58,
         "fax": "",
@@ -57783,7 +57330,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-02T17:17:28.684Z",
+      "plcLastCheckedAt": "2026-12-14T17:23:10.945Z",
       "bankCompany": {
         "id": 306,
         "fax": "22484050",
@@ -57946,7 +57493,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-02T17:17:28.684Z",
+      "plcLastCheckedAt": "2026-12-14T17:23:10.945Z",
       "bankCompany": {
         "id": 306,
         "fax": "22484050",
@@ -59936,7 +59483,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:23:51.355Z",
+      "plcLastCheckedAt": "2026-12-14T17:29:21.749Z",
       "bankCompany": {
         "id": 55,
         "fax": "70129885",
@@ -60133,7 +59680,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:23:51.355Z",
+      "plcLastCheckedAt": "2026-12-14T17:29:21.749Z",
       "bankCompany": {
         "id": 55,
         "fax": "70129885",
@@ -60326,7 +59873,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:23:51.355Z",
+      "plcLastCheckedAt": "2026-12-14T17:29:21.749Z",
       "bankCompany": {
         "id": 55,
         "fax": "70129885",
@@ -60503,7 +60050,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:23:51.355Z",
+      "plcLastCheckedAt": "2026-12-14T17:29:21.749Z",
       "bankCompany": {
         "id": 55,
         "fax": "70129885",
@@ -62969,7 +62516,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:34:24.947Z",
+      "plcLastCheckedAt": "2026-12-14T17:35:31.745Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -63128,7 +62675,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:34:24.947Z",
+      "plcLastCheckedAt": "2026-12-14T17:35:31.745Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -63280,7 +62827,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:34:24.947Z",
+      "plcLastCheckedAt": "2026-12-14T17:35:31.745Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -63436,7 +62983,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:34:24.947Z",
+      "plcLastCheckedAt": "2026-12-14T17:35:31.745Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -63728,7 +63275,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-01T17:16:16.423Z",
+      "plcLastCheckedAt": "2026-12-14T17:32:28.670Z",
       "bankCompany": {
         "id": 219,
         "fax": "",
@@ -63908,7 +63455,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-01T17:16:16.423Z",
+      "plcLastCheckedAt": "2026-12-14T17:32:28.670Z",
       "bankCompany": {
         "id": 219,
         "fax": "",
@@ -65014,7 +64561,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-08T17:09:07.709Z",
+      "plcLastCheckedAt": "2026-12-14T17:15:25.524Z",
       "bankCompany": {
         "id": 222,
         "fax": "72830050",
@@ -65221,7 +64768,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-08T17:09:07.709Z",
+      "plcLastCheckedAt": "2026-12-14T17:15:25.524Z",
       "bankCompany": {
         "id": 222,
         "fax": "72830050",
@@ -65429,7 +64976,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-08T17:09:07.709Z",
+      "plcLastCheckedAt": "2026-12-14T17:15:25.524Z",
       "bankCompany": {
         "id": 222,
         "fax": "72830050",
@@ -65641,7 +65188,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-08T17:09:07.709Z",
+      "plcLastCheckedAt": "2026-12-14T17:15:25.524Z",
       "bankCompany": {
         "id": 222,
         "fax": "72830050",
@@ -67246,7 +66793,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-11T17:04:26.963Z",
+      "plcLastCheckedAt": "2026-12-14T17:06:08.667Z",
       "bankCompany": {
         "id": 88,
         "fax": "32087021",
@@ -67393,7 +66940,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-26T17:02:59.514Z",
+      "plcLastCheckedAt": "2026-12-14T17:16:10.381Z",
       "bankCompany": {
         "id": 47,
         "fax": "21 30 52 11",
@@ -67554,7 +67101,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-26T17:02:59.514Z",
+      "plcLastCheckedAt": "2026-12-14T17:16:10.381Z",
       "bankCompany": {
         "id": 47,
         "fax": "21 30 52 11",
@@ -67715,7 +67262,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-26T17:02:59.514Z",
+      "plcLastCheckedAt": "2026-12-14T17:16:10.381Z",
       "bankCompany": {
         "id": 47,
         "fax": "21 30 52 11",
@@ -70129,7 +69676,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-11T17:04:26.963Z",
+      "plcLastCheckedAt": "2026-12-14T17:06:08.667Z",
       "bankCompany": {
         "id": 88,
         "fax": "32087021",
@@ -70287,7 +69834,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-11T17:04:26.963Z",
+      "plcLastCheckedAt": "2026-12-14T17:06:08.667Z",
       "bankCompany": {
         "id": 88,
         "fax": "32087021",
@@ -70438,7 +69985,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-11T17:04:26.963Z",
+      "plcLastCheckedAt": "2026-12-14T17:06:08.667Z",
       "bankCompany": {
         "id": 88,
         "fax": "32087021",
@@ -70585,7 +70132,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-11T17:04:26.963Z",
+      "plcLastCheckedAt": "2026-12-14T17:06:08.667Z",
       "bankCompany": {
         "id": 88,
         "fax": "32087021",
@@ -70740,7 +70287,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-11T17:04:26.963Z",
+      "plcLastCheckedAt": "2026-12-14T17:06:08.667Z",
       "bankCompany": {
         "id": 88,
         "fax": "32087021",
@@ -72435,7 +71982,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:23:40.580Z",
+      "plcLastCheckedAt": "2026-12-14T17:28:54.919Z",
       "bankCompany": {
         "id": 50,
         "fax": "+47 21 08 33 68",
@@ -72611,7 +72158,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:23:40.580Z",
+      "plcLastCheckedAt": "2026-12-14T17:28:54.919Z",
       "bankCompany": {
         "id": 50,
         "fax": "+47 21 08 33 68",
@@ -79102,7 +78649,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-11T17:14:14.131Z",
+      "plcLastCheckedAt": "2026-12-14T17:17:06.526Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -81937,7 +81484,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:34:24.947Z",
+      "plcLastCheckedAt": "2026-12-14T17:35:31.745Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -83178,7 +82725,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-01T17:32:26.718Z",
+      "plcLastCheckedAt": "2026-12-14T17:36:20.608Z",
       "bankCompany": {
         "id": 349,
         "fax": "22208833",
@@ -84937,7 +84484,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-11T17:14:14.131Z",
+      "plcLastCheckedAt": "2026-12-14T17:17:06.526Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -85123,7 +84670,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-11T17:14:14.131Z",
+      "plcLastCheckedAt": "2026-12-14T17:17:06.526Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -85309,7 +84856,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-11T17:14:14.131Z",
+      "plcLastCheckedAt": "2026-12-14T17:17:06.526Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -85490,7 +85037,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-11T17:14:14.131Z",
+      "plcLastCheckedAt": "2026-12-14T17:17:06.526Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -87995,7 +87542,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:25:04.750Z",
+      "plcLastCheckedAt": "2026-12-14T17:32:49.486Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -88143,7 +87690,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:25:04.750Z",
+      "plcLastCheckedAt": "2026-12-14T17:32:49.486Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -88292,7 +87839,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:25:04.750Z",
+      "plcLastCheckedAt": "2026-12-14T17:32:49.486Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -89557,7 +89104,7 @@
       "modifiedBy": "Kristin",
       "publishFrom": "2026-10-25T23:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Ved eventuelt uttak i bindingsperioden påløper gebyr på 2% av uttaksbeløpet beregnet fra uttakstidspunktet frem til bindingstidens sluttdato. Uttaksgebyret forfaller umiddelbart til betaling og blir automatisk belastet konto.",
       "ageFrom": 18,
       "ageTo": 100,
@@ -89579,7 +89126,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:06:07.863Z",
+      "plcLastCheckedAt": "2026-12-14T17:07:38.389Z",
       "bankCompany": {
         "id": 159,
         "fax": "61 21 90 01",
@@ -90785,7 +90332,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-02T17:17:28.684Z",
+      "plcLastCheckedAt": "2026-12-14T17:23:10.945Z",
       "bankCompany": {
         "id": 306,
         "fax": "22484050",
@@ -91404,7 +90951,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-13T17:22:09.691Z",
+      "plcLastCheckedAt": "2026-12-14T17:24:04.194Z",
       "bankCompany": {
         "id": 161,
         "fax": "",
@@ -91568,7 +91115,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:23:51.355Z",
+      "plcLastCheckedAt": "2026-12-14T17:29:21.749Z",
       "bankCompany": {
         "id": 55,
         "fax": "70129885",
@@ -95638,7 +95185,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-01T17:32:26.718Z",
+      "plcLastCheckedAt": "2026-12-14T17:36:20.608Z",
       "bankCompany": {
         "id": 349,
         "fax": "22208833",
@@ -96613,7 +96160,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-11T17:14:14.131Z",
+      "plcLastCheckedAt": "2026-12-14T17:17:06.526Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -96791,7 +96338,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-11T17:14:14.131Z",
+      "plcLastCheckedAt": "2026-12-14T17:17:06.526Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -97143,7 +96690,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:23:40.580Z",
+      "plcLastCheckedAt": "2026-12-14T17:28:54.919Z",
       "bankCompany": {
         "id": 50,
         "fax": "+47 21 08 33 68",
@@ -97322,7 +96869,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:23:40.580Z",
+      "plcLastCheckedAt": "2026-12-14T17:28:54.919Z",
       "bankCompany": {
         "id": 50,
         "fax": "+47 21 08 33 68",
@@ -97501,7 +97048,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-02T17:17:28.684Z",
+      "plcLastCheckedAt": "2026-12-14T17:23:10.945Z",
       "bankCompany": {
         "id": 306,
         "fax": "22484050",
@@ -97668,7 +97215,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-02T17:17:28.684Z",
+      "plcLastCheckedAt": "2026-12-14T17:23:10.945Z",
       "bankCompany": {
         "id": 306,
         "fax": "22484050",
@@ -97834,7 +97381,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-02T17:17:28.684Z",
+      "plcLastCheckedAt": "2026-12-14T17:23:10.945Z",
       "bankCompany": {
         "id": 306,
         "fax": "22484050",
@@ -97997,7 +97544,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-09T17:24:16.685Z",
+      "plcLastCheckedAt": "2026-12-14T17:32:38.205Z",
       "bankCompany": {
         "id": 265,
         "fax": "",
@@ -98873,7 +98420,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:02:27.259Z",
+      "plcLastCheckedAt": "2026-12-14T17:04:32.577Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -99030,7 +98577,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:02:27.259Z",
+      "plcLastCheckedAt": "2026-12-14T17:04:32.577Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -99201,7 +98748,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:02:27.259Z",
+      "plcLastCheckedAt": "2026-12-14T17:04:32.577Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -99358,7 +98905,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-12T17:02:27.259Z",
+      "plcLastCheckedAt": "2026-12-14T17:04:32.577Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -102311,7 +101858,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-01T17:16:16.423Z",
+      "plcLastCheckedAt": "2026-12-14T17:32:28.670Z",
       "bankCompany": {
         "id": 219,
         "fax": "",
@@ -102499,7 +102046,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-01T17:16:16.423Z",
+      "plcLastCheckedAt": "2026-12-14T17:32:28.670Z",
       "bankCompany": {
         "id": 219,
         "fax": "",
@@ -102679,7 +102226,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-01T17:16:16.423Z",
+      "plcLastCheckedAt": "2026-12-14T17:32:28.670Z",
       "bankCompany": {
         "id": 219,
         "fax": "",
@@ -102863,7 +102410,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-01T17:16:16.423Z",
+      "plcLastCheckedAt": "2026-12-14T17:32:28.670Z",
       "bankCompany": {
         "id": 219,
         "fax": "",
@@ -103042,7 +102589,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-01T17:16:16.423Z",
+      "plcLastCheckedAt": "2026-12-14T17:32:28.670Z",
       "bankCompany": {
         "id": 219,
         "fax": "",
@@ -103233,7 +102780,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-01T17:16:16.423Z",
+      "plcLastCheckedAt": "2026-12-14T17:32:28.670Z",
       "bankCompany": {
         "id": 219,
         "fax": "",
@@ -104485,7 +104032,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:06:07.863Z",
+      "plcLastCheckedAt": "2026-12-14T17:07:38.389Z",
       "bankCompany": {
         "id": 159,
         "fax": "61 21 90 01",
@@ -104637,7 +104184,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:06:07.863Z",
+      "plcLastCheckedAt": "2026-12-14T17:07:38.389Z",
       "bankCompany": {
         "id": 159,
         "fax": "61 21 90 01",
@@ -104789,7 +104336,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:06:07.863Z",
+      "plcLastCheckedAt": "2026-12-14T17:07:38.389Z",
       "bankCompany": {
         "id": 159,
         "fax": "61 21 90 01",
@@ -104941,7 +104488,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:06:07.863Z",
+      "plcLastCheckedAt": "2026-12-14T17:07:38.389Z",
       "bankCompany": {
         "id": 159,
         "fax": "61 21 90 01",
@@ -105101,7 +104648,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:06:07.863Z",
+      "plcLastCheckedAt": "2026-12-14T17:07:38.389Z",
       "bankCompany": {
         "id": 159,
         "fax": "61 21 90 01",
@@ -105257,7 +104804,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:06:07.863Z",
+      "plcLastCheckedAt": "2026-12-14T17:07:38.389Z",
       "bankCompany": {
         "id": 159,
         "fax": "61 21 90 01",
@@ -105413,7 +104960,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:06:07.863Z",
+      "plcLastCheckedAt": "2026-12-14T17:07:38.389Z",
       "bankCompany": {
         "id": 159,
         "fax": "61 21 90 01",
@@ -105564,7 +105111,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T17:06:07.863Z",
+      "plcLastCheckedAt": "2026-12-14T17:07:38.389Z",
       "bankCompany": {
         "id": 159,
         "fax": "61 21 90 01",
@@ -105711,7 +105258,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:06:07.863Z",
+      "plcLastCheckedAt": "2026-12-14T17:07:38.389Z",
       "bankCompany": {
         "id": 159,
         "fax": "61 21 90 01",
@@ -108623,7 +108170,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-13T17:10:26.290Z",
+      "plcLastCheckedAt": "2026-12-14T17:10:42.989Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -110877,7 +110424,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-09T17:01:31.290Z",
+      "plcLastCheckedAt": "2026-12-14T17:03:45.718Z",
       "bankCompany": {
         "id": 38,
         "fax": "62971171",
@@ -111035,7 +110582,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-09T17:01:31.290Z",
+      "plcLastCheckedAt": "2026-12-14T17:03:45.718Z",
       "bankCompany": {
         "id": 38,
         "fax": "62971171",
@@ -111182,7 +110729,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-09T17:01:31.290Z",
+      "plcLastCheckedAt": "2026-12-14T17:03:45.718Z",
       "bankCompany": {
         "id": 38,
         "fax": "62971171",
@@ -111329,7 +110876,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-09T17:01:31.290Z",
+      "plcLastCheckedAt": "2026-12-14T17:03:45.718Z",
       "bankCompany": {
         "id": 38,
         "fax": "62971171",
@@ -111476,7 +111023,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-09T17:01:31.290Z",
+      "plcLastCheckedAt": "2026-12-14T17:03:45.718Z",
       "bankCompany": {
         "id": 38,
         "fax": "62971171",
@@ -116640,7 +116187,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-12T17:02:27.259Z",
+      "plcLastCheckedAt": "2026-12-14T17:04:32.577Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -116870,5 +116417,432 @@
     "interestAmount": 7200,
     "totalAmount": 157200,
     "interestRateChangedAt": "2026-12-08T23:00:00.000Z"
+  },
+  {
+    "id": 167566,
+    "firstVersionId": 131077,
+    "oldProductId": 1054310,
+    "name": "NORDirekte 31",
+    "companyId": 111,
+    "companyName": "NORDirekte (Skagerrak Sparebank)",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-10T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 167566,
+      "bankCompanyId": 111,
+      "productTypeId": 10,
+      "name": "NORDirekte 31",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-12-11T14:24:46.252Z",
+      "createdBy": "Pål-Fredrik",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-14T10:57:46.124Z",
+      "modifiedBy": "Pål-Fredrik",
+      "publishFrom": "2026-12-10T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "Alle uttak eller avslutning av konto krever 31 dagers oppsigelse.",
+      "ageFrom": 18,
+      "ageTo": 100,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": true,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": "2026-12-14T17:00:25.440Z",
+      "bankCompany": {
+        "id": 111,
+        "fax": "35962661",
+        "email": "post@nordirekte.no",
+        "becomeCustomerURL": "https://www.nordirekte.no/",
+        "changeBankURL": "https://www.nordirekte.no/",
+        "changeBankEmail": "post@nordirekte.no",
+        "contactURL": "https://www.nordirekte.no/",
+        "haggleEmail": "post@nordirekte.no",
+        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
+        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank (Skagerrak Sparebank).\r\nLes mer: www.bankenessikringsfond.no\r\n",
+        "smallLoansUrl": [
+          "https://www.nordirekte.no/priser"
+        ],
+        "smallLoansDailyCheck": true,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://www.nordirekte.no/priser"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [
+          "https://www.nordirekte.no/priser"
+        ],
+        "creditcardDailyCheck": true,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [
+          "https://www.nordirekte.no/priser"
+        ],
+        "dailyBankingDailyCheck": true,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://www.nordirekte.no/priser"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "NationWide",
+        "marketRegionInfo": ".",
+        "marketRegionDeposits": "NationWide",
+        "marketRegionDepositsInfo": ".",
+        "bankHasOwnATM": false,
+        "plcRetriggerAt": "2026-08-11T11:04:48.713Z",
+        "company": {
+          "id": 111,
+          "deletedAt": null,
+          "modifiedAt": "2025-12-09T09:54:02.373Z",
+          "createdAt": "2025-10-14T11:13:33.002Z",
+          "slug": "nordirekte_(skagerrak_sparebank)",
+          "organizationNumber": "937891245",
+          "url": "https://www.nordirekte.no/",
+          "name": "NORDirekte (Skagerrak Sparebank)",
+          "addressId": 111,
+          "phone": "35506200",
+          "modifiedBy": "Pål-Fredrik",
+          "leverandorId": null,
+          "activeFrom": "2007-12-31T23:00:00.000Z",
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": null
+        }
+      },
+      "productType": {
+        "id": 10,
+        "name": "Bankinnskudd",
+        "category": "bank"
+      },
+      "type": "DepositAccount",
+      "accountType": 2,
+      "requiresCard": false,
+      "maximumDeposit": 0,
+      "minimumDeposit": 0,
+      "intervalAccount": "rente fra første krone",
+      "intervalAccountData": [
+        {
+          "nominalInterestRate": 2.1,
+          "thresholdInterestRate": 0
+        },
+        {
+          "nominalInterestRate": 4.9,
+          "thresholdInterestRate": 300000
+        }
+      ],
+      "capitalizationPeriod": 12,
+      "requiresMonthlySavingsAgreement": false
+    },
+    "effectiveInterestRateRaw": 2.0999999999999908,
+    "interestAmountRaw": 3150,
+    "totalAmountRaw": 153150,
+    "effectiveInterestRate": 2.1,
+    "interestAmount": 3150,
+    "totalAmount": 153150,
+    "interestRateChangedAt": "2026-12-10T23:00:00.000Z"
+  },
+  {
+    "id": 167567,
+    "firstVersionId": 141560,
+    "oldProductId": 3739665,
+    "name": "Direktespar",
+    "companyId": 111,
+    "companyName": "NORDirekte (Skagerrak Sparebank)",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-10T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 167567,
+      "bankCompanyId": 111,
+      "productTypeId": 10,
+      "name": "Direktespar",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-12-11T14:26:05.988Z",
+      "createdBy": "Pål-Fredrik",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-14T10:57:03.831Z",
+      "modifiedBy": "Pål-Fredrik",
+      "publishFrom": "2026-12-10T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "",
+      "ageFrom": 18,
+      "ageTo": 100,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": true,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": "2026-12-14T17:00:25.440Z",
+      "bankCompany": {
+        "id": 111,
+        "fax": "35962661",
+        "email": "post@nordirekte.no",
+        "becomeCustomerURL": "https://www.nordirekte.no/",
+        "changeBankURL": "https://www.nordirekte.no/",
+        "changeBankEmail": "post@nordirekte.no",
+        "contactURL": "https://www.nordirekte.no/",
+        "haggleEmail": "post@nordirekte.no",
+        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
+        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank (Skagerrak Sparebank).\r\nLes mer: www.bankenessikringsfond.no\r\n",
+        "smallLoansUrl": [
+          "https://www.nordirekte.no/priser"
+        ],
+        "smallLoansDailyCheck": true,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://www.nordirekte.no/priser"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [
+          "https://www.nordirekte.no/priser"
+        ],
+        "creditcardDailyCheck": true,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [
+          "https://www.nordirekte.no/priser"
+        ],
+        "dailyBankingDailyCheck": true,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://www.nordirekte.no/priser"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "NationWide",
+        "marketRegionInfo": ".",
+        "marketRegionDeposits": "NationWide",
+        "marketRegionDepositsInfo": ".",
+        "bankHasOwnATM": false,
+        "plcRetriggerAt": "2026-08-11T11:04:48.713Z",
+        "company": {
+          "id": 111,
+          "deletedAt": null,
+          "modifiedAt": "2025-12-09T09:54:02.373Z",
+          "createdAt": "2025-10-14T11:13:33.002Z",
+          "slug": "nordirekte_(skagerrak_sparebank)",
+          "organizationNumber": "937891245",
+          "url": "https://www.nordirekte.no/",
+          "name": "NORDirekte (Skagerrak Sparebank)",
+          "addressId": 111,
+          "phone": "35506200",
+          "modifiedBy": "Pål-Fredrik",
+          "leverandorId": null,
+          "activeFrom": "2007-12-31T23:00:00.000Z",
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": null
+        }
+      },
+      "productType": {
+        "id": 10,
+        "name": "Bankinnskudd",
+        "category": "bank"
+      },
+      "type": "DepositAccount",
+      "accountType": 1,
+      "requiresCard": false,
+      "maximumDeposit": 10000000,
+      "minimumDeposit": 0,
+      "intervalAccount": "rente fra første krone",
+      "intervalAccountData": [
+        {
+          "nominalInterestRate": 2.1,
+          "thresholdInterestRate": 0
+        },
+        {
+          "nominalInterestRate": 4.75,
+          "thresholdInterestRate": 300000
+        }
+      ],
+      "capitalizationPeriod": 12,
+      "requiresMonthlySavingsAgreement": false
+    },
+    "effectiveInterestRateRaw": 2.0999999999999908,
+    "interestAmountRaw": 3150,
+    "totalAmountRaw": 153150,
+    "effectiveInterestRate": 2.1,
+    "interestAmount": 3150,
+    "totalAmount": 153150,
+    "interestRateChangedAt": "2026-12-10T23:00:00.000Z"
+  },
+  {
+    "id": 167568,
+    "firstVersionId": 125247,
+    "oldProductId": 474431,
+    "name": "Høyrente - Sparekonto",
+    "companyId": 111,
+    "companyName": "NORDirekte (Skagerrak Sparebank)",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-10T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 167568,
+      "bankCompanyId": 111,
+      "productTypeId": 10,
+      "name": "Høyrente - Sparekonto",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-12-11T14:27:18.346Z",
+      "createdBy": "Pål-Fredrik",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-14T10:55:33.327Z",
+      "modifiedBy": "Pål-Fredrik",
+      "publishFrom": "2026-12-10T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "Ingen uttaksbegrensninger",
+      "ageFrom": 18,
+      "ageTo": 100,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": true,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": "2026-12-14T17:00:25.440Z",
+      "bankCompany": {
+        "id": 111,
+        "fax": "35962661",
+        "email": "post@nordirekte.no",
+        "becomeCustomerURL": "https://www.nordirekte.no/",
+        "changeBankURL": "https://www.nordirekte.no/",
+        "changeBankEmail": "post@nordirekte.no",
+        "contactURL": "https://www.nordirekte.no/",
+        "haggleEmail": "post@nordirekte.no",
+        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
+        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank (Skagerrak Sparebank).\r\nLes mer: www.bankenessikringsfond.no\r\n",
+        "smallLoansUrl": [
+          "https://www.nordirekte.no/priser"
+        ],
+        "smallLoansDailyCheck": true,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://www.nordirekte.no/priser"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [
+          "https://www.nordirekte.no/priser"
+        ],
+        "creditcardDailyCheck": true,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [
+          "https://www.nordirekte.no/priser"
+        ],
+        "dailyBankingDailyCheck": true,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://www.nordirekte.no/priser"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "NationWide",
+        "marketRegionInfo": ".",
+        "marketRegionDeposits": "NationWide",
+        "marketRegionDepositsInfo": ".",
+        "bankHasOwnATM": false,
+        "plcRetriggerAt": "2026-08-11T11:04:48.713Z",
+        "company": {
+          "id": 111,
+          "deletedAt": null,
+          "modifiedAt": "2025-12-09T09:54:02.373Z",
+          "createdAt": "2025-10-14T11:13:33.002Z",
+          "slug": "nordirekte_(skagerrak_sparebank)",
+          "organizationNumber": "937891245",
+          "url": "https://www.nordirekte.no/",
+          "name": "NORDirekte (Skagerrak Sparebank)",
+          "addressId": 111,
+          "phone": "35506200",
+          "modifiedBy": "Pål-Fredrik",
+          "leverandorId": null,
+          "activeFrom": "2007-12-31T23:00:00.000Z",
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": null
+        }
+      },
+      "productType": {
+        "id": 10,
+        "name": "Bankinnskudd",
+        "category": "bank"
+      },
+      "type": "DepositAccount",
+      "accountType": 1,
+      "requiresCard": false,
+      "maximumDeposit": 0,
+      "minimumDeposit": 0,
+      "intervalAccount": "rente fra første krone",
+      "intervalAccountData": [
+        {
+          "nominalInterestRate": 3.2,
+          "thresholdInterestRate": 0
+        },
+        {
+          "nominalInterestRate": 3.4,
+          "thresholdInterestRate": 100000
+        },
+        {
+          "nominalInterestRate": 3.6,
+          "thresholdInterestRate": 500000
+        }
+      ],
+      "capitalizationPeriod": 12,
+      "requiresMonthlySavingsAgreement": false
+    },
+    "effectiveInterestRateRaw": 3.400000000000003,
+    "interestAmountRaw": 5100,
+    "totalAmountRaw": 155100,
+    "effectiveInterestRate": 3.4,
+    "interestAmount": 5100,
+    "totalAmount": 155100,
+    "interestRateChangedAt": "2026-12-10T23:00:00.000Z"
   }
 ]
