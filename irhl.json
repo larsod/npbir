@@ -645,7 +645,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-05T17:14:43.822Z",
+      "plcLastCheckedAt": "2026-12-15T17:48:46.262Z",
       "bankCompany": {
         "id": 69,
         "fax": "70273570",
@@ -1402,7 +1402,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-14T17:32:49.486Z",
+      "plcLastCheckedAt": "2026-12-15T17:34:11.291Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -1580,7 +1580,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-14T17:24:04.194Z",
+      "plcLastCheckedAt": "2026-12-15T17:23:29.942Z",
       "bankCompany": {
         "id": 161,
         "fax": "",
@@ -1744,7 +1744,7 @@
       "modifiedAt": "2026-07-03T12:40:35.983Z",
       "modifiedBy": "Lars",
       "publishFrom": "2026-07-21T22:00:00.000Z",
-      "publishTo": null,
+      "publishTo": "2026-12-15T23:00:00.000Z",
       "isLatestVersion": false,
       "otherConditions": "I Landkreditt Bank er det enkelt å bli kunde, søke lån og utføre alle daglige bankkoppgaver på nett. Vi har ingen filialer. Alle lånekunder får derfor nettbank og konto sammen med lånet. \r\nFor å få vår beste lånerente, må du ha tilfredsstillende betjeningsevne og sikkerhet. Du kan ikke ha betalingsanmerkninger eller misligholdte lån eller kontoer.\r\n",
       "ageFrom": 18,
@@ -1758,7 +1758,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-13T17:26:54.248Z",
+      "plcLastCheckedAt": "2026-12-15T17:05:58.365Z",
       "bankCompany": {
         "id": 264,
         "fax": "23 00 08 47",
@@ -1936,7 +1936,7 @@
       "modifiedAt": "2026-07-03T12:41:35.191Z",
       "modifiedBy": "Lars",
       "publishFrom": "2026-07-21T22:00:00.000Z",
-      "publishTo": null,
+      "publishTo": "2026-12-15T23:00:00.000Z",
       "isLatestVersion": false,
       "otherConditions": "I Landkreditt Bank er det enkelt å bli kunde, søke lån og utføre alle daglige bankkoppgaver på nett. Vi har ingen filialer. Alle lånekunder får derfor nettbank og konto sammen med lånet. \r\nFor å få vår beste lånerente, må du ha tilfredsstillende betjeningsevne og sikkerhet. Du kan ikke ha betalingsanmerkninger eller misligholdte lån eller kontoer.\r\n",
       "ageFrom": 18,
@@ -1950,7 +1950,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-13T17:26:54.248Z",
+      "plcLastCheckedAt": "2026-12-15T17:05:58.365Z",
       "bankCompany": {
         "id": 264,
         "fax": "23 00 08 47",
@@ -2528,7 +2528,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-14T17:10:42.989Z",
+      "plcLastCheckedAt": "2026-12-15T17:02:00.423Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -2729,7 +2729,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-09T17:23:48.394Z",
+      "plcLastCheckedAt": "2026-12-15T17:30:51.259Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -2940,7 +2940,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-09T17:23:48.394Z",
+      "plcLastCheckedAt": "2026-12-15T17:30:51.259Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -3150,7 +3150,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-14T17:36:20.608Z",
+      "plcLastCheckedAt": "2026-12-15T17:08:00.375Z",
       "bankCompany": {
         "id": 349,
         "fax": "22208833",
@@ -3384,7 +3384,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-14T17:36:20.608Z",
+      "plcLastCheckedAt": "2026-12-15T17:08:00.375Z",
       "bankCompany": {
         "id": 349,
         "fax": "22208833",
@@ -4047,7 +4047,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-11T17:40:45.412Z",
+      "plcLastCheckedAt": "2026-12-15T17:04:05.168Z",
       "bankCompany": {
         "id": 137,
         "fax": "",
@@ -5761,7 +5761,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-14T17:03:45.718Z",
+      "plcLastCheckedAt": "2026-12-15T17:07:22.111Z",
       "bankCompany": {
         "id": 38,
         "fax": "62971171",
@@ -6505,7 +6505,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:01:23.346Z",
+      "plcLastCheckedAt": "2026-12-15T17:09:52.971Z",
       "bankCompany": {
         "id": 278,
         "fax": "",
@@ -6738,7 +6738,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-14T17:35:31.745Z",
+      "plcLastCheckedAt": "2026-12-15T17:24:57.884Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -6949,7 +6949,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-14T17:35:31.745Z",
+      "plcLastCheckedAt": "2026-12-15T17:24:57.884Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -10235,7 +10235,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-14T17:07:38.389Z",
+      "plcLastCheckedAt": "2026-12-15T17:07:42.746Z",
       "bankCompany": {
         "id": 159,
         "fax": "61 21 90 01",
@@ -10670,7 +10670,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-11T17:23:26.510Z",
+      "plcLastCheckedAt": "2026-12-15T17:29:03.694Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -10860,7 +10860,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-11T17:23:26.510Z",
+      "plcLastCheckedAt": "2026-12-15T17:29:03.694Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -11516,7 +11516,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-11T17:23:26.510Z",
+      "plcLastCheckedAt": "2026-12-15T17:29:03.694Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -11732,7 +11732,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-11T17:23:26.510Z",
+      "plcLastCheckedAt": "2026-12-15T17:29:03.694Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -12508,7 +12508,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-13T17:57:16.071Z",
+      "plcLastCheckedAt": "2026-12-15T17:03:41.499Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -12721,7 +12721,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-13T17:57:16.071Z",
+      "plcLastCheckedAt": "2026-12-15T17:03:41.499Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -14817,7 +14817,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-11T17:46:01.967Z",
+      "plcLastCheckedAt": "2026-12-15T17:02:52.688Z",
       "bankCompany": {
         "id": 242,
         "fax": "74 80 26 30",
@@ -17541,7 +17541,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T17:05:44.570Z",
+      "plcLastCheckedAt": "2026-12-15T17:10:05.224Z",
       "bankCompany": {
         "id": 130,
         "fax": "37 26 92 01",
@@ -19087,7 +19087,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-14T17:00:18.614Z",
+      "plcLastCheckedAt": "2026-12-15T17:09:23.736Z",
       "bankCompany": {
         "id": 35,
         "fax": "",
@@ -19285,7 +19285,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-14T17:00:18.614Z",
+      "plcLastCheckedAt": "2026-12-15T17:09:23.736Z",
       "bankCompany": {
         "id": 35,
         "fax": "",
@@ -19481,7 +19481,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-14T17:00:18.614Z",
+      "plcLastCheckedAt": "2026-12-15T17:09:23.736Z",
       "bankCompany": {
         "id": 35,
         "fax": "",
@@ -19678,7 +19678,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-14T17:00:18.614Z",
+      "plcLastCheckedAt": "2026-12-15T17:09:23.736Z",
       "bankCompany": {
         "id": 35,
         "fax": "",
@@ -19876,7 +19876,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-11T17:25:51.297Z",
+      "plcLastCheckedAt": "2026-12-15T17:06:53.496Z",
       "bankCompany": {
         "id": 102,
         "fax": "37929201",
@@ -21905,7 +21905,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-07T17:09:59.625Z",
+      "plcLastCheckedAt": "2026-12-15T17:19:24.682Z",
       "bankCompany": {
         "id": 276,
         "fax": "22 36 17 95",
@@ -22457,7 +22457,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-08T17:47:28.331Z",
+      "plcLastCheckedAt": "2026-12-15T17:53:38.173Z",
       "bankCompany": {
         "id": 145,
         "fax": "",
@@ -23898,7 +23898,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-14T17:23:10.945Z",
+      "plcLastCheckedAt": "2026-12-15T17:20:39.361Z",
       "bankCompany": {
         "id": 306,
         "fax": "22484050",
@@ -24913,7 +24913,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-14T17:04:32.577Z",
+      "plcLastCheckedAt": "2026-12-15T17:06:08.621Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -25135,7 +25135,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-14T17:04:32.577Z",
+      "plcLastCheckedAt": "2026-12-15T17:06:08.621Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -26348,7 +26348,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-03T17:16:04.389Z",
+      "plcLastCheckedAt": "2026-12-15T17:32:56.226Z",
       "bankCompany": {
         "id": 202,
         "fax": "73855001",
