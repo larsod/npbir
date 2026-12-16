@@ -4766,7 +4766,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-04T17:07:57.069Z",
+      "plcLastCheckedAt": "2026-12-16T00:01:58.560Z",
       "bankCompany": {
         "id": 114,
         "fax": "32201280",
@@ -7079,7 +7079,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-15T17:05:58.365Z",
+      "plcLastCheckedAt": "2026-12-16T00:02:28.976Z",
       "bankCompany": {
         "id": 264,
         "fax": "23 00 08 47",
@@ -7613,7 +7613,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T00:03:52.242Z",
+      "plcLastCheckedAt": "2026-12-16T00:09:58.199Z",
       "bankCompany": {
         "id": 220,
         "fax": "",
@@ -7781,7 +7781,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-10T00:03:52.242Z",
+      "plcLastCheckedAt": "2026-12-16T00:09:58.199Z",
       "bankCompany": {
         "id": 220,
         "fax": "",
@@ -8921,7 +8921,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-04T17:07:57.069Z",
+      "plcLastCheckedAt": "2026-12-16T00:01:58.560Z",
       "bankCompany": {
         "id": 114,
         "fax": "32201280",
@@ -12063,7 +12063,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-15T17:05:58.365Z",
+      "plcLastCheckedAt": "2026-12-16T00:02:28.976Z",
       "bankCompany": {
         "id": 264,
         "fax": "23 00 08 47",
@@ -27826,148 +27826,6 @@
     "interestRateChangedAt": "2025-06-02T00:00:00.000Z"
   },
   {
-    "id": 157595,
-    "firstVersionId": 132970,
-    "oldProductId": 1298494,
-    "name": "Innskuddskonto",
-    "companyId": 145,
-    "companyName": "Kraft Bank ASA",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": false,
-    "validFrom": "2026-04-23T22:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [],
-      "id": 157595,
-      "bankCompanyId": 145,
-      "productTypeId": 10,
-      "name": "Innskuddskonto",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": false,
-      "isSalaryRequired": false,
-      "isCurrentVersion": true,
-      "createdAt": "2026-04-24T12:30:48.351Z",
-      "createdBy": "Ole Jacob",
-      "deletedAt": null,
-      "modifiedAt": "2026-04-24T12:43:36.231Z",
-      "modifiedBy": "Ole Jacob",
-      "publishFrom": "2026-04-23T22:00:00.000Z",
-      "publishTo": "2026-12-15T23:00:00.000Z",
-      "isLatestVersion": false,
-      "otherConditions": "Dersom antall uttak per år overstiger 12, gjøres videre uttak gebyrfritt ved å kontakte banken.",
-      "ageFrom": 18,
-      "ageTo": 100,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": true,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": [
-        {
-          "code": "invalid_type",
-          "path": [
-            "requiresYearlyFeeWithoutCard"
-          ],
-          "message": "Invalid input: expected nonoptional, received undefined",
-          "expected": "nonoptional"
-        }
-      ],
-      "plcLastCheckedAt": "2026-12-15T17:53:38.173Z",
-      "bankCompany": {
-        "id": 145,
-        "fax": "",
-        "email": "kontakt@kraftbank.no",
-        "becomeCustomerURL": "https://kraftbank.no/#kontakt",
-        "changeBankURL": "https://kraftbank.no/",
-        "changeBankEmail": "kontakt@kraftbank.no",
-        "contactURL": "https://kraftbank.no/#kontakt",
-        "haggleEmail": "kontakt@kraftbank.no",
-        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-        "depositGuaranteeSchema": "ankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
-        "smallLoansUrl": [
-          "https://kraftbank.no/priser/"
-        ],
-        "smallLoansDailyCheck": true,
-        "smallLoansDynamicPage": false,
-        "mortgageUrl": [
-          "https://kraftbank.no/priser/"
-        ],
-        "mortgageDailyCheck": true,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [],
-        "creditcardDailyCheck": false,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [],
-        "dailyBankingDailyCheck": false,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://kraftbank.no/priser/"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": false,
-        "marketRegionLoans": "NationWide",
-        "marketRegionInfo": ".",
-        "marketRegionDeposits": "NationWide",
-        "marketRegionDepositsInfo": ".",
-        "bankHasOwnATM": false,
-        "plcRetriggerAt": null,
-        "company": {
-          "id": 145,
-          "deletedAt": null,
-          "modifiedAt": null,
-          "createdAt": "2025-10-14T11:13:33.173Z",
-          "slug": "Kraft_Bank_ASA",
-          "organizationNumber": "918315446",
-          "url": "https://kraftbank.no/",
-          "name": "Kraft Bank ASA",
-          "addressId": 145,
-          "phone": "",
-          "modifiedBy": null,
-          "leverandorId": 1288191,
-          "activeFrom": "2018-10-22T22:00:00.000Z",
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": true,
-          "validationErrors": null
-        }
-      },
-      "productType": {
-        "id": 10,
-        "name": "Bankinnskudd",
-        "category": "bank"
-      },
-      "type": "DepositAccount",
-      "accountType": 1,
-      "requiresCard": false,
-      "maximumDeposit": 2000000,
-      "minimumDeposit": 50000,
-      "intervalAccount": "rente fra første krone",
-      "intervalAccountData": [
-        {
-          "nominalInterestRate": 4.49,
-          "thresholdInterestRate": 50000
-        }
-      ],
-      "capitalizationPeriod": 1,
-      "requiresMonthlySavingsAgreement": false
-    },
-    "effectiveInterestRateRaw": 4.583562657816964,
-    "interestAmountRaw": 6875,
-    "totalAmountRaw": 156875,
-    "effectiveInterestRate": 4.58,
-    "interestAmount": 6875,
-    "totalAmount": 156875,
-    "interestRateChangedAt": "2026-04-23T22:00:00.000Z"
-  },
-  {
     "id": 157601,
     "firstVersionId": 134457,
     "oldProductId": 2407161,
@@ -32052,7 +31910,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T00:03:52.242Z",
+      "plcLastCheckedAt": "2026-12-16T00:09:58.199Z",
       "bankCompany": {
         "id": 220,
         "fax": "",
@@ -32226,7 +32084,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T00:03:52.242Z",
+      "plcLastCheckedAt": "2026-12-16T00:09:58.199Z",
       "bankCompany": {
         "id": 220,
         "fax": "",
@@ -33330,476 +33188,6 @@
     "interestAmount": 3000,
     "totalAmount": 153000,
     "interestRateChangedAt": "2026-06-28T22:00:00.000Z"
-  },
-  {
-    "id": 161206,
-    "firstVersionId": 131079,
-    "oldProductId": 1817774,
-    "name": "Spare+",
-    "companyId": 264,
-    "companyName": "Landkreditt Bank AS",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": false,
-    "validFrom": "2026-07-21T22:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [],
-      "id": 161206,
-      "bankCompanyId": 264,
-      "productTypeId": 10,
-      "name": "Spare+",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": false,
-      "isSalaryRequired": false,
-      "isCurrentVersion": true,
-      "createdAt": "2026-07-03T12:14:14.790Z",
-      "createdBy": "Lars",
-      "deletedAt": null,
-      "modifiedAt": "2026-07-03T12:45:44.307Z",
-      "modifiedBy": "Lars",
-      "publishFrom": "2026-07-21T22:00:00.000Z",
-      "publishTo": "2026-12-15T23:00:00.000Z",
-      "isLatestVersion": false,
-      "otherConditions": "Spare+ er trygg og forutsigbar sparing til god rente og uten risiko. Ønsker du å ta ut penger, er det bare å gi oss beskjed 31 dager før du ønsker pengene utbetalt.",
-      "ageFrom": 18,
-      "ageTo": 100,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": true,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": [
-        {
-          "code": "invalid_type",
-          "path": [
-            "requiresYearlyFeeWithoutCard"
-          ],
-          "message": "Invalid input: expected nonoptional, received undefined",
-          "expected": "nonoptional"
-        }
-      ],
-      "plcLastCheckedAt": "2026-12-15T17:05:58.365Z",
-      "bankCompany": {
-        "id": 264,
-        "fax": "23 00 08 47",
-        "email": "kundeservice@landkredittbank.no",
-        "becomeCustomerURL": "https://www.landkredittbank.no/bli-kunde/",
-        "changeBankURL": "https://www.landkredittbank.no/bli-kunde/",
-        "changeBankEmail": "kundeservice@landkreditt.no",
-        "contactURL": "https://www.landkredittbank.no/hjelp-og-kundeservice/bank/",
-        "haggleEmail": "kundeservice@landkreditt.no",
-        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
-        "smallLoansUrl": [
-          "https://www.landkredittbank.no/vare-priser/lan-til-bolig/"
-        ],
-        "smallLoansDailyCheck": false,
-        "smallLoansDynamicPage": false,
-        "mortgageUrl": [
-          "https://www.landkredittbank.no/vare-priser/lan-til-bolig/",
-          "https://www.landkredittbank.no/vare-priser/lan-til-landbruk/"
-        ],
-        "mortgageDailyCheck": true,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [
-          "https://www.landkredittbank.no/daglig-bruk/kort/kredittkort/"
-        ],
-        "creditcardDailyCheck": false,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [
-          "https://www.landkredittbank.no/vare-priser/kort/",
-          "https://www.landkredittbank.no/vare-priser/bank--og-betalingstjenester-for-privat/"
-        ],
-        "dailyBankingDailyCheck": true,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://www.landkredittbank.no/vare-priser/konto/"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": false,
-        "marketRegionLoans": "NationWide",
-        "marketRegionInfo": "Tilbyr lån med pant i fast eiendom til kunder over hele landet.",
-        "marketRegionDeposits": "NationWide",
-        "marketRegionDepositsInfo": "Tilbyr kundeforhold, banksparing og dagligbank tjenester over hele landet.",
-        "bankHasOwnATM": false,
-        "plcRetriggerAt": null,
-        "company": {
-          "id": 264,
-          "deletedAt": null,
-          "modifiedAt": "2025-10-20T11:13:41.609Z",
-          "createdAt": "2025-10-14T11:13:33.755Z",
-          "slug": "landkreditt_bank_as",
-          "organizationNumber": "980374181",
-          "url": "https://www.landkredittbank.no",
-          "name": "Landkreditt Bank AS",
-          "addressId": 264,
-          "phone": "23 00 08 00",
-          "modifiedBy": "Lars",
-          "leverandorId": null,
-          "activeFrom": null,
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": true,
-          "validationErrors": null
-        }
-      },
-      "productType": {
-        "id": 10,
-        "name": "Bankinnskudd",
-        "category": "bank"
-      },
-      "type": "DepositAccount",
-      "accountType": 2,
-      "requiresCard": false,
-      "maximumDeposit": 10000000,
-      "minimumDeposit": 0,
-      "intervalAccount": "rente fra første krone",
-      "intervalAccountData": [
-        {
-          "nominalInterestRate": 3.45,
-          "thresholdInterestRate": 0
-        },
-        {
-          "nominalInterestRate": 3.65,
-          "thresholdInterestRate": 100000
-        },
-        {
-          "nominalInterestRate": 4.15,
-          "thresholdInterestRate": 500000
-        },
-        {
-          "nominalInterestRate": 4.6,
-          "thresholdInterestRate": 1000000
-        }
-      ],
-      "capitalizationPeriod": 12,
-      "requiresMonthlySavingsAgreement": false
-    },
-    "effectiveInterestRateRaw": 3.6499999999999977,
-    "interestAmountRaw": 5475,
-    "totalAmountRaw": 155475,
-    "effectiveInterestRate": 3.65,
-    "interestAmount": 5475,
-    "totalAmount": 155475,
-    "interestRateChangedAt": "2026-07-21T22:00:00.000Z"
-  },
-  {
-    "id": 161208,
-    "firstVersionId": 107949,
-    "oldProductId": 582672,
-    "name": "Depositumskonto",
-    "companyId": 264,
-    "companyName": "Landkreditt Bank AS",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": false,
-    "validFrom": "2026-07-21T22:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [],
-      "id": 161208,
-      "bankCompanyId": 264,
-      "productTypeId": 10,
-      "name": "Depositumskonto",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": false,
-      "isSalaryRequired": false,
-      "isCurrentVersion": true,
-      "createdAt": "2026-07-03T12:15:29.192Z",
-      "createdBy": "Lars",
-      "deletedAt": null,
-      "modifiedAt": "2026-07-03T12:44:47.749Z",
-      "modifiedBy": "Lars",
-      "publishFrom": "2026-07-21T22:00:00.000Z",
-      "publishTo": "2026-12-15T23:00:00.000Z",
-      "isLatestVersion": false,
-      "otherConditions": "En depositumskonto opprettes ved leie av bolig, og disponeres av utleier og leietaker i fellesskap. For å opprette depositumskonto må husleien betales til en konto hos oss. Kontoen blir opprettet på bakgrunn av leiekontrakten. Vi må ha kopi av leiekontrakten for å opprette kontoen. Ved opprettelse av depositumskonto må fødsels- eller organisasjonsnummer på alle parter være med. Når leieforholdet opphører må begge parter avslutte kontoen skriftlig. Rentene utbetales til leietaker sammen med depositumsbeløpet, eller etter avtale. Det forutsettes at utleier er kunde hos oss ved opprettelse av depositumskonto.",
-      "ageFrom": 18,
-      "ageTo": 100,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": true,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": [
-        {
-          "code": "invalid_type",
-          "path": [
-            "requiresYearlyFeeWithoutCard"
-          ],
-          "message": "Invalid input: expected nonoptional, received undefined",
-          "expected": "nonoptional"
-        }
-      ],
-      "plcLastCheckedAt": "2026-12-15T17:05:58.365Z",
-      "bankCompany": {
-        "id": 264,
-        "fax": "23 00 08 47",
-        "email": "kundeservice@landkredittbank.no",
-        "becomeCustomerURL": "https://www.landkredittbank.no/bli-kunde/",
-        "changeBankURL": "https://www.landkredittbank.no/bli-kunde/",
-        "changeBankEmail": "kundeservice@landkreditt.no",
-        "contactURL": "https://www.landkredittbank.no/hjelp-og-kundeservice/bank/",
-        "haggleEmail": "kundeservice@landkreditt.no",
-        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
-        "smallLoansUrl": [
-          "https://www.landkredittbank.no/vare-priser/lan-til-bolig/"
-        ],
-        "smallLoansDailyCheck": false,
-        "smallLoansDynamicPage": false,
-        "mortgageUrl": [
-          "https://www.landkredittbank.no/vare-priser/lan-til-bolig/",
-          "https://www.landkredittbank.no/vare-priser/lan-til-landbruk/"
-        ],
-        "mortgageDailyCheck": true,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [
-          "https://www.landkredittbank.no/daglig-bruk/kort/kredittkort/"
-        ],
-        "creditcardDailyCheck": false,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [
-          "https://www.landkredittbank.no/vare-priser/kort/",
-          "https://www.landkredittbank.no/vare-priser/bank--og-betalingstjenester-for-privat/"
-        ],
-        "dailyBankingDailyCheck": true,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://www.landkredittbank.no/vare-priser/konto/"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": false,
-        "marketRegionLoans": "NationWide",
-        "marketRegionInfo": "Tilbyr lån med pant i fast eiendom til kunder over hele landet.",
-        "marketRegionDeposits": "NationWide",
-        "marketRegionDepositsInfo": "Tilbyr kundeforhold, banksparing og dagligbank tjenester over hele landet.",
-        "bankHasOwnATM": false,
-        "plcRetriggerAt": null,
-        "company": {
-          "id": 264,
-          "deletedAt": null,
-          "modifiedAt": "2025-10-20T11:13:41.609Z",
-          "createdAt": "2025-10-14T11:13:33.755Z",
-          "slug": "landkreditt_bank_as",
-          "organizationNumber": "980374181",
-          "url": "https://www.landkredittbank.no",
-          "name": "Landkreditt Bank AS",
-          "addressId": 264,
-          "phone": "23 00 08 00",
-          "modifiedBy": "Lars",
-          "leverandorId": null,
-          "activeFrom": null,
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": true,
-          "validationErrors": null
-        }
-      },
-      "productType": {
-        "id": 10,
-        "name": "Bankinnskudd",
-        "category": "bank"
-      },
-      "type": "DepositAccount",
-      "accountType": 7,
-      "requiresCard": false,
-      "maximumDeposit": 0,
-      "minimumDeposit": 0,
-      "intervalAccount": "nei",
-      "intervalAccountData": [
-        {
-          "nominalInterestRate": 3.1,
-          "thresholdInterestRate": 0
-        }
-      ],
-      "capitalizationPeriod": 12,
-      "lowestEstablishmentFee": 1000,
-      "highestEstablishmentFee": 1000,
-      "numberOfFreeWithdrawalsPerYear": 0,
-      "requiresMonthlySavingsAgreement": false,
-      "conditionsForLowestEstablishmentFee": "Utleier må være kunde i Landkreditt Bank",
-      "conditionsForHighestEstablishmentFee": "Utleier må være kunde i Landkreditt Bank"
-    },
-    "effectiveInterestRateRaw": 3.0999999999999917,
-    "interestAmountRaw": 4650,
-    "totalAmountRaw": 154650,
-    "effectiveInterestRate": 3.1,
-    "interestAmount": 4650,
-    "totalAmount": 154650,
-    "interestRateChangedAt": "2026-07-21T22:00:00.000Z"
-  },
-  {
-    "id": 161213,
-    "firstVersionId": 128903,
-    "oldProductId": 581878,
-    "name": "Høyrentekonto",
-    "companyId": 264,
-    "companyName": "Landkreditt Bank AS",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": false,
-    "validFrom": "2026-07-21T22:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [],
-      "id": 161213,
-      "bankCompanyId": 264,
-      "productTypeId": 10,
-      "name": "Høyrentekonto",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": false,
-      "isSalaryRequired": false,
-      "isCurrentVersion": true,
-      "createdAt": "2026-07-03T13:54:24.164Z",
-      "createdBy": "Lars",
-      "deletedAt": null,
-      "modifiedAt": "2026-07-06T08:03:40.834Z",
-      "modifiedBy": "Lars",
-      "publishFrom": "2026-07-21T22:00:00.000Z",
-      "publishTo": "2026-12-15T23:00:00.000Z",
-      "isLatestVersion": false,
-      "otherConditions": "Høyrentekontoen passer for deg som ønsker en god rente på sparepengene dine. Vi har ingen bindingstid, og 4 gebyrfrie uttak i året. Hvis du allerede er kunde, kan du selv opprette Høyrentekontoen i nettbanken under \"Konto\". Ønsker du å bli kunde må du først registrere deg, og deretter gå inn i nettbanken for å opprette Høyrentekontoen.",
-      "ageFrom": 1,
-      "ageTo": 100,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": true,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": [
-        {
-          "code": "invalid_type",
-          "path": [
-            "requiresYearlyFeeWithoutCard"
-          ],
-          "message": "Invalid input: expected nonoptional, received undefined",
-          "expected": "nonoptional"
-        }
-      ],
-      "plcLastCheckedAt": "2026-12-15T17:05:58.365Z",
-      "bankCompany": {
-        "id": 264,
-        "fax": "23 00 08 47",
-        "email": "kundeservice@landkredittbank.no",
-        "becomeCustomerURL": "https://www.landkredittbank.no/bli-kunde/",
-        "changeBankURL": "https://www.landkredittbank.no/bli-kunde/",
-        "changeBankEmail": "kundeservice@landkreditt.no",
-        "contactURL": "https://www.landkredittbank.no/hjelp-og-kundeservice/bank/",
-        "haggleEmail": "kundeservice@landkreditt.no",
-        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
-        "smallLoansUrl": [
-          "https://www.landkredittbank.no/vare-priser/lan-til-bolig/"
-        ],
-        "smallLoansDailyCheck": false,
-        "smallLoansDynamicPage": false,
-        "mortgageUrl": [
-          "https://www.landkredittbank.no/vare-priser/lan-til-bolig/",
-          "https://www.landkredittbank.no/vare-priser/lan-til-landbruk/"
-        ],
-        "mortgageDailyCheck": true,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [
-          "https://www.landkredittbank.no/daglig-bruk/kort/kredittkort/"
-        ],
-        "creditcardDailyCheck": false,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [
-          "https://www.landkredittbank.no/vare-priser/kort/",
-          "https://www.landkredittbank.no/vare-priser/bank--og-betalingstjenester-for-privat/"
-        ],
-        "dailyBankingDailyCheck": true,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://www.landkredittbank.no/vare-priser/konto/"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": false,
-        "marketRegionLoans": "NationWide",
-        "marketRegionInfo": "Tilbyr lån med pant i fast eiendom til kunder over hele landet.",
-        "marketRegionDeposits": "NationWide",
-        "marketRegionDepositsInfo": "Tilbyr kundeforhold, banksparing og dagligbank tjenester over hele landet.",
-        "bankHasOwnATM": false,
-        "plcRetriggerAt": null,
-        "company": {
-          "id": 264,
-          "deletedAt": null,
-          "modifiedAt": "2025-10-20T11:13:41.609Z",
-          "createdAt": "2025-10-14T11:13:33.755Z",
-          "slug": "landkreditt_bank_as",
-          "organizationNumber": "980374181",
-          "url": "https://www.landkredittbank.no",
-          "name": "Landkreditt Bank AS",
-          "addressId": 264,
-          "phone": "23 00 08 00",
-          "modifiedBy": "Lars",
-          "leverandorId": null,
-          "activeFrom": null,
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": true,
-          "validationErrors": null
-        }
-      },
-      "productType": {
-        "id": 10,
-        "name": "Bankinnskudd",
-        "category": "bank"
-      },
-      "type": "DepositAccount",
-      "accountType": 2,
-      "requiresCard": false,
-      "maximumDeposit": 5000000,
-      "minimumDeposit": 0,
-      "intervalAccount": "rente fra første krone",
-      "intervalAccountData": [
-        {
-          "nominalInterestRate": 3.55,
-          "thresholdInterestRate": 0
-        },
-        {
-          "nominalInterestRate": 3.7,
-          "thresholdInterestRate": 100000
-        },
-        {
-          "nominalInterestRate": 4.25,
-          "thresholdInterestRate": 500000
-        }
-      ],
-      "capitalizationPeriod": 12,
-      "numberOfFreeWithdrawalsPerYear": 4,
-      "requiresMonthlySavingsAgreement": false
-    },
-    "effectiveInterestRateRaw": 3.699999999999992,
-    "interestAmountRaw": 5550,
-    "totalAmountRaw": 155550,
-    "effectiveInterestRate": 3.7,
-    "interestAmount": 5550,
-    "totalAmount": 155550,
-    "interestRateChangedAt": "2026-07-21T22:00:00.000Z"
   },
   {
     "id": 161310,
@@ -37975,7 +37363,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-11-04T17:07:57.069Z",
+      "plcLastCheckedAt": "2026-12-16T00:01:58.560Z",
       "bankCompany": {
         "id": 114,
         "fax": "32201280",
@@ -46186,214 +45574,6 @@
         {
           "nominalInterestRate": 4.95,
           "thresholdInterestRate": 100000
-        }
-      ],
-      "capitalizationPeriod": 12,
-      "numberOfFreeWithdrawalsPerYear": 0,
-      "requiresMonthlySavingsAgreement": false
-    },
-    "effectiveInterestRateRaw": 4.95000000000001,
-    "interestAmountRaw": 7425,
-    "totalAmountRaw": 157425,
-    "effectiveInterestRate": 4.95,
-    "interestAmount": 7425,
-    "totalAmount": 157425,
-    "interestRateChangedAt": "2026-09-27T22:00:00.000Z"
-  },
-  {
-    "id": 162668,
-    "firstVersionId": 154190,
-    "oldProductId": null,
-    "name": "Fastrente 6 mnd",
-    "companyId": 69,
-    "companyName": "Ørskog Sparebank",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": false,
-    "validFrom": "2026-09-27T22:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [],
-      "id": 162668,
-      "bankCompanyId": 69,
-      "productTypeId": 10,
-      "name": "Fastrente 6 mnd",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": false,
-      "isSalaryRequired": false,
-      "isCurrentVersion": true,
-      "createdAt": "2026-09-28T09:39:13.323Z",
-      "createdBy": "Monica",
-      "deletedAt": null,
-      "modifiedAt": "2026-09-28T11:03:17.058Z",
-      "modifiedBy": "Monica",
-      "publishFrom": "2026-09-27T22:00:00.000Z",
-      "publishTo": null,
-      "isLatestVersion": false,
-      "otherConditions": "Fastrenteinnskudd passer for deg som ønsker forutsigbar avkastning på pengene dine. Du binder pengene for 6 måneder, og i denne perioden mottar du den garanterte renten. Minste beløp for å gjøre en avtale om fastrenteinnskudd er kr 100.000 og maksbeløp er kr. 10 mill. Pengene blir sperret for både uttak og innskudd i løpet av perioden. Opptjente renter godskrives kontoen når utløpsdatoen er passert. Vi vil kontakte deg før avtalen utløper og gjøre avtale om eventuell ny avtale.",
-      "ageFrom": 18,
-      "ageTo": 100,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": null,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": [
-        {
-          "code": "invalid_type",
-          "path": [
-            "requiresYearlyFeeWithoutCard"
-          ],
-          "message": "Invalid input: expected nonoptional, received undefined",
-          "expected": "nonoptional"
-        }
-      ],
-      "plcLastCheckedAt": "2026-12-15T17:48:46.262Z",
-      "bankCompany": {
-        "id": 69,
-        "fax": "70273570",
-        "email": "post@orskogsparebank.no",
-        "becomeCustomerURL": "",
-        "changeBankURL": "",
-        "changeBankEmail": "post@orskogsparebank.no",
-        "contactURL": "",
-        "haggleEmail": "post@orskogsparebank.no",
-        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
-        "smallLoansUrl": [
-          "https://www.orskogsparebank.no/priser"
-        ],
-        "smallLoansDailyCheck": true,
-        "smallLoansDynamicPage": false,
-        "mortgageUrl": [
-          "https://www.orskogsparebank.no/priser"
-        ],
-        "mortgageDailyCheck": true,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [
-          "https://www.orskogsparebank.no/priser"
-        ],
-        "creditcardDailyCheck": true,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [
-          "https://www.orskogsparebank.no/priser"
-        ],
-        "dailyBankingDailyCheck": true,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://www.orskogsparebank.no/priser"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": false,
-        "marketRegionLoans": "NationWide",
-        "marketRegionInfo": "Våre personkunder er spredt over hele landet, mens vi for næringsengasjement har definert egen og nærliggende kommuner som primærmarked.",
-        "marketRegionDeposits": "NationWide",
-        "marketRegionDepositsInfo": "Våre personkunder er spredt over hele landet, mens vi for næringsengasjement har definert egen og nærliggende kommuner som primærmarked.",
-        "bankHasOwnATM": false,
-        "plcRetriggerAt": null,
-        "company": {
-          "id": 69,
-          "deletedAt": null,
-          "modifiedAt": null,
-          "createdAt": "2025-10-14T11:13:32.797Z",
-          "slug": "Ørskog Sparebank",
-          "organizationNumber": "837900212",
-          "url": "https://www.orskogsparebank.no/",
-          "name": "Ørskog Sparebank",
-          "addressId": 69,
-          "phone": "70273550",
-          "modifiedBy": null,
-          "leverandorId": 352,
-          "activeFrom": null,
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": false,
-          "validationErrors": [
-            {
-              "code": "invalid_format",
-              "path": [
-                "bankCompany",
-                "becomeCustomerURL"
-              ],
-              "format": "url",
-              "message": "Ugyldig URL"
-            },
-            {
-              "code": "invalid_format",
-              "path": [
-                "bankCompany",
-                "becomeCustomerURL"
-              ],
-              "format": "regex",
-              "origin": "string",
-              "message": "Ugyldig URL",
-              "pattern": "/^https?:\\/\\//i"
-            },
-            {
-              "code": "invalid_format",
-              "path": [
-                "bankCompany",
-                "changeBankURL"
-              ],
-              "format": "url",
-              "message": "Ugyldig URL"
-            },
-            {
-              "code": "invalid_format",
-              "path": [
-                "bankCompany",
-                "changeBankURL"
-              ],
-              "format": "regex",
-              "origin": "string",
-              "message": "Ugyldig URL",
-              "pattern": "/^https?:\\/\\//i"
-            },
-            {
-              "code": "invalid_format",
-              "path": [
-                "bankCompany",
-                "contactURL"
-              ],
-              "format": "url",
-              "message": "Ugyldig URL"
-            },
-            {
-              "code": "invalid_format",
-              "path": [
-                "bankCompany",
-                "contactURL"
-              ],
-              "format": "regex",
-              "origin": "string",
-              "message": "Ugyldig URL",
-              "pattern": "/^https?:\\/\\//i"
-            }
-          ]
-        }
-      },
-      "productType": {
-        "id": 10,
-        "name": "Bankinnskudd",
-        "category": "bank"
-      },
-      "type": "DepositAccount",
-      "accountType": 8,
-      "requiresCard": false,
-      "maximumDeposit": 10000000,
-      "minimumDeposit": 100000,
-      "intervalAccount": "nei",
-      "intervalAccountData": [
-        {
-          "nominalInterestRate": 4.95,
-          "thresholdInterestRate": 0
         }
       ],
       "capitalizationPeriod": 12,
@@ -71378,153 +70558,6 @@
     "interestRateChangedAt": "2025-08-06T00:00:00.000Z"
   },
   {
-    "id": 164151,
-    "firstVersionId": 154358,
-    "oldProductId": null,
-    "name": "Høyerentekonto 31 dager",
-    "companyId": 145,
-    "companyName": "Kraft Bank ASA",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": false,
-    "validFrom": "2026-10-06T22:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [],
-      "id": 164151,
-      "bankCompanyId": 145,
-      "productTypeId": 10,
-      "name": "Høyerentekonto 31 dager",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": false,
-      "isSalaryRequired": false,
-      "isCurrentVersion": true,
-      "createdAt": "2026-10-07T12:05:31.026Z",
-      "createdBy": "Ole Jacob",
-      "deletedAt": null,
-      "modifiedAt": "2026-10-07T13:38:17.896Z",
-      "modifiedBy": "Ole Jacob",
-      "publishFrom": "2026-10-06T22:00:00.000Z",
-      "publishTo": "2026-12-15T23:00:00.000Z",
-      "isLatestVersion": false,
-      "otherConditions": "For høyrentekonto 31 dager gjelder 31 dagers varslingfrist ved uttak, midlene overføres 31 dager etter registrert uttak. Dersom uttak må gjøres tidligere påløper gebyr på 2% av uttaksbeløpet. Vilkårene gjelder for innskudd mellom 50.000 og 2.000.000, innskudd under 50.000 og over 2.500.000 forrentes med 2 % for hele innskuddet.\nKraft Bank tar imot innskudd på opptil 2 millioner kroner per innskyter.",
-      "ageFrom": 18,
-      "ageTo": 100,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": null,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": [
-        {
-          "code": "invalid_type",
-          "path": [
-            "requiresYearlyFeeWithoutCard"
-          ],
-          "message": "Invalid input: expected nonoptional, received undefined",
-          "expected": "nonoptional"
-        }
-      ],
-      "plcLastCheckedAt": "2026-12-15T17:53:38.173Z",
-      "bankCompany": {
-        "id": 145,
-        "fax": "",
-        "email": "kontakt@kraftbank.no",
-        "becomeCustomerURL": "https://kraftbank.no/#kontakt",
-        "changeBankURL": "https://kraftbank.no/",
-        "changeBankEmail": "kontakt@kraftbank.no",
-        "contactURL": "https://kraftbank.no/#kontakt",
-        "haggleEmail": "kontakt@kraftbank.no",
-        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-        "depositGuaranteeSchema": "ankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
-        "smallLoansUrl": [
-          "https://kraftbank.no/priser/"
-        ],
-        "smallLoansDailyCheck": true,
-        "smallLoansDynamicPage": false,
-        "mortgageUrl": [
-          "https://kraftbank.no/priser/"
-        ],
-        "mortgageDailyCheck": true,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [],
-        "creditcardDailyCheck": false,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [],
-        "dailyBankingDailyCheck": false,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://kraftbank.no/priser/"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": false,
-        "marketRegionLoans": "NationWide",
-        "marketRegionInfo": ".",
-        "marketRegionDeposits": "NationWide",
-        "marketRegionDepositsInfo": ".",
-        "bankHasOwnATM": false,
-        "plcRetriggerAt": null,
-        "company": {
-          "id": 145,
-          "deletedAt": null,
-          "modifiedAt": null,
-          "createdAt": "2025-10-14T11:13:33.173Z",
-          "slug": "Kraft_Bank_ASA",
-          "organizationNumber": "918315446",
-          "url": "https://kraftbank.no/",
-          "name": "Kraft Bank ASA",
-          "addressId": 145,
-          "phone": "",
-          "modifiedBy": null,
-          "leverandorId": 1288191,
-          "activeFrom": "2018-10-22T22:00:00.000Z",
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": true,
-          "validationErrors": null
-        }
-      },
-      "productType": {
-        "id": 10,
-        "name": "Bankinnskudd",
-        "category": "bank"
-      },
-      "type": "DepositAccount",
-      "accountType": 2,
-      "requiresCard": false,
-      "maximumDeposit": 2000000,
-      "minimumDeposit": 0,
-      "intervalAccount": "rente fra første krone",
-      "intervalAccountData": [
-        {
-          "nominalInterestRate": 2,
-          "thresholdInterestRate": 0
-        },
-        {
-          "nominalInterestRate": 4.7,
-          "thresholdInterestRate": 50000
-        }
-      ],
-      "capitalizationPeriod": 1,
-      "numberOfFreeWithdrawalsPerYear": 12,
-      "requiresMonthlySavingsAgreement": false
-    },
-    "effectiveInterestRateRaw": 4.802579375811433,
-    "interestAmountRaw": 7204,
-    "totalAmountRaw": 157204,
-    "effectiveInterestRate": 4.8,
-    "interestAmount": 7204,
-    "totalAmount": 157204,
-    "interestRateChangedAt": "2025-12-14T23:00:00.000Z"
-  },
-  {
     "id": 164155,
     "firstVersionId": 113700,
     "oldProductId": 102398,
@@ -80173,7 +79206,7 @@
       "modifiedBy": "Oksana",
       "publishFrom": "2026-10-12T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Inntil 2 gebyrfrie uttak pr kalenderår. Deretter 0,5% på uttak og avslutning.",
       "ageFrom": 18,
       "ageTo": 100,
@@ -87760,7 +86793,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-15T17:23:29.942Z",
+      "plcLastCheckedAt": "2026-12-16T11:14:32.886Z",
       "bankCompany": {
         "id": 161,
         "fax": "",
@@ -87804,7 +86837,7 @@
         "marketRegionDeposits": "NationWide",
         "marketRegionDepositsInfo": "Instabank er en norsk bank som tilbyr lån til refinansiering og formål, kredittkort og høyrentesparing. Vi dekker hele landet – velkommen til oss.",
         "bankHasOwnATM": false,
-        "plcRetriggerAt": "2026-12-01T12:33:49.018Z",
+        "plcRetriggerAt": "2026-12-16T11:06:23.033Z",
         "company": {
           "id": 161,
           "deletedAt": null,
@@ -105659,151 +104692,6 @@
     "interestRateChangedAt": "2026-12-02T23:00:00.000Z"
   },
   {
-    "id": 167042,
-    "firstVersionId": 122919,
-    "oldProductId": 1208980,
-    "name": "Sparekonto",
-    "companyId": 151,
-    "companyName": "Avarda Bank AB NUF ",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": false,
-    "validFrom": "2026-12-02T23:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [],
-      "id": 167042,
-      "bankCompanyId": 151,
-      "productTypeId": 10,
-      "name": "Sparekonto",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": false,
-      "isSalaryRequired": false,
-      "isCurrentVersion": true,
-      "createdAt": "2026-12-03T13:51:00.053Z",
-      "createdBy": "Olivia",
-      "deletedAt": null,
-      "modifiedAt": "2026-12-03T14:00:20.921Z",
-      "modifiedBy": "Olivia",
-      "publishFrom": "2026-12-02T23:00:00.000Z",
-      "publishTo": null,
-      "isLatestVersion": true,
-      "otherConditions": "Du kan ta ut ditt sparebeløp når du vil, ved å benytte deg av vår uttaksblankett. Ønsker du å ta ut pengene dine må du bruke denne linken: \r\nhttps://tfbank.no/media/8d92b264e047ed6/uttaksblankett_tf-sparekonto_pdf.pdf\r\n\r\nInnskudd til TF Bank sparekonto foretas fra kundens konto i annen norsk bank. Det er nødvendig at kunden er disponent av konto som innbetalinger kommer fra. Kunden benytter TF Bank sitt kontonummer med sitt tilhørende og unike KID-nummer.",
-      "ageFrom": 18,
-      "ageTo": 100,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": true,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": [
-        {
-          "code": "invalid_type",
-          "path": [
-            "requiresYearlyFeeWithoutCard"
-          ],
-          "message": "Invalid input: expected nonoptional, received undefined",
-          "expected": "nonoptional"
-        }
-      ],
-      "plcLastCheckedAt": "2026-12-15T17:21:16.446Z",
-      "bankCompany": {
-        "id": 151,
-        "fax": "56 99 92 05",
-        "email": "innskudd@tfbank.no",
-        "becomeCustomerURL": "https://tfbank.no/",
-        "changeBankURL": "https://tfbank.no/",
-        "changeBankEmail": "innskudd@tfbank.no",
-        "contactURL": "https://tfbank.no/",
-        "haggleEmail": "innskudd@tfbank.no",
-        "securityDepositAmount": "Innskudd opptil 1 050 000 SEK er sikret gjennom den svenske innskuddsgarantiordningen, mens alt overskytende opp til 2 mill. NOK er dekket av den norske innskuddsordningen.",
-        "depositGuaranteeSchema": "Innskudd opptil 1 050 000 SEK er sikret gjennom den svenske innskuddsgarantiordningen, mens alt overskytende opp til 2 mill. NOK er dekket av den norske innskuddsordningen.\r\nLes mer: www.bankenessikringsfond.no",
-        "smallLoansUrl": [
-          "https://tfbank.no/lan/forbrukslan"
-        ],
-        "smallLoansDailyCheck": true,
-        "smallLoansDynamicPage": false,
-        "mortgageUrl": [
-          "https://tfbank.no/"
-        ],
-        "mortgageDailyCheck": true,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [],
-        "creditcardDailyCheck": false,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [
-          "https://tfbank.no/"
-        ],
-        "dailyBankingDailyCheck": true,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://tfbank.no/innskudd/sparekonto",
-          "https://tfbank.no/innskudd/fastrentekonto"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": false,
-        "marketRegionLoans": "NationWide",
-        "marketRegionInfo": "Selskapet driver landsdekkende utlånsvirksomhet og er engasjert i forbruksfinansiering, boligfinansiering, bilfinansiering,  samt leasingfinansiering.\r\n\r\nProduktspekteret er rettet mot personkundemarkedet og næringsmarkedet.",
-        "marketRegionDeposits": "NationWide",
-        "marketRegionDepositsInfo": "Selskapet driver landsdekkende utlånsvirksomhet og er engasjert i forbruksfinansiering, boligfinansiering, bilfinansiering,  samt leasingfinansiering.\r\n\r\nProduktspekteret er rettet mot personkundemarkedet og næringsmarkedet.",
-        "bankHasOwnATM": false,
-        "plcRetriggerAt": null,
-        "company": {
-          "id": 151,
-          "deletedAt": null,
-          "modifiedAt": "2026-07-02T13:09:47.958Z",
-          "createdAt": "2025-10-14T11:13:33.202Z",
-          "slug": "avarda_bank_ab_nuf_",
-          "organizationNumber": "923194592",
-          "url": "https://tfbank.no/",
-          "name": "Avarda Bank AB NUF ",
-          "addressId": 151,
-          "phone": "05115",
-          "modifiedBy": "Külli",
-          "leverandorId": null,
-          "activeFrom": null,
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": true,
-          "validationErrors": null
-        }
-      },
-      "productType": {
-        "id": 10,
-        "name": "Bankinnskudd",
-        "category": "bank"
-      },
-      "type": "DepositAccount",
-      "accountType": 1,
-      "requiresCard": false,
-      "maximumDeposit": 2000000,
-      "minimumDeposit": 0,
-      "intervalAccount": "nei",
-      "intervalAccountData": [
-        {
-          "nominalInterestRate": 4.67,
-          "thresholdInterestRate": 0
-        }
-      ],
-      "capitalizationPeriod": 1,
-      "requiresMonthlySavingsAgreement": false
-    },
-    "effectiveInterestRateRaw": 4.7712655536849224,
-    "interestAmountRaw": 7157,
-    "totalAmountRaw": 157157,
-    "effectiveInterestRate": 4.77,
-    "interestAmount": 7157,
-    "totalAmount": 157157,
-    "interestRateChangedAt": "2026-12-02T23:00:00.000Z"
-  },
-  {
     "id": 167067,
     "firstVersionId": 130914,
     "oldProductId": 225984,
@@ -106530,7 +105418,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T00:03:52.242Z",
+      "plcLastCheckedAt": "2026-12-16T00:09:58.199Z",
       "bankCompany": {
         "id": 220,
         "fax": "",
@@ -106709,7 +105597,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T00:03:52.242Z",
+      "plcLastCheckedAt": "2026-12-16T00:09:58.199Z",
       "bankCompany": {
         "id": 220,
         "fax": "",
@@ -106892,7 +105780,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-10T00:03:52.242Z",
+      "plcLastCheckedAt": "2026-12-16T00:09:58.199Z",
       "bankCompany": {
         "id": 220,
         "fax": "",
@@ -115046,6 +113934,449 @@
     "interestRateChangedAt": "2026-11-30T23:00:00.000Z"
   },
   {
+    "id": 167537,
+    "firstVersionId": 128903,
+    "oldProductId": 581878,
+    "name": "Høyrentekonto",
+    "companyId": 264,
+    "companyName": "Landkreditt Bank AS",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-15T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 167537,
+      "bankCompanyId": 264,
+      "productTypeId": 10,
+      "name": "Høyrentekonto",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-12-11T09:37:02.828Z",
+      "createdBy": "Lars",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-15T07:17:16.747Z",
+      "modifiedBy": "Lars",
+      "publishFrom": "2026-12-15T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "Høyrentekontoen passer for deg som ønsker en god rente på sparepengene dine. Vi har ingen bindingstid, og 4 gebyrfrie uttak i året. Hvis du allerede er kunde, kan du selv opprette Høyrentekontoen i nettbanken under \"Konto\". Ønsker du å bli kunde må du først registrere deg, og deretter gå inn i nettbanken for å opprette Høyrentekontoen.",
+      "ageFrom": 1,
+      "ageTo": 100,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": true,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": "2026-12-16T00:02:28.976Z",
+      "bankCompany": {
+        "id": 264,
+        "fax": "23 00 08 47",
+        "email": "kundeservice@landkredittbank.no",
+        "becomeCustomerURL": "https://www.landkredittbank.no/bli-kunde/",
+        "changeBankURL": "https://www.landkredittbank.no/bli-kunde/",
+        "changeBankEmail": "kundeservice@landkreditt.no",
+        "contactURL": "https://www.landkredittbank.no/hjelp-og-kundeservice/bank/",
+        "haggleEmail": "kundeservice@landkreditt.no",
+        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
+        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
+        "smallLoansUrl": [
+          "https://www.landkredittbank.no/vare-priser/lan-til-bolig/"
+        ],
+        "smallLoansDailyCheck": false,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://www.landkredittbank.no/vare-priser/lan-til-bolig/",
+          "https://www.landkredittbank.no/vare-priser/lan-til-landbruk/"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [
+          "https://www.landkredittbank.no/daglig-bruk/kort/kredittkort/"
+        ],
+        "creditcardDailyCheck": false,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [
+          "https://www.landkredittbank.no/vare-priser/kort/",
+          "https://www.landkredittbank.no/vare-priser/bank--og-betalingstjenester-for-privat/"
+        ],
+        "dailyBankingDailyCheck": true,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://www.landkredittbank.no/vare-priser/konto/"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "NationWide",
+        "marketRegionInfo": "Tilbyr lån med pant i fast eiendom til kunder over hele landet.",
+        "marketRegionDeposits": "NationWide",
+        "marketRegionDepositsInfo": "Tilbyr kundeforhold, banksparing og dagligbank tjenester over hele landet.",
+        "bankHasOwnATM": false,
+        "plcRetriggerAt": null,
+        "company": {
+          "id": 264,
+          "deletedAt": null,
+          "modifiedAt": "2025-10-20T11:13:41.609Z",
+          "createdAt": "2025-10-14T11:13:33.755Z",
+          "slug": "landkreditt_bank_as",
+          "organizationNumber": "980374181",
+          "url": "https://www.landkredittbank.no",
+          "name": "Landkreditt Bank AS",
+          "addressId": 264,
+          "phone": "23 00 08 00",
+          "modifiedBy": "Lars",
+          "leverandorId": null,
+          "activeFrom": null,
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": null
+        }
+      },
+      "productType": {
+        "id": 10,
+        "name": "Bankinnskudd",
+        "category": "bank"
+      },
+      "type": "DepositAccount",
+      "accountType": 2,
+      "requiresCard": false,
+      "maximumDeposit": 5000000,
+      "minimumDeposit": 0,
+      "intervalAccount": "rente fra første krone",
+      "intervalAccountData": [
+        {
+          "nominalInterestRate": 3.7,
+          "thresholdInterestRate": 0
+        },
+        {
+          "nominalInterestRate": 3.85,
+          "thresholdInterestRate": 100000
+        },
+        {
+          "nominalInterestRate": 4.4,
+          "thresholdInterestRate": 500000
+        }
+      ],
+      "capitalizationPeriod": 12,
+      "numberOfFreeWithdrawalsPerYear": 4,
+      "requiresMonthlySavingsAgreement": false
+    },
+    "effectiveInterestRateRaw": 3.849999999999998,
+    "interestAmountRaw": 5775,
+    "totalAmountRaw": 155775,
+    "effectiveInterestRate": 3.85,
+    "interestAmount": 5775,
+    "totalAmount": 155775,
+    "interestRateChangedAt": "2026-12-15T23:00:00.000Z"
+  },
+  {
+    "id": 167540,
+    "firstVersionId": 131079,
+    "oldProductId": 1817774,
+    "name": "Spare+",
+    "companyId": 264,
+    "companyName": "Landkreditt Bank AS",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-15T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 167540,
+      "bankCompanyId": 264,
+      "productTypeId": 10,
+      "name": "Spare+",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-12-11T09:43:54.977Z",
+      "createdBy": "Lars",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-15T07:18:39.828Z",
+      "modifiedBy": "Lars",
+      "publishFrom": "2026-12-15T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "Spare+ er trygg og forutsigbar sparing til god rente og uten risiko. Ønsker du å ta ut penger, er det bare å gi oss beskjed 31 dager før du ønsker pengene utbetalt.",
+      "ageFrom": 18,
+      "ageTo": 100,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": true,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": "2026-12-16T00:02:28.976Z",
+      "bankCompany": {
+        "id": 264,
+        "fax": "23 00 08 47",
+        "email": "kundeservice@landkredittbank.no",
+        "becomeCustomerURL": "https://www.landkredittbank.no/bli-kunde/",
+        "changeBankURL": "https://www.landkredittbank.no/bli-kunde/",
+        "changeBankEmail": "kundeservice@landkreditt.no",
+        "contactURL": "https://www.landkredittbank.no/hjelp-og-kundeservice/bank/",
+        "haggleEmail": "kundeservice@landkreditt.no",
+        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
+        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
+        "smallLoansUrl": [
+          "https://www.landkredittbank.no/vare-priser/lan-til-bolig/"
+        ],
+        "smallLoansDailyCheck": false,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://www.landkredittbank.no/vare-priser/lan-til-bolig/",
+          "https://www.landkredittbank.no/vare-priser/lan-til-landbruk/"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [
+          "https://www.landkredittbank.no/daglig-bruk/kort/kredittkort/"
+        ],
+        "creditcardDailyCheck": false,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [
+          "https://www.landkredittbank.no/vare-priser/kort/",
+          "https://www.landkredittbank.no/vare-priser/bank--og-betalingstjenester-for-privat/"
+        ],
+        "dailyBankingDailyCheck": true,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://www.landkredittbank.no/vare-priser/konto/"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "NationWide",
+        "marketRegionInfo": "Tilbyr lån med pant i fast eiendom til kunder over hele landet.",
+        "marketRegionDeposits": "NationWide",
+        "marketRegionDepositsInfo": "Tilbyr kundeforhold, banksparing og dagligbank tjenester over hele landet.",
+        "bankHasOwnATM": false,
+        "plcRetriggerAt": null,
+        "company": {
+          "id": 264,
+          "deletedAt": null,
+          "modifiedAt": "2025-10-20T11:13:41.609Z",
+          "createdAt": "2025-10-14T11:13:33.755Z",
+          "slug": "landkreditt_bank_as",
+          "organizationNumber": "980374181",
+          "url": "https://www.landkredittbank.no",
+          "name": "Landkreditt Bank AS",
+          "addressId": 264,
+          "phone": "23 00 08 00",
+          "modifiedBy": "Lars",
+          "leverandorId": null,
+          "activeFrom": null,
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": null
+        }
+      },
+      "productType": {
+        "id": 10,
+        "name": "Bankinnskudd",
+        "category": "bank"
+      },
+      "type": "DepositAccount",
+      "accountType": 2,
+      "requiresCard": false,
+      "maximumDeposit": 10000000,
+      "minimumDeposit": 0,
+      "intervalAccount": "rente fra første krone",
+      "intervalAccountData": [
+        {
+          "nominalInterestRate": 3.65,
+          "thresholdInterestRate": 0
+        },
+        {
+          "nominalInterestRate": 3.85,
+          "thresholdInterestRate": 100000
+        },
+        {
+          "nominalInterestRate": 4.35,
+          "thresholdInterestRate": 500000
+        },
+        {
+          "nominalInterestRate": 4.8,
+          "thresholdInterestRate": 1000000
+        }
+      ],
+      "capitalizationPeriod": 12,
+      "requiresMonthlySavingsAgreement": false
+    },
+    "effectiveInterestRateRaw": 3.849999999999998,
+    "interestAmountRaw": 5775,
+    "totalAmountRaw": 155775,
+    "effectiveInterestRate": 3.85,
+    "interestAmount": 5775,
+    "totalAmount": 155775,
+    "interestRateChangedAt": "2026-12-15T23:00:00.000Z"
+  },
+  {
+    "id": 167542,
+    "firstVersionId": 107949,
+    "oldProductId": 582672,
+    "name": "Depositumskonto",
+    "companyId": 264,
+    "companyName": "Landkreditt Bank AS",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-15T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 167542,
+      "bankCompanyId": 264,
+      "productTypeId": 10,
+      "name": "Depositumskonto",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-12-11T09:45:16.473Z",
+      "createdBy": "Lars",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-15T07:19:47.718Z",
+      "modifiedBy": "Lars",
+      "publishFrom": "2026-12-15T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "En depositumskonto opprettes ved leie av bolig, og disponeres av utleier og leietaker i fellesskap. For å opprette depositumskonto må husleien betales til en konto hos oss. Kontoen blir opprettet på bakgrunn av leiekontrakten. Vi må ha kopi av leiekontrakten for å opprette kontoen. Ved opprettelse av depositumskonto må fødsels- eller organisasjonsnummer på alle parter være med. Når leieforholdet opphører må begge parter avslutte kontoen skriftlig. Rentene utbetales til leietaker sammen med depositumsbeløpet, eller etter avtale. Det forutsettes at utleier er kunde hos oss ved opprettelse av depositumskonto.",
+      "ageFrom": 18,
+      "ageTo": 100,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": true,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": "2026-12-16T00:02:28.976Z",
+      "bankCompany": {
+        "id": 264,
+        "fax": "23 00 08 47",
+        "email": "kundeservice@landkredittbank.no",
+        "becomeCustomerURL": "https://www.landkredittbank.no/bli-kunde/",
+        "changeBankURL": "https://www.landkredittbank.no/bli-kunde/",
+        "changeBankEmail": "kundeservice@landkreditt.no",
+        "contactURL": "https://www.landkredittbank.no/hjelp-og-kundeservice/bank/",
+        "haggleEmail": "kundeservice@landkreditt.no",
+        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
+        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
+        "smallLoansUrl": [
+          "https://www.landkredittbank.no/vare-priser/lan-til-bolig/"
+        ],
+        "smallLoansDailyCheck": false,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://www.landkredittbank.no/vare-priser/lan-til-bolig/",
+          "https://www.landkredittbank.no/vare-priser/lan-til-landbruk/"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [
+          "https://www.landkredittbank.no/daglig-bruk/kort/kredittkort/"
+        ],
+        "creditcardDailyCheck": false,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [
+          "https://www.landkredittbank.no/vare-priser/kort/",
+          "https://www.landkredittbank.no/vare-priser/bank--og-betalingstjenester-for-privat/"
+        ],
+        "dailyBankingDailyCheck": true,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://www.landkredittbank.no/vare-priser/konto/"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "NationWide",
+        "marketRegionInfo": "Tilbyr lån med pant i fast eiendom til kunder over hele landet.",
+        "marketRegionDeposits": "NationWide",
+        "marketRegionDepositsInfo": "Tilbyr kundeforhold, banksparing og dagligbank tjenester over hele landet.",
+        "bankHasOwnATM": false,
+        "plcRetriggerAt": null,
+        "company": {
+          "id": 264,
+          "deletedAt": null,
+          "modifiedAt": "2025-10-20T11:13:41.609Z",
+          "createdAt": "2025-10-14T11:13:33.755Z",
+          "slug": "landkreditt_bank_as",
+          "organizationNumber": "980374181",
+          "url": "https://www.landkredittbank.no",
+          "name": "Landkreditt Bank AS",
+          "addressId": 264,
+          "phone": "23 00 08 00",
+          "modifiedBy": "Lars",
+          "leverandorId": null,
+          "activeFrom": null,
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": null
+        }
+      },
+      "productType": {
+        "id": 10,
+        "name": "Bankinnskudd",
+        "category": "bank"
+      },
+      "type": "DepositAccount",
+      "accountType": 7,
+      "requiresCard": false,
+      "maximumDeposit": 0,
+      "minimumDeposit": 0,
+      "intervalAccount": "nei",
+      "intervalAccountData": [
+        {
+          "nominalInterestRate": 3.35,
+          "thresholdInterestRate": 0
+        }
+      ],
+      "capitalizationPeriod": 12,
+      "lowestEstablishmentFee": 1000,
+      "highestEstablishmentFee": 1000,
+      "numberOfFreeWithdrawalsPerYear": 0,
+      "requiresMonthlySavingsAgreement": false,
+      "conditionsForLowestEstablishmentFee": "Utleier må være kunde i Landkreditt Bank",
+      "conditionsForHighestEstablishmentFee": "Utleier må være kunde i Landkreditt Bank"
+    },
+    "effectiveInterestRateRaw": 3.3500000000000085,
+    "interestAmountRaw": 5025,
+    "totalAmountRaw": 155025,
+    "effectiveInterestRate": 3.35,
+    "interestAmount": 5025,
+    "totalAmount": 155025,
+    "interestRateChangedAt": "2026-12-15T23:00:00.000Z"
+  },
+  {
     "id": 167547,
     "firstVersionId": 125664,
     "oldProductId": 144028,
@@ -115754,6 +115085,277 @@
     "interestAmount": 5175,
     "totalAmount": 155175,
     "interestRateChangedAt": "2026-12-10T23:00:00.000Z"
+  },
+  {
+    "id": 167562,
+    "firstVersionId": 154358,
+    "oldProductId": null,
+    "name": "Høyerentekonto 31 dager",
+    "companyId": 145,
+    "companyName": "Kraft Bank ASA",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-15T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 167562,
+      "bankCompanyId": 145,
+      "productTypeId": 10,
+      "name": "Høyerentekonto 31 dager",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-12-11T13:47:05.544Z",
+      "createdBy": "Ole Jacob",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-15T07:43:53.540Z",
+      "modifiedBy": "Ole Jacob",
+      "publishFrom": "2026-12-15T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "For høyrentekonto 31 dager gjelder 31 dagers varslingfrist ved uttak, midlene overføres 31 dager etter registrert uttak. Dersom uttak må gjøres tidligere påløper gebyr på 2% av uttaksbeløpet. Vilkårene gjelder for innskudd mellom 50.000 og 2.000.000, innskudd under 50.000 og over 2.500.000 forrentes med 2 % for hele innskuddet.\nKraft Bank tar imot innskudd på opptil 2 millioner kroner per innskyter.",
+      "ageFrom": 18,
+      "ageTo": 100,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": null,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": "2026-12-16T00:02:06.630Z",
+      "bankCompany": {
+        "id": 145,
+        "fax": "",
+        "email": "kontakt@kraftbank.no",
+        "becomeCustomerURL": "https://kraftbank.no/#kontakt",
+        "changeBankURL": "https://kraftbank.no/",
+        "changeBankEmail": "kontakt@kraftbank.no",
+        "contactURL": "https://kraftbank.no/#kontakt",
+        "haggleEmail": "kontakt@kraftbank.no",
+        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
+        "depositGuaranteeSchema": "ankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
+        "smallLoansUrl": [
+          "https://kraftbank.no/priser/"
+        ],
+        "smallLoansDailyCheck": true,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://kraftbank.no/priser/"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [],
+        "creditcardDailyCheck": false,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [],
+        "dailyBankingDailyCheck": false,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://kraftbank.no/priser/"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "NationWide",
+        "marketRegionInfo": ".",
+        "marketRegionDeposits": "NationWide",
+        "marketRegionDepositsInfo": ".",
+        "bankHasOwnATM": false,
+        "plcRetriggerAt": null,
+        "company": {
+          "id": 145,
+          "deletedAt": null,
+          "modifiedAt": null,
+          "createdAt": "2025-10-14T11:13:33.173Z",
+          "slug": "Kraft_Bank_ASA",
+          "organizationNumber": "918315446",
+          "url": "https://kraftbank.no/",
+          "name": "Kraft Bank ASA",
+          "addressId": 145,
+          "phone": "",
+          "modifiedBy": null,
+          "leverandorId": 1288191,
+          "activeFrom": "2018-10-22T22:00:00.000Z",
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": null
+        }
+      },
+      "productType": {
+        "id": 10,
+        "name": "Bankinnskudd",
+        "category": "bank"
+      },
+      "type": "DepositAccount",
+      "accountType": 2,
+      "requiresCard": false,
+      "maximumDeposit": 2000000,
+      "minimumDeposit": 0,
+      "intervalAccount": "rente fra første krone",
+      "intervalAccountData": [
+        {
+          "nominalInterestRate": 2,
+          "thresholdInterestRate": 0
+        },
+        {
+          "nominalInterestRate": 4.8,
+          "thresholdInterestRate": 50000
+        }
+      ],
+      "capitalizationPeriod": 1,
+      "numberOfFreeWithdrawalsPerYear": 12,
+      "requiresMonthlySavingsAgreement": false
+    },
+    "effectiveInterestRateRaw": 4.907020753480595,
+    "interestAmountRaw": 7361,
+    "totalAmountRaw": 157361,
+    "effectiveInterestRate": 4.91,
+    "interestAmount": 7361,
+    "totalAmount": 157361,
+    "interestRateChangedAt": "2026-12-15T23:00:00.000Z"
+  },
+  {
+    "id": 167563,
+    "firstVersionId": 132970,
+    "oldProductId": 1298494,
+    "name": "Innskuddskonto",
+    "companyId": 145,
+    "companyName": "Kraft Bank ASA",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-15T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 167563,
+      "bankCompanyId": 145,
+      "productTypeId": 10,
+      "name": "Innskuddskonto",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-12-11T13:47:35.975Z",
+      "createdBy": "Ole Jacob",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-15T07:44:44.852Z",
+      "modifiedBy": "Ole Jacob",
+      "publishFrom": "2026-12-15T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "Dersom antall uttak per år overstiger 12, gjøres videre uttak gebyrfritt ved å kontakte banken.",
+      "ageFrom": 18,
+      "ageTo": 100,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": true,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": "2026-12-16T00:02:06.630Z",
+      "bankCompany": {
+        "id": 145,
+        "fax": "",
+        "email": "kontakt@kraftbank.no",
+        "becomeCustomerURL": "https://kraftbank.no/#kontakt",
+        "changeBankURL": "https://kraftbank.no/",
+        "changeBankEmail": "kontakt@kraftbank.no",
+        "contactURL": "https://kraftbank.no/#kontakt",
+        "haggleEmail": "kontakt@kraftbank.no",
+        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
+        "depositGuaranteeSchema": "ankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
+        "smallLoansUrl": [
+          "https://kraftbank.no/priser/"
+        ],
+        "smallLoansDailyCheck": true,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://kraftbank.no/priser/"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [],
+        "creditcardDailyCheck": false,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [],
+        "dailyBankingDailyCheck": false,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://kraftbank.no/priser/"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "NationWide",
+        "marketRegionInfo": ".",
+        "marketRegionDeposits": "NationWide",
+        "marketRegionDepositsInfo": ".",
+        "bankHasOwnATM": false,
+        "plcRetriggerAt": null,
+        "company": {
+          "id": 145,
+          "deletedAt": null,
+          "modifiedAt": null,
+          "createdAt": "2025-10-14T11:13:33.173Z",
+          "slug": "Kraft_Bank_ASA",
+          "organizationNumber": "918315446",
+          "url": "https://kraftbank.no/",
+          "name": "Kraft Bank ASA",
+          "addressId": 145,
+          "phone": "",
+          "modifiedBy": null,
+          "leverandorId": 1288191,
+          "activeFrom": "2018-10-22T22:00:00.000Z",
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": null
+        }
+      },
+      "productType": {
+        "id": 10,
+        "name": "Bankinnskudd",
+        "category": "bank"
+      },
+      "type": "DepositAccount",
+      "accountType": 1,
+      "requiresCard": false,
+      "maximumDeposit": 2000000,
+      "minimumDeposit": 50000,
+      "intervalAccount": "rente fra første krone",
+      "intervalAccountData": [
+        {
+          "nominalInterestRate": 4.59,
+          "thresholdInterestRate": 50000
+        }
+      ],
+      "capitalizationPeriod": 1,
+      "requiresMonthlySavingsAgreement": false
+    },
+    "effectiveInterestRateRaw": 4.6878039529617554,
+    "interestAmountRaw": 7032,
+    "totalAmountRaw": 157032,
+    "effectiveInterestRate": 4.69,
+    "interestAmount": 7032,
+    "totalAmount": 157032,
+    "interestRateChangedAt": "2026-12-15T23:00:00.000Z"
   },
   {
     "id": 167564,
@@ -116628,5 +116230,340 @@
     "interestAmount": 7500,
     "totalAmount": 157500,
     "interestRateChangedAt": "2026-12-13T23:00:00.000Z"
+  },
+  {
+    "id": 167606,
+    "firstVersionId": 154190,
+    "oldProductId": null,
+    "name": "Fastrente 6 mnd",
+    "companyId": 69,
+    "companyName": "Ørskog Sparebank",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-14T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 167606,
+      "bankCompanyId": 69,
+      "productTypeId": 10,
+      "name": "Fastrente 6 mnd",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-12-15T12:58:54.760Z",
+      "createdBy": "Monica",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-16T12:56:44.265Z",
+      "modifiedBy": "Monica",
+      "publishFrom": "2026-12-14T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "Fastrenteinnskudd passer for deg som ønsker forutsigbar avkastning på pengene dine. Du binder pengene for 6 måneder, og i denne perioden mottar du den garanterte renten. Minste beløp for å gjøre en avtale om fastrenteinnskudd er kr 100.000 og maksbeløp er kr. 10 mill. Pengene blir sperret for både uttak og innskudd i løpet av perioden. Opptjente renter godskrives kontoen når utløpsdatoen er passert. Vi vil kontakte deg før avtalen utløper og gjøre avtale om eventuell ny avtale.",
+      "ageFrom": 18,
+      "ageTo": 100,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": null,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": null,
+      "bankCompany": {
+        "id": 69,
+        "fax": "70273570",
+        "email": "post@orskogsparebank.no",
+        "becomeCustomerURL": "",
+        "changeBankURL": "",
+        "changeBankEmail": "post@orskogsparebank.no",
+        "contactURL": "",
+        "haggleEmail": "post@orskogsparebank.no",
+        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
+        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
+        "smallLoansUrl": [
+          "https://www.orskogsparebank.no/priser"
+        ],
+        "smallLoansDailyCheck": true,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://www.orskogsparebank.no/priser"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [
+          "https://www.orskogsparebank.no/priser"
+        ],
+        "creditcardDailyCheck": true,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [
+          "https://www.orskogsparebank.no/priser"
+        ],
+        "dailyBankingDailyCheck": true,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://www.orskogsparebank.no/priser"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "NationWide",
+        "marketRegionInfo": "Våre personkunder er spredt over hele landet, mens vi for næringsengasjement har definert egen og nærliggende kommuner som primærmarked.",
+        "marketRegionDeposits": "NationWide",
+        "marketRegionDepositsInfo": "Våre personkunder er spredt over hele landet, mens vi for næringsengasjement har definert egen og nærliggende kommuner som primærmarked.",
+        "bankHasOwnATM": false,
+        "plcRetriggerAt": null,
+        "company": {
+          "id": 69,
+          "deletedAt": null,
+          "modifiedAt": null,
+          "createdAt": "2025-10-14T11:13:32.797Z",
+          "slug": "Ørskog Sparebank",
+          "organizationNumber": "837900212",
+          "url": "https://www.orskogsparebank.no/",
+          "name": "Ørskog Sparebank",
+          "addressId": 69,
+          "phone": "70273550",
+          "modifiedBy": null,
+          "leverandorId": 352,
+          "activeFrom": null,
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": false,
+          "validationErrors": [
+            {
+              "code": "invalid_format",
+              "path": [
+                "bankCompany",
+                "becomeCustomerURL"
+              ],
+              "format": "url",
+              "message": "Ugyldig URL"
+            },
+            {
+              "code": "invalid_format",
+              "path": [
+                "bankCompany",
+                "becomeCustomerURL"
+              ],
+              "format": "regex",
+              "origin": "string",
+              "message": "Ugyldig URL",
+              "pattern": "/^https?:\\/\\//i"
+            },
+            {
+              "code": "invalid_format",
+              "path": [
+                "bankCompany",
+                "changeBankURL"
+              ],
+              "format": "url",
+              "message": "Ugyldig URL"
+            },
+            {
+              "code": "invalid_format",
+              "path": [
+                "bankCompany",
+                "changeBankURL"
+              ],
+              "format": "regex",
+              "origin": "string",
+              "message": "Ugyldig URL",
+              "pattern": "/^https?:\\/\\//i"
+            },
+            {
+              "code": "invalid_format",
+              "path": [
+                "bankCompany",
+                "contactURL"
+              ],
+              "format": "url",
+              "message": "Ugyldig URL"
+            },
+            {
+              "code": "invalid_format",
+              "path": [
+                "bankCompany",
+                "contactURL"
+              ],
+              "format": "regex",
+              "origin": "string",
+              "message": "Ugyldig URL",
+              "pattern": "/^https?:\\/\\//i"
+            }
+          ]
+        }
+      },
+      "productType": {
+        "id": 10,
+        "name": "Bankinnskudd",
+        "category": "bank"
+      },
+      "type": "DepositAccount",
+      "accountType": 8,
+      "requiresCard": false,
+      "maximumDeposit": 10000000,
+      "minimumDeposit": 100000,
+      "intervalAccount": "nei",
+      "intervalAccountData": [
+        {
+          "nominalInterestRate": 5.05,
+          "thresholdInterestRate": 0
+        }
+      ],
+      "capitalizationPeriod": 12,
+      "numberOfFreeWithdrawalsPerYear": 0,
+      "requiresMonthlySavingsAgreement": false
+    },
+    "effectiveInterestRateRaw": 5.049999999999999,
+    "interestAmountRaw": 7575,
+    "totalAmountRaw": 157575,
+    "effectiveInterestRate": 5.05,
+    "interestAmount": 7575,
+    "totalAmount": 157575,
+    "interestRateChangedAt": "2026-12-14T23:00:00.000Z"
+  },
+  {
+    "id": 167621,
+    "firstVersionId": 122919,
+    "oldProductId": 1208980,
+    "name": "Sparekonto",
+    "companyId": 151,
+    "companyName": "Avarda Bank AB NUF ",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-15T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 167621,
+      "bankCompanyId": 151,
+      "productTypeId": 10,
+      "name": "Sparekonto",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-12-16T09:49:33.960Z",
+      "createdBy": "Olivia",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-16T13:02:04.219Z",
+      "modifiedBy": "Olivia",
+      "publishFrom": "2026-12-15T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "Du kan ta ut ditt sparebeløp når du vil, ved å benytte deg av vår uttaksblankett. Ønsker du å ta ut pengene dine må du bruke denne linken: \r\nhttps://tfbank.no/media/8d92b264e047ed6/uttaksblankett_tf-sparekonto_pdf.pdf\r\n\r\nInnskudd til TF Bank sparekonto foretas fra kundens konto i annen norsk bank. Det er nødvendig at kunden er disponent av konto som innbetalinger kommer fra. Kunden benytter TF Bank sitt kontonummer med sitt tilhørende og unike KID-nummer.",
+      "ageFrom": 18,
+      "ageTo": 100,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": true,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": null,
+      "bankCompany": {
+        "id": 151,
+        "fax": "56 99 92 05",
+        "email": "innskudd@tfbank.no",
+        "becomeCustomerURL": "https://tfbank.no/",
+        "changeBankURL": "https://tfbank.no/",
+        "changeBankEmail": "innskudd@tfbank.no",
+        "contactURL": "https://tfbank.no/",
+        "haggleEmail": "innskudd@tfbank.no",
+        "securityDepositAmount": "Innskudd opptil 1 050 000 SEK er sikret gjennom den svenske innskuddsgarantiordningen, mens alt overskytende opp til 2 mill. NOK er dekket av den norske innskuddsordningen.",
+        "depositGuaranteeSchema": "Innskudd opptil 1 050 000 SEK er sikret gjennom den svenske innskuddsgarantiordningen, mens alt overskytende opp til 2 mill. NOK er dekket av den norske innskuddsordningen.\r\nLes mer: www.bankenessikringsfond.no",
+        "smallLoansUrl": [
+          "https://tfbank.no/lan/forbrukslan"
+        ],
+        "smallLoansDailyCheck": true,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://tfbank.no/"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [],
+        "creditcardDailyCheck": false,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [
+          "https://tfbank.no/"
+        ],
+        "dailyBankingDailyCheck": true,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://tfbank.no/innskudd/sparekonto",
+          "https://tfbank.no/innskudd/fastrentekonto"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "NationWide",
+        "marketRegionInfo": "Selskapet driver landsdekkende utlånsvirksomhet og er engasjert i forbruksfinansiering, boligfinansiering, bilfinansiering,  samt leasingfinansiering.\r\n\r\nProduktspekteret er rettet mot personkundemarkedet og næringsmarkedet.",
+        "marketRegionDeposits": "NationWide",
+        "marketRegionDepositsInfo": "Selskapet driver landsdekkende utlånsvirksomhet og er engasjert i forbruksfinansiering, boligfinansiering, bilfinansiering,  samt leasingfinansiering.\r\n\r\nProduktspekteret er rettet mot personkundemarkedet og næringsmarkedet.",
+        "bankHasOwnATM": false,
+        "plcRetriggerAt": null,
+        "company": {
+          "id": 151,
+          "deletedAt": null,
+          "modifiedAt": "2026-07-02T13:09:47.958Z",
+          "createdAt": "2025-10-14T11:13:33.202Z",
+          "slug": "avarda_bank_ab_nuf_",
+          "organizationNumber": "923194592",
+          "url": "https://tfbank.no/",
+          "name": "Avarda Bank AB NUF ",
+          "addressId": 151,
+          "phone": "05115",
+          "modifiedBy": "Külli",
+          "leverandorId": null,
+          "activeFrom": null,
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": null
+        }
+      },
+      "productType": {
+        "id": 10,
+        "name": "Bankinnskudd",
+        "category": "bank"
+      },
+      "type": "DepositAccount",
+      "accountType": 1,
+      "requiresCard": false,
+      "maximumDeposit": 2000000,
+      "minimumDeposit": 0,
+      "intervalAccount": "nei",
+      "intervalAccountData": [
+        {
+          "nominalInterestRate": 4.7,
+          "thresholdInterestRate": 0
+        }
+      ],
+      "capitalizationPeriod": 1,
+      "requiresMonthlySavingsAgreement": false
+    },
+    "effectiveInterestRateRaw": 4.802579375811433,
+    "interestAmountRaw": 7204,
+    "totalAmountRaw": 157204,
+    "effectiveInterestRate": 4.8,
+    "interestAmount": 7204,
+    "totalAmount": 157204,
+    "interestRateChangedAt": "2026-12-15T23:00:00.000Z"
   }
 ]
