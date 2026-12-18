@@ -45,7 +45,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-16T17:18:52.466Z",
+      "plcLastCheckedAt": "2026-12-17T17:30:20.979Z",
       "bankCompany": {
         "id": 47,
         "fax": "21 30 52 11",
@@ -645,7 +645,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-16T17:04:55.833Z",
+      "plcLastCheckedAt": "2026-12-17T17:12:30.373Z",
       "bankCompany": {
         "id": 69,
         "fax": "70273570",
@@ -835,184 +835,6 @@
     "interestRateChangedAt": "2026-05-18T22:00:00.000Z"
   },
   {
-    "id": 159829,
-    "firstVersionId": 20415,
-    "oldProductId": 1110804,
-    "name": "Boliglån ",
-    "companyId": 347,
-    "companyName": "Svea Bank AB NUF",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": false,
-    "validFrom": "2026-05-26T22:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [],
-      "id": 159829,
-      "bankCompanyId": 347,
-      "productTypeId": 9,
-      "name": "Boliglån ",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": false,
-      "isSalaryRequired": false,
-      "isCurrentVersion": true,
-      "createdAt": "2026-05-27T08:01:03.894Z",
-      "createdBy": "Külli",
-      "deletedAt": null,
-      "modifiedAt": "2026-05-27T08:01:04.087Z",
-      "modifiedBy": "Külli (automatically approved admin)",
-      "publishFrom": "2026-05-26T22:00:00.000Z",
-      "publishTo": null,
-      "isLatestVersion": true,
-      "otherConditions": "-Rente fra 7,0% til 12,9 %.\n-Du kan søke om lån fra 200 000 kr og opptil 15 millioner kr.\n-Still med sikkerhet i all type eiendom.\n-Ekstra penger til det du ønsker deg eller trenger.\n-Få lån med betalingsanmerkning.\nKunden må selv betale for tinglysningsgebyr. Normalt 595 ",
-      "ageFrom": 18,
-      "ageTo": 80,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": true,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-16T17:32:20.506Z",
-      "bankCompany": {
-        "id": 347,
-        "fax": "",
-        "email": "direkte.no@svea.com",
-        "becomeCustomerURL": "https://www.svea.com/nb-no/privat/sparing/sparekonto",
-        "changeBankURL": "https://www.svea.com/nb-no/privat/sparing/sparekonto",
-        "changeBankEmail": "direkte.no@svea.com",
-        "contactURL": "https://www.svea.com/nb-no/om-oss/kundeservice",
-        "haggleEmail": "direkte.no@svea.com",
-        "securityDepositAmount": "100 000 Euro i Riksgälden",
-        "depositGuaranteeSchema": "I Sverige er garantibeløpet 100 000 Euro for norske kunder Les mer: https://www.riksgalden.se/sv/Insattningsgarantin/",
-        "smallLoansUrl": [
-          "https://bank.sveafinans.no/forbrukslan",
-          "https://www.svea.com/nb-no/privat/l%C3%A5n/forbruksl%C3%A5n",
-          "https://www.svea.com/nb-no/privat/refinansiering"
-        ],
-        "smallLoansDailyCheck": true,
-        "smallLoansDynamicPage": true,
-        "mortgageUrl": [
-          "https://www.svea.com/nb-no/privat/l%C3%A5n/l%C3%A5n-med-sikkerhet"
-        ],
-        "mortgageDailyCheck": true,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [
-          "https://www.svea.com/no/nb/start/"
-        ],
-        "creditcardDailyCheck": true,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [
-          "https://www.svea.com/no/nb/start/"
-        ],
-        "dailyBankingDailyCheck": true,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://www.svea.com/no/nb/privat/sparing/"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": false,
-        "marketRegionLoans": "NationWide",
-        "marketRegionInfo": "Privatpersoner som uppfyller våre vilkår samt kreditprøvning.",
-        "marketRegionDeposits": "NationWide",
-        "marketRegionDepositsInfo": "Privatpersoner som kan spare.",
-        "bankHasOwnATM": false,
-        "plcRetriggerAt": "2026-11-25T12:15:59.183Z",
-        "company": {
-          "id": 347,
-          "deletedAt": null,
-          "modifiedAt": "2026-11-25T12:15:30.466Z",
-          "createdAt": "2025-10-14T11:13:34.158Z",
-          "slug": "svea_bank_ab_nuf",
-          "organizationNumber": "927869187",
-          "url": "https://www.svea.com/no/nb/start/",
-          "name": "Svea Bank AB NUF",
-          "addressId": 347,
-          "phone": "21 54 23 70",
-          "modifiedBy": "Elin",
-          "leverandorId": null,
-          "activeFrom": null,
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": true,
-          "validationErrors": null
-        }
-      },
-      "productType": {
-        "id": 9,
-        "name": "Boliglån",
-        "category": "bank"
-      },
-      "type": "Mortgage",
-      "custodyFee": 0,
-      "marketArea": "NationWide",
-      "interestType": "Flytende",
-      "mortgageType": "standardlån",
-      "municipalities": [],
-      "provisionPerTerm": 0,
-      "interestOnLoanData": [
-        {
-          "minimumLoanAmount": 200000,
-          "maximumLoanAmount": 15000000,
-          "installmentFee": 55,
-          "stepdownMortgageLoan": false,
-          "nominalInterestRate": 8.9,
-          "nominalInterestRate1": null,
-          "nominalInterestRate2": null,
-          "nominalInterestRate3": null,
-          "minimumLoanToValueRatio1": null,
-          "maximumLoanToValueRatio1": null,
-          "minimumLoanToValueRatio2": null,
-          "maximumLoanToValueRatio2": null,
-          "minimumLoanToValueRatio3": null,
-          "maximumLoanToValueRatio3": null
-        }
-      ],
-      "interestCalculation": "etterskudd",
-      "provisionPerQuarter": 0,
-      "capitalizationPeriod": 1,
-      "establishmentFeeType": "gebyr i prosent med min og maks",
-      "establishmentFeeMaximum": 300000,
-      "establishmentFeeMinimum": 15000,
-      "maximumLoanToValueRatio": 90,
-      "installmentFreeRepayment": false,
-      "maxNumberOfYearsMaturity": 30,
-      "establishmentFeePercentage": 4,
-      "maxNumberOfYearsRepaymentFreePeriod": 5,
-      "establishmentFeeForLoan": 120000
-    },
-    "effectiveInterestRateRaw": 9.827260803413562,
-    "effectiveInterestRate": 9.83,
-    "nominalInterestRate": 8.9,
-    "monthlyPaymentRaw": 26025,
-    "monthlyPayment": 26025,
-    "estimatedTotalPayment": 7807500,
-    "interval": {
-      "minimumLoanAmount": 200000,
-      "maximumLoanAmount": 15000000,
-      "installmentFee": 55,
-      "stepdownMortgageLoan": false,
-      "nominalInterestRate": 8.9,
-      "nominalInterestRate1": null,
-      "nominalInterestRate2": null,
-      "nominalInterestRate3": null,
-      "minimumLoanToValueRatio1": null,
-      "maximumLoanToValueRatio1": null,
-      "minimumLoanToValueRatio2": null,
-      "maximumLoanToValueRatio2": null,
-      "minimumLoanToValueRatio3": null,
-      "maximumLoanToValueRatio3": null
-    },
-    "interestRateChangedAt": "2025-08-28T00:00:00.000Z"
-  },
-  {
     "id": 159979,
     "firstVersionId": 3143,
     "oldProductId": 1953158,
@@ -1045,7 +867,7 @@
       "modifiedBy": "Külli (automatically approved admin)",
       "publishFrom": "2026-05-31T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "-Du har fylt 18 år\n-Du har fast inntekt\n-Du må eie bolig som kan stilles som sikkerhet\n-Hvis du er gift og pantsetter fellesboligen, må ektefellen/din registrerte partner gi samtykke til at du tar opp lånet i boligen der dere begge bor",
       "ageFrom": 18,
       "ageTo": 100,
@@ -1058,7 +880,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-16T11:14:32.886Z",
+      "plcLastCheckedAt": "2026-12-17T17:09:09.179Z",
       "bankCompany": {
         "id": 161,
         "fax": "",
@@ -1622,7 +1444,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-16T17:08:35.400Z",
+      "plcLastCheckedAt": "2026-12-17T17:23:57.361Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -1823,7 +1645,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-15T17:30:51.259Z",
+      "plcLastCheckedAt": "2026-12-17T17:17:30.816Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -2034,7 +1856,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-15T17:30:51.259Z",
+      "plcLastCheckedAt": "2026-12-17T17:17:30.816Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -4322,7 +4144,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-08T17:13:18.857Z",
+      "plcLastCheckedAt": "2026-12-17T17:02:21.047Z",
       "bankCompany": {
         "id": 238,
         "fax": "22865918",
@@ -4502,7 +4324,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-08T17:13:18.857Z",
+      "plcLastCheckedAt": "2026-12-17T17:02:21.047Z",
       "bankCompany": {
         "id": 238,
         "fax": "22865918",
@@ -4681,7 +4503,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-08T17:13:18.857Z",
+      "plcLastCheckedAt": "2026-12-17T17:02:21.047Z",
       "bankCompany": {
         "id": 238,
         "fax": "22865918",
@@ -5599,7 +5421,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-16T17:03:43.852Z",
+      "plcLastCheckedAt": "2026-12-17T17:00:29.018Z",
       "bankCompany": {
         "id": 278,
         "fax": "",
@@ -5832,7 +5654,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-16T17:25:18.832Z",
+      "plcLastCheckedAt": "2026-12-17T17:31:40.403Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -6043,7 +5865,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-16T17:25:18.832Z",
+      "plcLastCheckedAt": "2026-12-17T17:31:40.403Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -6567,7 +6389,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-08T17:13:18.857Z",
+      "plcLastCheckedAt": "2026-12-17T17:02:21.047Z",
       "bankCompany": {
         "id": 238,
         "fax": "22865918",
@@ -9764,7 +9586,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-16T17:02:05.010Z",
+      "plcLastCheckedAt": "2026-12-17T17:22:09.733Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -9954,7 +9776,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-16T17:02:05.010Z",
+      "plcLastCheckedAt": "2026-12-17T17:22:09.733Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -10610,7 +10432,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-16T17:02:05.010Z",
+      "plcLastCheckedAt": "2026-12-17T17:22:09.733Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -10826,7 +10648,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-16T17:02:05.010Z",
+      "plcLastCheckedAt": "2026-12-17T17:22:09.733Z",
       "bankCompany": {
         "id": 68,
         "fax": "63804201",
@@ -11602,7 +11424,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-16T17:09:32.615Z",
+      "plcLastCheckedAt": "2026-12-17T17:24:31.229Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -11815,7 +11637,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-16T17:09:32.615Z",
+      "plcLastCheckedAt": "2026-12-17T17:24:31.229Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -12028,7 +11850,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-10T17:03:57.473Z",
+      "plcLastCheckedAt": "2026-12-17T17:41:04.861Z",
       "bankCompany": {
         "id": 241,
         "fax": "",
@@ -12566,7 +12388,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-08T17:13:42.299Z",
+      "plcLastCheckedAt": "2026-12-17T17:30:02.422Z",
       "bankCompany": {
         "id": 333,
         "fax": "55600100",
@@ -12742,7 +12564,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-08T17:13:42.299Z",
+      "plcLastCheckedAt": "2026-12-17T17:30:02.422Z",
       "bankCompany": {
         "id": 333,
         "fax": "55600100",
@@ -14129,7 +13951,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-05T17:08:13.624Z",
+      "plcLastCheckedAt": "2026-12-17T17:12:01.897Z",
       "bankCompany": {
         "id": 363,
         "fax": "71 26 80 01",
@@ -14331,7 +14153,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-05T17:08:13.624Z",
+      "plcLastCheckedAt": "2026-12-17T17:12:01.897Z",
       "bankCompany": {
         "id": 363,
         "fax": "71 26 80 01",
@@ -16635,7 +16457,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-15T17:10:05.224Z",
+      "plcLastCheckedAt": "2026-12-17T17:28:03.828Z",
       "bankCompany": {
         "id": 130,
         "fax": "37 26 92 01",
@@ -18181,7 +18003,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-16T17:06:08.285Z",
+      "plcLastCheckedAt": "2026-12-17T17:17:37.376Z",
       "bankCompany": {
         "id": 35,
         "fax": "",
@@ -18377,7 +18199,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-16T17:06:08.285Z",
+      "plcLastCheckedAt": "2026-12-17T17:17:37.376Z",
       "bankCompany": {
         "id": 35,
         "fax": "",
@@ -18574,7 +18396,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-16T17:06:08.285Z",
+      "plcLastCheckedAt": "2026-12-17T17:17:37.376Z",
       "bankCompany": {
         "id": 35,
         "fax": "",
@@ -18772,7 +18594,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-15T17:06:53.496Z",
+      "plcLastCheckedAt": "2026-12-17T17:02:33.695Z",
       "bankCompany": {
         "id": 102,
         "fax": "37929201",
@@ -19513,7 +19335,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-05T17:04:35.585Z",
+      "plcLastCheckedAt": "2026-12-18T00:04:33.204Z",
       "bankCompany": {
         "id": 105,
         "fax": "",
@@ -19733,7 +19555,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-11-05T17:04:35.585Z",
+      "plcLastCheckedAt": "2026-12-18T00:04:33.204Z",
       "bankCompany": {
         "id": 105,
         "fax": "",
@@ -21875,7 +21697,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-17T00:02:49.366Z",
+      "plcLastCheckedAt": "2026-12-17T17:02:39.610Z",
       "bankCompany": {
         "id": 145,
         "fax": "",
@@ -23316,7 +23138,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-16T17:22:19.365Z",
+      "plcLastCheckedAt": "2026-12-17T17:31:02.067Z",
       "bankCompany": {
         "id": 306,
         "fax": "22484050",
@@ -24331,7 +24153,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-15T17:06:08.621Z",
+      "plcLastCheckedAt": "2026-12-17T17:27:28.756Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -24553,7 +24375,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-15T17:06:08.621Z",
+      "plcLastCheckedAt": "2026-12-17T17:27:28.756Z",
       "bankCompany": {
         "id": 39,
         "fax": "73585810",
@@ -25111,7 +24933,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-09T17:28:12.377Z",
+      "plcLastCheckedAt": "2026-12-17T17:19:19.418Z",
       "bankCompany": {
         "id": 194,
         "fax": "32113301",
@@ -25322,7 +25144,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-09T17:28:12.377Z",
+      "plcLastCheckedAt": "2026-12-17T17:19:19.418Z",
       "bankCompany": {
         "id": 194,
         "fax": "32113301",
@@ -25766,7 +25588,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-16T17:34:12.683Z",
+      "plcLastCheckedAt": "2026-12-17T17:11:51.375Z",
       "bankCompany": {
         "id": 202,
         "fax": "73855001",
@@ -26904,7 +26726,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-16T17:01:01.629Z",
+      "plcLastCheckedAt": "2026-12-17T17:19:50.973Z",
       "bankCompany": {
         "id": 264,
         "fax": "23 00 08 47",
@@ -27096,7 +26918,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-16T17:01:01.629Z",
+      "plcLastCheckedAt": "2026-12-17T17:19:50.973Z",
       "bankCompany": {
         "id": 264,
         "fax": "23 00 08 47",
@@ -27607,6 +27429,285 @@
     "interestRateChangedAt": "2026-12-10T23:00:00.000Z"
   },
   {
+    "id": 167593,
+    "firstVersionId": 27178,
+    "oldProductId": 463660,
+    "name": "Boliglån ",
+    "companyId": 88,
+    "companyName": "Skue Sparebank",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-13T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 167593,
+      "bankCompanyId": 88,
+      "productTypeId": 9,
+      "name": "Boliglån ",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-12-14T14:47:48.487Z",
+      "createdBy": "Kristin Innvær",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-17T11:16:15.805Z",
+      "modifiedBy": "Kristin Innvær",
+      "publishFrom": "2026-12-13T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": false,
+      "otherConditions": "Boliglån med flytende rente følger utviklingen i markedsrenten. Kan kombineres med et fastrentelån og holdes av avdragsfritt i inntil 10 år. Etableringomkostninger vurderes etter lånets størrelse og medgått tid. Minimum kr. 2000,- (Maks kr 8000,-).  Alle lån innvilges etter kredittvurdering av låntaker. Vi legger vekt på bl.a. betalingsevne og –vilje og tilleggsprodukter.",
+      "ageFrom": 18,
+      "ageTo": 100,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": true,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": "2026-12-17T17:10:52.490Z",
+      "bankCompany": {
+        "id": 88,
+        "fax": "32087021",
+        "email": "post@skuesparebank.no",
+        "becomeCustomerURL": "http://skuesparebank.no/privat",
+        "changeBankURL": "http://skuesparebank.no/privat",
+        "changeBankEmail": "post@skuesparebank.no",
+        "contactURL": "http://skuesparebank.no/privat",
+        "haggleEmail": "post@skuesparebank.no",
+        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
+        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
+        "smallLoansUrl": [
+          "https://www.skuesparebank.no/priser"
+        ],
+        "smallLoansDailyCheck": true,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://www.skuesparebank.no/priser"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [
+          "https://www.skuesparebank.no/priser"
+        ],
+        "creditcardDailyCheck": true,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [
+          "https://www.skuesparebank.no/priser"
+        ],
+        "dailyBankingDailyCheck": true,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://www.skuesparebank.no/priser"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "Local",
+        "marketRegionInfo": "Banken slik vi kjenner den i dag, ble etablert gjennom en rekke fusjoner: Nes Prestegjelds Sparebank og Hol Sparebank slo seg sammen i 2013 og dannet Skue Sparebank. Hønefoss Sparebank ble en del av Skue i 2020, etterfulgt av Hjartdal og Gransherad Sparebank i 2024. I 2025 ble også Tinn Sparebank en del av Skue-familien.\n\nVi er stolte av vår lange og solide historie – en arv som nå videreføres i vårt markedsområde Buskerud og Telemark. Skue Sparebank har i dag kontorer i Drammen, Asker, Kongsberg, Hønefoss, Vikersund, Sigdal, Rødberg, Flå, Nesbyen, Gol, Hol, Geilo, Notodden, Sauland, Bø, Rjukan, Tinn Austbygd, Rauland og Åmot.",
+        "marketRegionDeposits": "Local",
+        "marketRegionDepositsInfo": "Banken slik vi kjenner den i dag, ble etablert gjennom en rekke fusjoner: Nes Prestegjelds Sparebank og Hol Sparebank slo seg sammen i 2013 og dannet Skue Sparebank. Hønefoss Sparebank ble en del av Skue i 2020, etterfulgt av Hjartdal og Gransherad Sparebank i 2024. I 2025 ble også Tinn Sparebank en del av Skue-familien.\n\nVi er stolte av vår lange og solide historie – en arv som nå videreføres i vårt markedsområde Buskerud og Telemark. Skue Sparebank har i dag kontorer i Drammen, Asker, Kongsberg, Hønefoss, Vikersund, Sigdal, Rødberg, Flå, Nesbyen, Gol, Hol, Geilo, Notodden, Sauland, Bø, Rjukan, Tinn Austbygd, Rauland og Åmot. ",
+        "bankHasOwnATM": false,
+        "plcRetriggerAt": null,
+        "company": {
+          "id": 88,
+          "deletedAt": null,
+          "modifiedAt": "2025-12-01T11:30:59.918Z",
+          "createdAt": "2025-10-14T11:13:32.892Z",
+          "slug": "skue_sparebank",
+          "organizationNumber": "837889812",
+          "url": "https://skuesparebank.no/",
+          "name": "Skue Sparebank",
+          "addressId": 88,
+          "phone": "91507583",
+          "modifiedBy": "Per Anders",
+          "leverandorId": null,
+          "activeFrom": "2013-10-27T23:00:00.000Z",
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": null
+        }
+      },
+      "productType": {
+        "id": 9,
+        "name": "Boliglån",
+        "category": "bank"
+      },
+      "type": "Mortgage",
+      "custodyFee": 0,
+      "marketArea": "Local",
+      "interestType": "Flytende",
+      "mortgageType": "standardlån",
+      "municipalities": [
+        {
+          "id": 3203,
+          "name": "Asker"
+        },
+        {
+          "id": 3236,
+          "name": "Jevnaker"
+        },
+        {
+          "id": 3301,
+          "name": "Drammen"
+        },
+        {
+          "id": 3303,
+          "name": "Kongsberg"
+        },
+        {
+          "id": 3305,
+          "name": "Ringerike"
+        },
+        {
+          "id": 3310,
+          "name": "Hole"
+        },
+        {
+          "id": 3312,
+          "name": "Lier"
+        },
+        {
+          "id": 3314,
+          "name": "Øvre Eiker"
+        },
+        {
+          "id": 3316,
+          "name": "Modum"
+        },
+        {
+          "id": 3318,
+          "name": "Krødsherad"
+        },
+        {
+          "id": 3320,
+          "name": "Flå"
+        },
+        {
+          "id": 3322,
+          "name": "Nesbyen"
+        },
+        {
+          "id": 3324,
+          "name": "Gol"
+        },
+        {
+          "id": 3326,
+          "name": "Hemsedal"
+        },
+        {
+          "id": 3328,
+          "name": "Ål"
+        },
+        {
+          "id": 3330,
+          "name": "Hol"
+        },
+        {
+          "id": 3332,
+          "name": "Sigdal"
+        },
+        {
+          "id": 3334,
+          "name": "Flesberg"
+        },
+        {
+          "id": 3336,
+          "name": "Rollag"
+        },
+        {
+          "id": 3338,
+          "name": "Nore og Uvdal"
+        },
+        {
+          "id": 4005,
+          "name": "Notodden"
+        },
+        {
+          "id": 4020,
+          "name": "Midt-Telemark"
+        },
+        {
+          "id": 4022,
+          "name": "Seljord"
+        },
+        {
+          "id": 4024,
+          "name": "Hjartdal"
+        },
+        {
+          "id": 4026,
+          "name": "Tinn"
+        },
+        {
+          "id": 4036,
+          "name": "Vinje"
+        }
+      ],
+      "establishmentFee": 3500,
+      "provisionPerTerm": 0,
+      "interestOnLoanData": [
+        {
+          "minimumLoanAmount": 200000,
+          "maximumLoanAmount": null,
+          "installmentFee": 70,
+          "stepdownMortgageLoan": false,
+          "nominalInterestRate": 5.95,
+          "nominalInterestRate1": null,
+          "nominalInterestRate2": null,
+          "nominalInterestRate3": null,
+          "minimumLoanToValueRatio1": null,
+          "maximumLoanToValueRatio1": null,
+          "minimumLoanToValueRatio2": null,
+          "maximumLoanToValueRatio2": null,
+          "minimumLoanToValueRatio3": null,
+          "maximumLoanToValueRatio3": null
+        }
+      ],
+      "interestCalculation": "etterskudd",
+      "provisionPerQuarter": 0,
+      "capitalizationPeriod": 1,
+      "establishmentFeeType": "gebyr i kr",
+      "maximumLoanToValueRatio": 80,
+      "installmentFreeRepayment": true,
+      "maxNumberOfYearsMaturity": 30,
+      "maxNumberOfYearsRepaymentFreePeriod": 5,
+      "establishmentFeeForLoan": 3500
+    },
+    "effectiveInterestRateRaw": 6.1682740034949335,
+    "effectiveInterestRate": 6.17,
+    "nominalInterestRate": 5.95,
+    "monthlyPaymentRaw": 19330,
+    "monthlyPayment": 19330,
+    "estimatedTotalPayment": 5799000,
+    "interval": {
+      "minimumLoanAmount": 200000,
+      "maximumLoanAmount": null,
+      "installmentFee": 70,
+      "stepdownMortgageLoan": false,
+      "nominalInterestRate": 5.95,
+      "nominalInterestRate1": null,
+      "nominalInterestRate2": null,
+      "nominalInterestRate3": null,
+      "minimumLoanToValueRatio1": null,
+      "maximumLoanToValueRatio1": null,
+      "minimumLoanToValueRatio2": null,
+      "maximumLoanToValueRatio2": null,
+      "minimumLoanToValueRatio3": null,
+      "maximumLoanToValueRatio3": null
+    },
+    "interestRateChangedAt": "2026-10-05T22:00:00.000Z"
+  },
+  {
     "id": 167631,
     "firstVersionId": 52205,
     "oldProductId": 3862210,
@@ -27652,7 +27753,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-16T17:06:08.285Z",
+      "plcLastCheckedAt": "2026-12-17T17:17:37.376Z",
       "bankCompany": {
         "id": 35,
         "fax": "",
@@ -27803,5 +27904,183 @@
       "maximumLoanToValueRatio3": null
     },
     "interestRateChangedAt": "2026-12-12T23:00:00.000Z"
+  },
+  {
+    "id": 167646,
+    "firstVersionId": 20415,
+    "oldProductId": 1110804,
+    "name": "Boliglån ",
+    "companyId": 347,
+    "companyName": "Svea Bank AB NUF",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-17T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 167646,
+      "bankCompanyId": 347,
+      "productTypeId": 9,
+      "name": "Boliglån ",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-12-18T06:56:33.376Z",
+      "createdBy": "Tore",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-18T06:57:19.426Z",
+      "modifiedBy": "Tore",
+      "publishFrom": "2026-12-17T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "-Rente fra 7,0% til 12,9 %.\n-Du kan søke om lån fra 200 000 kr og opptil 15 millioner kr.\n-Still med sikkerhet i all type eiendom.\n-Ekstra penger til det du ønsker deg eller trenger.\n-Få lån med betalingsanmerkning.\nKunden må selv betale for tinglysningsgebyr. Normalt 595 ",
+      "ageFrom": 18,
+      "ageTo": 80,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": true,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": null,
+      "bankCompany": {
+        "id": 347,
+        "fax": "",
+        "email": "direkte.no@svea.com",
+        "becomeCustomerURL": "https://www.svea.com/nb-no/privat/sparing/sparekonto",
+        "changeBankURL": "https://www.svea.com/nb-no/privat/sparing/sparekonto",
+        "changeBankEmail": "direkte.no@svea.com",
+        "contactURL": "https://www.svea.com/nb-no/om-oss/kundeservice",
+        "haggleEmail": "direkte.no@svea.com",
+        "securityDepositAmount": "100 000 Euro i Riksgälden",
+        "depositGuaranteeSchema": "I Sverige er garantibeløpet 100 000 Euro for norske kunder Les mer: https://www.riksgalden.se/sv/Insattningsgarantin/",
+        "smallLoansUrl": [
+          "https://bank.sveafinans.no/forbrukslan",
+          "https://www.svea.com/nb-no/privat/l%C3%A5n/forbruksl%C3%A5n",
+          "https://www.svea.com/nb-no/privat/refinansiering"
+        ],
+        "smallLoansDailyCheck": true,
+        "smallLoansDynamicPage": true,
+        "mortgageUrl": [
+          "https://www.svea.com/nb-no/privat/l%C3%A5n/l%C3%A5n-med-sikkerhet"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [
+          "https://www.svea.com/no/nb/start/"
+        ],
+        "creditcardDailyCheck": true,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [
+          "https://www.svea.com/no/nb/start/"
+        ],
+        "dailyBankingDailyCheck": true,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://www.svea.com/no/nb/privat/sparing/"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "NationWide",
+        "marketRegionInfo": "Privatpersoner som uppfyller våre vilkår samt kreditprøvning.",
+        "marketRegionDeposits": "NationWide",
+        "marketRegionDepositsInfo": "Privatpersoner som kan spare.",
+        "bankHasOwnATM": false,
+        "plcRetriggerAt": "2026-11-25T12:15:59.183Z",
+        "company": {
+          "id": 347,
+          "deletedAt": null,
+          "modifiedAt": "2026-11-25T12:15:30.466Z",
+          "createdAt": "2025-10-14T11:13:34.158Z",
+          "slug": "svea_bank_ab_nuf",
+          "organizationNumber": "927869187",
+          "url": "https://www.svea.com/no/nb/start/",
+          "name": "Svea Bank AB NUF",
+          "addressId": 347,
+          "phone": "21 54 23 70",
+          "modifiedBy": "Elin",
+          "leverandorId": null,
+          "activeFrom": null,
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": null
+        }
+      },
+      "productType": {
+        "id": 9,
+        "name": "Boliglån",
+        "category": "bank"
+      },
+      "type": "Mortgage",
+      "custodyFee": 0,
+      "marketArea": "NationWide",
+      "interestType": "Flytende",
+      "mortgageType": "standardlån",
+      "municipalities": [],
+      "provisionPerTerm": 0,
+      "interestOnLoanData": [
+        {
+          "minimumLoanAmount": 500000,
+          "maximumLoanAmount": 15000000,
+          "installmentFee": 70,
+          "stepdownMortgageLoan": false,
+          "nominalInterestRate": 8.9,
+          "nominalInterestRate1": null,
+          "nominalInterestRate2": null,
+          "nominalInterestRate3": null,
+          "minimumLoanToValueRatio1": null,
+          "maximumLoanToValueRatio1": null,
+          "minimumLoanToValueRatio2": null,
+          "maximumLoanToValueRatio2": null,
+          "minimumLoanToValueRatio3": null,
+          "maximumLoanToValueRatio3": null
+        }
+      ],
+      "interestCalculation": "etterskudd",
+      "provisionPerQuarter": 0,
+      "capitalizationPeriod": 1,
+      "establishmentFeeType": "gebyr i prosent med min og maks",
+      "establishmentFeeMaximum": 300000,
+      "establishmentFeeMinimum": 15000,
+      "maximumLoanToValueRatio": 90,
+      "installmentFreeRepayment": false,
+      "maxNumberOfYearsMaturity": 30,
+      "establishmentFeePercentage": 4,
+      "maxNumberOfYearsRepaymentFreePeriod": 5,
+      "establishmentFeeForLoan": 120000
+    },
+    "effectiveInterestRateRaw": 9.835119179948059,
+    "effectiveInterestRate": 9.84,
+    "nominalInterestRate": 8.9,
+    "monthlyPaymentRaw": 26040,
+    "monthlyPayment": 26040,
+    "estimatedTotalPayment": 7812000,
+    "interval": {
+      "minimumLoanAmount": 500000,
+      "maximumLoanAmount": 15000000,
+      "installmentFee": 70,
+      "stepdownMortgageLoan": false,
+      "nominalInterestRate": 8.9,
+      "nominalInterestRate1": null,
+      "nominalInterestRate2": null,
+      "nominalInterestRate3": null,
+      "minimumLoanToValueRatio1": null,
+      "maximumLoanToValueRatio1": null,
+      "minimumLoanToValueRatio2": null,
+      "maximumLoanToValueRatio2": null,
+      "minimumLoanToValueRatio3": null,
+      "maximumLoanToValueRatio3": null
+    },
+    "interestRateChangedAt": "2025-08-28T00:00:00.000Z"
   }
 ]
