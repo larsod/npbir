@@ -1506,7 +1506,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-07T17:20:49.087Z",
+      "plcLastCheckedAt": "2026-12-22T17:36:22.438Z",
       "bankCompany": {
         "id": 209,
         "fax": "",
@@ -3418,7 +3418,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:09:23.986Z",
+      "plcLastCheckedAt": "2026-12-22T17:14:24.776Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -3582,7 +3582,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-21T17:09:23.986Z",
+      "plcLastCheckedAt": "2026-12-22T17:14:24.776Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -4766,7 +4766,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-17T00:02:36.272Z",
+      "plcLastCheckedAt": "2026-12-23T00:08:41.659Z",
       "bankCompany": {
         "id": 114,
         "fax": "32201280",
@@ -5131,7 +5131,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-21T17:23:17.410Z",
+      "plcLastCheckedAt": "2026-12-22T17:11:16.565Z",
       "bankCompany": {
         "id": 280,
         "fax": "32023901",
@@ -7079,7 +7079,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-19T17:03:52.215Z",
+      "plcLastCheckedAt": "2026-12-22T17:13:59.259Z",
       "bankCompany": {
         "id": 264,
         "fax": "23 00 08 47",
@@ -8087,7 +8087,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-19T17:08:28.631Z",
+      "plcLastCheckedAt": "2026-12-22T17:14:45.981Z",
       "bankCompany": {
         "id": 344,
         "fax": "",
@@ -8921,7 +8921,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-17T00:02:36.272Z",
+      "plcLastCheckedAt": "2026-12-23T00:08:41.659Z",
       "bankCompany": {
         "id": 114,
         "fax": "32201280",
@@ -12063,7 +12063,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-19T17:03:52.215Z",
+      "plcLastCheckedAt": "2026-12-22T17:13:59.259Z",
       "bankCompany": {
         "id": 264,
         "fax": "23 00 08 47",
@@ -13074,7 +13074,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-18T17:13:41.465Z",
+      "plcLastCheckedAt": "2026-12-22T17:13:00.966Z",
       "bankCompany": {
         "id": 238,
         "fax": "22865918",
@@ -13213,7 +13213,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-18T17:13:41.465Z",
+      "plcLastCheckedAt": "2026-12-22T17:13:00.966Z",
       "bankCompany": {
         "id": 238,
         "fax": "22865918",
@@ -17438,7 +17438,7 @@
     "oldProductId": 820022,
     "name": "Brukskonto Student",
     "companyId": 306,
-    "companyName": "NORDEA BANK ABP, FILIAL I NORGE",
+    "companyName": "NORDEA BANK ABP NUF",
     "isPackageRequired": false,
     "isSpecificPackageOrCustomerProgramRequired": false,
     "isMembershipRequired": false,
@@ -17478,7 +17478,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-18T17:23:48.343Z",
+      "plcLastCheckedAt": "2026-12-22T17:05:35.907Z",
       "bankCompany": {
         "id": 306,
         "fax": "22484050",
@@ -17540,15 +17540,15 @@
         "company": {
           "id": 306,
           "deletedAt": null,
-          "modifiedAt": "2026-05-11T07:57:57.899Z",
+          "modifiedAt": "2026-12-22T15:03:22.906Z",
           "createdAt": "2025-10-14T11:13:33.962Z",
-          "slug": "nordea_bank_abp,_filial_i_norge",
+          "slug": "nordea_bank_abp_nuf",
           "organizationNumber": "920058817",
           "url": "https://www.nordea.no",
-          "name": "NORDEA BANK ABP, FILIAL I NORGE",
+          "name": "NORDEA BANK ABP NUF",
           "addressId": 306,
           "phone": "232 06001",
-          "modifiedBy": "Külli",
+          "modifiedBy": "Anne Lise",
           "leverandorId": null,
           "activeFrom": null,
           "activeTo": null,
@@ -20491,7 +20491,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-21T17:27:26.433Z",
+      "plcLastCheckedAt": "2026-12-22T17:28:53.659Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -26068,7 +26068,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-21T17:02:46.432Z",
+      "plcLastCheckedAt": "2026-12-22T17:12:11.495Z",
       "bankCompany": {
         "id": 359,
         "fax": "",
@@ -26221,7 +26221,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:31:27.239Z",
+      "plcLastCheckedAt": "2026-12-22T17:32:30.998Z",
       "bankCompany": {
         "id": 93,
         "fax": "22 54 86 03",
@@ -26732,7 +26732,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-21T00:02:31.374Z",
+      "plcLastCheckedAt": "2026-12-22T17:10:15.706Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -31273,7 +31273,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:00:51.690Z",
+      "plcLastCheckedAt": "2026-12-22T17:11:47.112Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -31422,7 +31422,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:00:51.690Z",
+      "plcLastCheckedAt": "2026-12-22T17:11:47.112Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -31907,7 +31907,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-17T17:17:37.376Z",
+      "plcLastCheckedAt": "2026-12-22T17:15:20.591Z",
       "bankCompany": {
         "id": 35,
         "fax": "",
@@ -32258,7 +32258,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:02:46.432Z",
+      "plcLastCheckedAt": "2026-12-22T17:12:11.495Z",
       "bankCompany": {
         "id": 359,
         "fax": "",
@@ -32995,7 +32995,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-19T17:08:28.631Z",
+      "plcLastCheckedAt": "2026-12-22T17:14:45.981Z",
       "bankCompany": {
         "id": 344,
         "fax": "",
@@ -34839,7 +34839,7 @@
     "oldProductId": 6734,
     "name": "Brukskonto*",
     "companyId": 306,
-    "companyName": "NORDEA BANK ABP, FILIAL I NORGE",
+    "companyName": "NORDEA BANK ABP NUF",
     "isPackageRequired": true,
     "isSpecificPackageOrCustomerProgramRequired": true,
     "isMembershipRequired": false,
@@ -34886,7 +34886,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-18T17:23:48.343Z",
+      "plcLastCheckedAt": "2026-12-22T17:05:35.907Z",
       "bankCompany": {
         "id": 306,
         "fax": "22484050",
@@ -34948,15 +34948,15 @@
         "company": {
           "id": 306,
           "deletedAt": null,
-          "modifiedAt": "2026-05-11T07:57:57.899Z",
+          "modifiedAt": "2026-12-22T15:03:22.906Z",
           "createdAt": "2025-10-14T11:13:33.962Z",
-          "slug": "nordea_bank_abp,_filial_i_norge",
+          "slug": "nordea_bank_abp_nuf",
           "organizationNumber": "920058817",
           "url": "https://www.nordea.no",
-          "name": "NORDEA BANK ABP, FILIAL I NORGE",
+          "name": "NORDEA BANK ABP NUF",
           "addressId": 306,
           "phone": "232 06001",
-          "modifiedBy": "Külli",
+          "modifiedBy": "Anne Lise",
           "leverandorId": null,
           "activeFrom": null,
           "activeTo": null,
@@ -35050,7 +35050,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-17T00:02:36.272Z",
+      "plcLastCheckedAt": "2026-12-23T00:08:41.659Z",
       "bankCompany": {
         "id": 114,
         "fax": "32201280",
@@ -36375,7 +36375,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:00:51.690Z",
+      "plcLastCheckedAt": "2026-12-22T17:11:47.112Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -36475,7 +36475,7 @@
     "oldProductId": 196822,
     "name": "Boligsparekonto",
     "companyId": 306,
-    "companyName": "NORDEA BANK ABP, FILIAL I NORGE",
+    "companyName": "NORDEA BANK ABP NUF",
     "isPackageRequired": false,
     "isSpecificPackageOrCustomerProgramRequired": false,
     "isMembershipRequired": false,
@@ -36524,7 +36524,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:23:48.343Z",
+      "plcLastCheckedAt": "2026-12-22T17:05:35.907Z",
       "bankCompany": {
         "id": 306,
         "fax": "22484050",
@@ -36586,15 +36586,15 @@
         "company": {
           "id": 306,
           "deletedAt": null,
-          "modifiedAt": "2026-05-11T07:57:57.899Z",
+          "modifiedAt": "2026-12-22T15:03:22.906Z",
           "createdAt": "2025-10-14T11:13:33.962Z",
-          "slug": "nordea_bank_abp,_filial_i_norge",
+          "slug": "nordea_bank_abp_nuf",
           "organizationNumber": "920058817",
           "url": "https://www.nordea.no",
-          "name": "NORDEA BANK ABP, FILIAL I NORGE",
+          "name": "NORDEA BANK ABP NUF",
           "addressId": 306,
           "phone": "232 06001",
-          "modifiedBy": "Külli",
+          "modifiedBy": "Anne Lise",
           "leverandorId": null,
           "activeFrom": null,
           "activeTo": null,
@@ -37569,7 +37569,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-17T17:17:37.376Z",
+      "plcLastCheckedAt": "2026-12-22T17:15:20.591Z",
       "bankCompany": {
         "id": 35,
         "fax": "",
@@ -37739,7 +37739,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-17T17:17:37.376Z",
+      "plcLastCheckedAt": "2026-12-22T17:15:20.591Z",
       "bankCompany": {
         "id": 35,
         "fax": "",
@@ -39597,7 +39597,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-07T17:20:49.087Z",
+      "plcLastCheckedAt": "2026-12-22T17:36:22.438Z",
       "bankCompany": {
         "id": 209,
         "fax": "",
@@ -39748,7 +39748,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-07T17:20:49.087Z",
+      "plcLastCheckedAt": "2026-12-22T17:36:22.438Z",
       "bankCompany": {
         "id": 209,
         "fax": "",
@@ -39898,7 +39898,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-07T17:20:49.087Z",
+      "plcLastCheckedAt": "2026-12-22T17:36:22.438Z",
       "bankCompany": {
         "id": 209,
         "fax": "",
@@ -40049,7 +40049,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-07T17:20:49.087Z",
+      "plcLastCheckedAt": "2026-12-22T17:36:22.438Z",
       "bankCompany": {
         "id": 209,
         "fax": "",
@@ -40199,7 +40199,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-07T17:20:49.087Z",
+      "plcLastCheckedAt": "2026-12-22T17:36:22.438Z",
       "bankCompany": {
         "id": 209,
         "fax": "",
@@ -40346,7 +40346,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:09:23.986Z",
+      "plcLastCheckedAt": "2026-12-22T17:14:24.776Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -40520,7 +40520,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:09:23.986Z",
+      "plcLastCheckedAt": "2026-12-22T17:14:24.776Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -40698,7 +40698,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:09:23.986Z",
+      "plcLastCheckedAt": "2026-12-22T17:14:24.776Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -40871,7 +40871,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:09:23.986Z",
+      "plcLastCheckedAt": "2026-12-22T17:14:24.776Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -42464,7 +42464,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-07T17:20:49.087Z",
+      "plcLastCheckedAt": "2026-12-22T17:36:22.438Z",
       "bankCompany": {
         "id": 209,
         "fax": "",
@@ -45442,7 +45442,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:13:41.465Z",
+      "plcLastCheckedAt": "2026-12-22T17:13:00.966Z",
       "bankCompany": {
         "id": 238,
         "fax": "22865918",
@@ -45595,7 +45595,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:13:41.465Z",
+      "plcLastCheckedAt": "2026-12-22T17:13:00.966Z",
       "bankCompany": {
         "id": 238,
         "fax": "22865918",
@@ -45748,7 +45748,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:13:41.465Z",
+      "plcLastCheckedAt": "2026-12-22T17:13:00.966Z",
       "bankCompany": {
         "id": 238,
         "fax": "22865918",
@@ -45846,7 +45846,7 @@
     "oldProductId": 2771268,
     "name": "Sparekonto Ekstra",
     "companyId": 306,
-    "companyName": "NORDEA BANK ABP, FILIAL I NORGE",
+    "companyName": "NORDEA BANK ABP NUF",
     "isPackageRequired": false,
     "isSpecificPackageOrCustomerProgramRequired": false,
     "isMembershipRequired": false,
@@ -45895,7 +45895,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:23:48.343Z",
+      "plcLastCheckedAt": "2026-12-22T17:05:35.907Z",
       "bankCompany": {
         "id": 306,
         "fax": "22484050",
@@ -45957,15 +45957,15 @@
         "company": {
           "id": 306,
           "deletedAt": null,
-          "modifiedAt": "2026-05-11T07:57:57.899Z",
+          "modifiedAt": "2026-12-22T15:03:22.906Z",
           "createdAt": "2025-10-14T11:13:33.962Z",
-          "slug": "nordea_bank_abp,_filial_i_norge",
+          "slug": "nordea_bank_abp_nuf",
           "organizationNumber": "920058817",
           "url": "https://www.nordea.no",
-          "name": "NORDEA BANK ABP, FILIAL I NORGE",
+          "name": "NORDEA BANK ABP NUF",
           "addressId": 306,
           "phone": "232 06001",
-          "modifiedBy": "Külli",
+          "modifiedBy": "Anne Lise",
           "leverandorId": null,
           "activeFrom": null,
           "activeTo": null,
@@ -48513,7 +48513,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:40:59.275Z",
+      "plcLastCheckedAt": "2026-12-22T17:41:16.952Z",
       "bankCompany": {
         "id": 358,
         "fax": "",
@@ -49692,7 +49692,7 @@
     "oldProductId": 3764947,
     "name": "Fastrenteinnskudd 3 md.",
     "companyId": 306,
-    "companyName": "NORDEA BANK ABP, FILIAL I NORGE",
+    "companyName": "NORDEA BANK ABP NUF",
     "isPackageRequired": false,
     "isSpecificPackageOrCustomerProgramRequired": false,
     "isMembershipRequired": false,
@@ -49741,7 +49741,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:23:48.343Z",
+      "plcLastCheckedAt": "2026-12-22T17:05:35.907Z",
       "bankCompany": {
         "id": 306,
         "fax": "22484050",
@@ -49803,15 +49803,15 @@
         "company": {
           "id": 306,
           "deletedAt": null,
-          "modifiedAt": "2026-05-11T07:57:57.899Z",
+          "modifiedAt": "2026-12-22T15:03:22.906Z",
           "createdAt": "2025-10-14T11:13:33.962Z",
-          "slug": "nordea_bank_abp,_filial_i_norge",
+          "slug": "nordea_bank_abp_nuf",
           "organizationNumber": "920058817",
           "url": "https://www.nordea.no",
-          "name": "NORDEA BANK ABP, FILIAL I NORGE",
+          "name": "NORDEA BANK ABP NUF",
           "addressId": 306,
           "phone": "232 06001",
-          "modifiedBy": "Külli",
+          "modifiedBy": "Anne Lise",
           "leverandorId": null,
           "activeFrom": null,
           "activeTo": null,
@@ -49855,7 +49855,7 @@
     "oldProductId": 258360,
     "name": "Fastrenteinnskudd 12 md.",
     "companyId": 306,
-    "companyName": "NORDEA BANK ABP, FILIAL I NORGE",
+    "companyName": "NORDEA BANK ABP NUF",
     "isPackageRequired": false,
     "isSpecificPackageOrCustomerProgramRequired": false,
     "isMembershipRequired": false,
@@ -49904,7 +49904,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:23:48.343Z",
+      "plcLastCheckedAt": "2026-12-22T17:05:35.907Z",
       "bankCompany": {
         "id": 306,
         "fax": "22484050",
@@ -49966,15 +49966,15 @@
         "company": {
           "id": 306,
           "deletedAt": null,
-          "modifiedAt": "2026-05-11T07:57:57.899Z",
+          "modifiedAt": "2026-12-22T15:03:22.906Z",
           "createdAt": "2025-10-14T11:13:33.962Z",
-          "slug": "nordea_bank_abp,_filial_i_norge",
+          "slug": "nordea_bank_abp_nuf",
           "organizationNumber": "920058817",
           "url": "https://www.nordea.no",
-          "name": "NORDEA BANK ABP, FILIAL I NORGE",
+          "name": "NORDEA BANK ABP NUF",
           "addressId": 306,
           "phone": "232 06001",
-          "modifiedBy": "Külli",
+          "modifiedBy": "Anne Lise",
           "leverandorId": null,
           "activeFrom": null,
           "activeTo": null,
@@ -50559,7 +50559,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T00:02:31.374Z",
+      "plcLastCheckedAt": "2026-12-22T17:10:15.706Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -54030,7 +54030,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:13:41.465Z",
+      "plcLastCheckedAt": "2026-12-22T17:13:00.966Z",
       "bankCompany": {
         "id": 238,
         "fax": "22865918",
@@ -56364,7 +56364,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-19T17:08:28.631Z",
+      "plcLastCheckedAt": "2026-12-22T17:14:45.981Z",
       "bankCompany": {
         "id": 344,
         "fax": "",
@@ -56516,7 +56516,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-19T17:08:28.631Z",
+      "plcLastCheckedAt": "2026-12-22T17:14:45.981Z",
       "bankCompany": {
         "id": 344,
         "fax": "",
@@ -57655,7 +57655,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-19T17:08:28.631Z",
+      "plcLastCheckedAt": "2026-12-22T17:14:45.981Z",
       "bankCompany": {
         "id": 344,
         "fax": "",
@@ -57807,7 +57807,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-19T17:08:28.631Z",
+      "plcLastCheckedAt": "2026-12-22T17:14:45.981Z",
       "bankCompany": {
         "id": 344,
         "fax": "",
@@ -64241,7 +64241,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:06:51.042Z",
+      "plcLastCheckedAt": "2026-12-22T17:08:06.549Z",
       "bankCompany": {
         "id": 50,
         "fax": "+47 21 08 33 68",
@@ -64417,7 +64417,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:06:51.042Z",
+      "plcLastCheckedAt": "2026-12-22T17:08:06.549Z",
       "bankCompany": {
         "id": 50,
         "fax": "+47 21 08 33 68",
@@ -72234,7 +72234,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:58:18.746Z",
+      "plcLastCheckedAt": "2026-12-22T18:02:11.414Z",
       "bankCompany": {
         "id": 90,
         "fax": "",
@@ -79324,7 +79324,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:00:51.690Z",
+      "plcLastCheckedAt": "2026-12-22T17:11:47.112Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -79472,7 +79472,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:00:51.690Z",
+      "plcLastCheckedAt": "2026-12-22T17:11:47.112Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -79621,7 +79621,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:00:51.690Z",
+      "plcLastCheckedAt": "2026-12-22T17:11:47.112Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -81609,7 +81609,7 @@
     "oldProductId": 3764940,
     "name": "Fastrenteinnskudd 6 md.",
     "companyId": 306,
-    "companyName": "NORDEA BANK ABP, FILIAL I NORGE",
+    "companyName": "NORDEA BANK ABP NUF",
     "isPackageRequired": false,
     "isSpecificPackageOrCustomerProgramRequired": false,
     "isMembershipRequired": false,
@@ -81658,7 +81658,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:23:48.343Z",
+      "plcLastCheckedAt": "2026-12-22T17:05:35.907Z",
       "bankCompany": {
         "id": 306,
         "fax": "22484050",
@@ -81720,15 +81720,15 @@
         "company": {
           "id": 306,
           "deletedAt": null,
-          "modifiedAt": "2026-05-11T07:57:57.899Z",
+          "modifiedAt": "2026-12-22T15:03:22.906Z",
           "createdAt": "2025-10-14T11:13:33.962Z",
-          "slug": "nordea_bank_abp,_filial_i_norge",
+          "slug": "nordea_bank_abp_nuf",
           "organizationNumber": "920058817",
           "url": "https://www.nordea.no",
-          "name": "NORDEA BANK ABP, FILIAL I NORGE",
+          "name": "NORDEA BANK ABP NUF",
           "addressId": 306,
           "phone": "232 06001",
-          "modifiedBy": "Külli",
+          "modifiedBy": "Anne Lise",
           "leverandorId": null,
           "activeFrom": null,
           "activeTo": null,
@@ -82277,7 +82277,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:13:50.344Z",
+      "plcLastCheckedAt": "2026-12-22T17:16:55.075Z",
       "bankCompany": {
         "id": 161,
         "fax": "",
@@ -87810,370 +87810,12 @@
     "interestRateChangedAt": "2026-11-25T23:00:00.000Z"
   },
   {
-    "id": 166514,
-    "firstVersionId": 141568,
-    "oldProductId": 221260,
-    "name": "Høyrentekonto",
-    "companyId": 50,
-    "companyName": "Santander Consumer Bank AS",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": false,
-    "validFrom": "2026-11-25T23:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [],
-      "id": 166514,
-      "bankCompanyId": 50,
-      "productTypeId": 10,
-      "name": "Høyrentekonto",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": false,
-      "isSalaryRequired": false,
-      "isCurrentVersion": true,
-      "createdAt": "2026-11-25T09:00:47.765Z",
-      "createdBy": "Øystein",
-      "deletedAt": null,
-      "modifiedAt": "2026-11-27T08:47:46.338Z",
-      "modifiedBy": "Øystein",
-      "publishFrom": "2026-11-25T23:00:00.000Z",
-      "publishTo": null,
-      "isLatestVersion": false,
-      "otherConditions": "Høyrentekonto i Santander Consumer Bank AS er en innskuddskonto med meget gode betingelser. Renten kapitaliseres månedlig. Konti opprettes kun for myndige privatpersoner over 18 år. Innskudd til konto kan kun skje ved overføring/betaling fra konto i annen norsk bank der kontohavers 12-sifrede kontonummer i Santander Consumer Bank AS angis som KID. Uttak kan kun skje til en konto i annen norsk bank. Vi gjør oppmerksom på at andre banker kan ha gebyrer på sine tjenester. Overfører du penger til din Høyrentekonto hos Santander, kan din bank ta gebyr for dette. Som norsk bank er Santander Consumer Bank AS medlem i Bankenes sikringsfond som dekker innskudd inntil 2 millioner kroner per kunde. Kontoåpnings-/avslutningsgebyr og uttaksgebyr i Santander Consumer Bank AS er kr 0,-.",
-      "ageFrom": 18,
-      "ageTo": 100,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": true,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": [
-        {
-          "code": "invalid_type",
-          "path": [
-            "requiresYearlyFeeWithoutCard"
-          ],
-          "message": "Invalid input: expected nonoptional, received undefined",
-          "expected": "nonoptional"
-        }
-      ],
-      "plcLastCheckedAt": "2026-12-21T17:06:51.042Z",
-      "bankCompany": {
-        "id": 50,
-        "fax": "+47 21 08 33 68",
-        "email": "sparing@santander.no",
-        "becomeCustomerURL": "https://www.santanderconsumer.no/billan-og-fritidslan",
-        "changeBankURL": "https://www.santanderconsumer.no/billan-og-fritidslan",
-        "changeBankEmail": "sparing@santander.no",
-        "contactURL": "https://www.santanderconsumer.no/billan-og-fritidslan",
-        "haggleEmail": "sparing@santander.no",
-        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
-        "smallLoansUrl": [
-          "https://www.santanderconsumer.no/billan-og-fritidslan/batlan/batlan-priser-og-betingelser",
-          "https://www.santanderconsumer.no/billan-og-fritidslan/caravanlan/caravanlan-priser-og-betingelser",
-          "https://www.santanderconsumer.no/billan-og-fritidslan/snoscooteratv-lan/sok-om-snoscooteratv/kalkulator?_gl=1*i2olpl*_up*MQ..*_ga*ODQyNjMzMzA1LjE3NTU4NTM1Njc.*_ga_7J118R96W7*czE3NTU4NTM1NjckbzEkZzAkdDE3NTU4NTM1NjckajYwJGwwJGgxNzIwODM4MTcz",
-          "https://www.santanderconsumer.no/billan-og-fritidslan/",
-          "https://www.santanderconsumer.no/billan-og-fritidslan/sok-billan/priser-og-betingelser-billaan/",
-          "https://www.santanderconsumer.no/lan/forbrukslan/",
-          "https://www.santanderconsumer.no/lan/priser-og-betingelser-forbrukslan",
-          "https://www.santanderconsumer.no/billan-og-fritidslan/mc-lan/sok-om-mc/kalkulator?_gl=1*12hao2j*_up*MQ..*_ga*MjE0NDU5MTUzLjE3NTEyODQyODE.*_ga_7J118R96W7*czE3NTEyODQyODAkbzEkZzEkdDE3NTEyODUxMjkkajYwJGwwJGgxMjgyNDUzMDQ3",
-          "https://www.santanderconsumer.no/billan-og-fritidslan/mc-lan/mc-lan-priser-og-betingelser",
-          "https://www.santanderconsumer.no/billan-og-fritidslan/snoscooteratv-lan/atv-og-snoscooterlan-priser-og-betingelser",
-          "https://www.santanderconsumer.no/billan-og-fritidslan/sok-billan/priser-og-betingelser-for-billan"
-        ],
-        "smallLoansDailyCheck": true,
-        "smallLoansDynamicPage": true,
-        "mortgageUrl": [],
-        "mortgageDailyCheck": false,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [],
-        "creditcardDailyCheck": false,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [],
-        "dailyBankingDailyCheck": false,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://www.santanderconsumer.no/sparing/priser-og-betingelser/"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": true,
-        "marketRegionLoans": "NationWide",
-        "marketRegionInfo": "Santander Consumer Bank AS driver virksomhet innen bilfinansiering, kredittkort og forbrukslån. Selskapet er ledende i Norge innen bilfinansiering med betydelig virksomhet i Sverige, Finland og Danmark. \r\n\r\n",
-        "marketRegionDeposits": "NationWide",
-        "marketRegionDepositsInfo": "Santander Consumer Bank AS driver virksomhet innen bilfinansiering, kredittkort og forbrukslån. Selskapet er ledende i Norge innen bilfinansiering med betydelig virksomhet i Sverige, Finland og Danmark. \r\n\r\n",
-        "bankHasOwnATM": false,
-        "plcRetriggerAt": "2026-12-01T12:53:51.774Z",
-        "company": {
-          "id": 50,
-          "deletedAt": null,
-          "modifiedAt": "2026-12-01T12:53:34.641Z",
-          "createdAt": "2025-10-14T11:13:32.509Z",
-          "slug": "santander_consumer_bank_as",
-          "organizationNumber": "983521592",
-          "url": "https://www.santanderconsumer.no",
-          "name": "Santander Consumer Bank AS",
-          "addressId": 50,
-          "phone": "+47 21 08 30 00",
-          "modifiedBy": "Elin",
-          "leverandorId": null,
-          "activeFrom": null,
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": true,
-          "validationErrors": [
-            {
-              "code": "custom",
-              "path": [
-                "bankCompany",
-                "mortgageUrl"
-              ],
-              "message": "Boliglån prisliste URL må fylles ut når daglig kontroll av prisliste er ja"
-            },
-            {
-              "code": "custom",
-              "path": [
-                "bankCompany",
-                "creditcardUrl"
-              ],
-              "message": "Kredittkort prisliste URL må fylles ut når daglig kontroll av prisliste er ja"
-            },
-            {
-              "code": "custom",
-              "path": [
-                "bankCompany",
-                "dailyBankingUrl"
-              ],
-              "message": "Brukskonto prisliste URL må fylles ut når daglig kontroll av prisliste er ja"
-            }
-          ]
-        }
-      },
-      "productType": {
-        "id": 10,
-        "name": "Bankinnskudd",
-        "category": "bank"
-      },
-      "type": "DepositAccount",
-      "accountType": 1,
-      "requiresCard": false,
-      "maximumDeposit": 0,
-      "minimumDeposit": 0,
-      "intervalAccount": "rente pr intervall",
-      "intervalAccountData": [
-        {
-          "nominalInterestRate": 4.5537,
-          "thresholdInterestRate": 0
-        },
-        {
-          "nominalInterestRate": 4.3617,
-          "thresholdInterestRate": 500000
-        }
-      ],
-      "capitalizationPeriod": 1,
-      "requiresMonthlySavingsAgreement": false
-    },
-    "effectiveInterestRateRaw": 4.650266119893698,
-    "interestAmountRaw": 6975,
-    "totalAmountRaw": 156975,
-    "effectiveInterestRate": 4.65,
-    "interestAmount": 6975,
-    "totalAmount": 156975,
-    "interestRateChangedAt": "2026-11-25T23:00:00.000Z"
-  },
-  {
-    "id": 166515,
-    "firstVersionId": 122147,
-    "oldProductId": 318762,
-    "name": "Høyrentekonto Pluss",
-    "companyId": 50,
-    "companyName": "Santander Consumer Bank AS",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": false,
-    "validFrom": "2026-11-25T23:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [],
-      "id": 166515,
-      "bankCompanyId": 50,
-      "productTypeId": 10,
-      "name": "Høyrentekonto Pluss",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": false,
-      "isSalaryRequired": false,
-      "isCurrentVersion": true,
-      "createdAt": "2026-11-25T09:02:27.740Z",
-      "createdBy": "Øystein",
-      "deletedAt": null,
-      "modifiedAt": "2026-11-27T08:48:47.306Z",
-      "modifiedBy": "Øystein",
-      "publishFrom": "2026-11-25T23:00:00.000Z",
-      "publishTo": null,
-      "isLatestVersion": false,
-      "otherConditions": "Høyrentekonto Pluss i Santander Consumer Bank AS er en innskuddskonto med gode betingelser. Renten kapitaliseres månedlig. Konti opprettes kun for myndige privatpersoner over 18 år. Innskudd til konto kan kun skje ved overføring/betaling fra konto i annen norsk bank der kontohavers 12-sifrede kontonummer i Santander Consumer Bank AS angis som KID. Uttak kan kun skje til en konto i annen norsk bank, og må bestilles 31 dager i forveien. Vi gjør oppmerksom på at andre banker kan ha gebyrer på sine tjenester. Overfører du penger til din Høyrentekonto Pluss hos oss, kan din bank ta gebyr for dette.  Som norsk bank er Santander Consumer Bank AS medlem i Bankenes sikringsfond som dekker innskudd inntil 2 millioner kroner per kunde. Kontoåpnings-/avslutningsgebyr og uttaksgebyr i Santander Consumer Bank AS er kr 0,-. Skal penger overføres før notifisert periode på 31 dager vil det tilkomme et gebyr på 2 %, eller minimum kr. 1 000 av uttaksbeløpet.",
-      "ageFrom": 18,
-      "ageTo": 100,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": true,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": [
-        {
-          "code": "invalid_type",
-          "path": [
-            "requiresYearlyFeeWithoutCard"
-          ],
-          "message": "Invalid input: expected nonoptional, received undefined",
-          "expected": "nonoptional"
-        }
-      ],
-      "plcLastCheckedAt": "2026-12-21T17:06:51.042Z",
-      "bankCompany": {
-        "id": 50,
-        "fax": "+47 21 08 33 68",
-        "email": "sparing@santander.no",
-        "becomeCustomerURL": "https://www.santanderconsumer.no/billan-og-fritidslan",
-        "changeBankURL": "https://www.santanderconsumer.no/billan-og-fritidslan",
-        "changeBankEmail": "sparing@santander.no",
-        "contactURL": "https://www.santanderconsumer.no/billan-og-fritidslan",
-        "haggleEmail": "sparing@santander.no",
-        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
-        "smallLoansUrl": [
-          "https://www.santanderconsumer.no/billan-og-fritidslan/batlan/batlan-priser-og-betingelser",
-          "https://www.santanderconsumer.no/billan-og-fritidslan/caravanlan/caravanlan-priser-og-betingelser",
-          "https://www.santanderconsumer.no/billan-og-fritidslan/snoscooteratv-lan/sok-om-snoscooteratv/kalkulator?_gl=1*i2olpl*_up*MQ..*_ga*ODQyNjMzMzA1LjE3NTU4NTM1Njc.*_ga_7J118R96W7*czE3NTU4NTM1NjckbzEkZzAkdDE3NTU4NTM1NjckajYwJGwwJGgxNzIwODM4MTcz",
-          "https://www.santanderconsumer.no/billan-og-fritidslan/",
-          "https://www.santanderconsumer.no/billan-og-fritidslan/sok-billan/priser-og-betingelser-billaan/",
-          "https://www.santanderconsumer.no/lan/forbrukslan/",
-          "https://www.santanderconsumer.no/lan/priser-og-betingelser-forbrukslan",
-          "https://www.santanderconsumer.no/billan-og-fritidslan/mc-lan/sok-om-mc/kalkulator?_gl=1*12hao2j*_up*MQ..*_ga*MjE0NDU5MTUzLjE3NTEyODQyODE.*_ga_7J118R96W7*czE3NTEyODQyODAkbzEkZzEkdDE3NTEyODUxMjkkajYwJGwwJGgxMjgyNDUzMDQ3",
-          "https://www.santanderconsumer.no/billan-og-fritidslan/mc-lan/mc-lan-priser-og-betingelser",
-          "https://www.santanderconsumer.no/billan-og-fritidslan/snoscooteratv-lan/atv-og-snoscooterlan-priser-og-betingelser",
-          "https://www.santanderconsumer.no/billan-og-fritidslan/sok-billan/priser-og-betingelser-for-billan"
-        ],
-        "smallLoansDailyCheck": true,
-        "smallLoansDynamicPage": true,
-        "mortgageUrl": [],
-        "mortgageDailyCheck": false,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [],
-        "creditcardDailyCheck": false,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [],
-        "dailyBankingDailyCheck": false,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://www.santanderconsumer.no/sparing/priser-og-betingelser/"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": true,
-        "marketRegionLoans": "NationWide",
-        "marketRegionInfo": "Santander Consumer Bank AS driver virksomhet innen bilfinansiering, kredittkort og forbrukslån. Selskapet er ledende i Norge innen bilfinansiering med betydelig virksomhet i Sverige, Finland og Danmark. \r\n\r\n",
-        "marketRegionDeposits": "NationWide",
-        "marketRegionDepositsInfo": "Santander Consumer Bank AS driver virksomhet innen bilfinansiering, kredittkort og forbrukslån. Selskapet er ledende i Norge innen bilfinansiering med betydelig virksomhet i Sverige, Finland og Danmark. \r\n\r\n",
-        "bankHasOwnATM": false,
-        "plcRetriggerAt": "2026-12-01T12:53:51.774Z",
-        "company": {
-          "id": 50,
-          "deletedAt": null,
-          "modifiedAt": "2026-12-01T12:53:34.641Z",
-          "createdAt": "2025-10-14T11:13:32.509Z",
-          "slug": "santander_consumer_bank_as",
-          "organizationNumber": "983521592",
-          "url": "https://www.santanderconsumer.no",
-          "name": "Santander Consumer Bank AS",
-          "addressId": 50,
-          "phone": "+47 21 08 30 00",
-          "modifiedBy": "Elin",
-          "leverandorId": null,
-          "activeFrom": null,
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": true,
-          "validationErrors": [
-            {
-              "code": "custom",
-              "path": [
-                "bankCompany",
-                "mortgageUrl"
-              ],
-              "message": "Boliglån prisliste URL må fylles ut når daglig kontroll av prisliste er ja"
-            },
-            {
-              "code": "custom",
-              "path": [
-                "bankCompany",
-                "creditcardUrl"
-              ],
-              "message": "Kredittkort prisliste URL må fylles ut når daglig kontroll av prisliste er ja"
-            },
-            {
-              "code": "custom",
-              "path": [
-                "bankCompany",
-                "dailyBankingUrl"
-              ],
-              "message": "Brukskonto prisliste URL må fylles ut når daglig kontroll av prisliste er ja"
-            }
-          ]
-        }
-      },
-      "productType": {
-        "id": 10,
-        "name": "Bankinnskudd",
-        "category": "bank"
-      },
-      "type": "DepositAccount",
-      "accountType": 2,
-      "requiresCard": false,
-      "maximumDeposit": 0,
-      "minimumDeposit": 0,
-      "intervalAccount": "rente pr intervall",
-      "intervalAccountData": [
-        {
-          "nominalInterestRate": 4.6975,
-          "thresholdInterestRate": 0
-        },
-        {
-          "nominalInterestRate": 4.5058,
-          "thresholdInterestRate": 500000
-        }
-      ],
-      "capitalizationPeriod": 1,
-      "requiresMonthlySavingsAgreement": false
-    },
-    "effectiveInterestRateRaw": 4.800491520794825,
-    "interestAmountRaw": 7201,
-    "totalAmountRaw": 157201,
-    "effectiveInterestRate": 4.8,
-    "interestAmount": 7201,
-    "totalAmount": 157201,
-    "interestRateChangedAt": "2026-11-25T23:00:00.000Z"
-  },
-  {
     "id": 166526,
     "firstVersionId": 109647,
     "oldProductId": 8634,
     "name": "Depositumskonto",
     "companyId": 306,
-    "companyName": "NORDEA BANK ABP, FILIAL I NORGE",
+    "companyName": "NORDEA BANK ABP NUF",
     "isPackageRequired": false,
     "isSpecificPackageOrCustomerProgramRequired": false,
     "isMembershipRequired": false,
@@ -88222,7 +87864,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:23:48.343Z",
+      "plcLastCheckedAt": "2026-12-22T17:05:35.907Z",
       "bankCompany": {
         "id": 306,
         "fax": "22484050",
@@ -88284,15 +87926,15 @@
         "company": {
           "id": 306,
           "deletedAt": null,
-          "modifiedAt": "2026-05-11T07:57:57.899Z",
+          "modifiedAt": "2026-12-22T15:03:22.906Z",
           "createdAt": "2025-10-14T11:13:33.962Z",
-          "slug": "nordea_bank_abp,_filial_i_norge",
+          "slug": "nordea_bank_abp_nuf",
           "organizationNumber": "920058817",
           "url": "https://www.nordea.no",
-          "name": "NORDEA BANK ABP, FILIAL I NORGE",
+          "name": "NORDEA BANK ABP NUF",
           "addressId": 306,
           "phone": "232 06001",
-          "modifiedBy": "Külli",
+          "modifiedBy": "Anne Lise",
           "leverandorId": null,
           "activeFrom": null,
           "activeTo": null,
@@ -88340,7 +87982,7 @@
     "oldProductId": 816134,
     "name": "BufferSpar",
     "companyId": 306,
-    "companyName": "NORDEA BANK ABP, FILIAL I NORGE",
+    "companyName": "NORDEA BANK ABP NUF",
     "isPackageRequired": false,
     "isSpecificPackageOrCustomerProgramRequired": false,
     "isMembershipRequired": false,
@@ -88389,7 +88031,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:23:48.343Z",
+      "plcLastCheckedAt": "2026-12-22T17:05:35.907Z",
       "bankCompany": {
         "id": 306,
         "fax": "22484050",
@@ -88451,15 +88093,15 @@
         "company": {
           "id": 306,
           "deletedAt": null,
-          "modifiedAt": "2026-05-11T07:57:57.899Z",
+          "modifiedAt": "2026-12-22T15:03:22.906Z",
           "createdAt": "2025-10-14T11:13:33.962Z",
-          "slug": "nordea_bank_abp,_filial_i_norge",
+          "slug": "nordea_bank_abp_nuf",
           "organizationNumber": "920058817",
           "url": "https://www.nordea.no",
-          "name": "NORDEA BANK ABP, FILIAL I NORGE",
+          "name": "NORDEA BANK ABP NUF",
           "addressId": 306,
           "phone": "232 06001",
-          "modifiedBy": "Külli",
+          "modifiedBy": "Anne Lise",
           "leverandorId": null,
           "activeFrom": null,
           "activeTo": null,
@@ -88506,7 +88148,7 @@
     "oldProductId": 102790,
     "name": "Boligsparing for ungdom (BSU)",
     "companyId": 306,
-    "companyName": "NORDEA BANK ABP, FILIAL I NORGE",
+    "companyName": "NORDEA BANK ABP NUF",
     "isPackageRequired": false,
     "isSpecificPackageOrCustomerProgramRequired": false,
     "isMembershipRequired": false,
@@ -88555,7 +88197,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:23:48.343Z",
+      "plcLastCheckedAt": "2026-12-22T17:05:35.907Z",
       "bankCompany": {
         "id": 306,
         "fax": "22484050",
@@ -88617,15 +88259,15 @@
         "company": {
           "id": 306,
           "deletedAt": null,
-          "modifiedAt": "2026-05-11T07:57:57.899Z",
+          "modifiedAt": "2026-12-22T15:03:22.906Z",
           "createdAt": "2025-10-14T11:13:33.962Z",
-          "slug": "nordea_bank_abp,_filial_i_norge",
+          "slug": "nordea_bank_abp_nuf",
           "organizationNumber": "920058817",
           "url": "https://www.nordea.no",
-          "name": "NORDEA BANK ABP, FILIAL I NORGE",
+          "name": "NORDEA BANK ABP NUF",
           "addressId": 306,
           "phone": "232 06001",
-          "modifiedBy": "Külli",
+          "modifiedBy": "Anne Lise",
           "leverandorId": null,
           "activeFrom": null,
           "activeTo": null,
@@ -90239,7 +89881,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:02:46.432Z",
+      "plcLastCheckedAt": "2026-12-22T17:12:11.495Z",
       "bankCompany": {
         "id": 359,
         "fax": "",
@@ -90858,7 +90500,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:02:46.432Z",
+      "plcLastCheckedAt": "2026-12-22T17:12:11.495Z",
       "bankCompany": {
         "id": 359,
         "fax": "",
@@ -91166,7 +90808,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:02:46.432Z",
+      "plcLastCheckedAt": "2026-12-22T17:12:11.495Z",
       "bankCompany": {
         "id": 359,
         "fax": "",
@@ -92094,7 +91736,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-19T17:08:28.631Z",
+      "plcLastCheckedAt": "2026-12-22T17:14:45.981Z",
       "bankCompany": {
         "id": 344,
         "fax": "",
@@ -92254,7 +91896,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-19T17:08:28.631Z",
+      "plcLastCheckedAt": "2026-12-22T17:14:45.981Z",
       "bankCompany": {
         "id": 344,
         "fax": "",
@@ -92409,7 +92051,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-19T17:08:28.631Z",
+      "plcLastCheckedAt": "2026-12-22T17:14:45.981Z",
       "bankCompany": {
         "id": 344,
         "fax": "",
@@ -92561,7 +92203,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-19T17:08:28.631Z",
+      "plcLastCheckedAt": "2026-12-22T17:14:45.981Z",
       "bankCompany": {
         "id": 344,
         "fax": "",
@@ -92713,7 +92355,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-19T17:08:28.631Z",
+      "plcLastCheckedAt": "2026-12-22T17:14:45.981Z",
       "bankCompany": {
         "id": 344,
         "fax": "",
@@ -92877,7 +92519,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-19T17:08:28.631Z",
+      "plcLastCheckedAt": "2026-12-22T17:14:45.981Z",
       "bankCompany": {
         "id": 344,
         "fax": "",
@@ -94137,7 +93779,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:23:17.410Z",
+      "plcLastCheckedAt": "2026-12-22T17:11:16.565Z",
       "bankCompany": {
         "id": 280,
         "fax": "32023901",
@@ -94289,7 +93931,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:23:17.410Z",
+      "plcLastCheckedAt": "2026-12-22T17:11:16.565Z",
       "bankCompany": {
         "id": 280,
         "fax": "32023901",
@@ -94445,7 +94087,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:23:17.410Z",
+      "plcLastCheckedAt": "2026-12-22T17:11:16.565Z",
       "bankCompany": {
         "id": 280,
         "fax": "32023901",
@@ -94596,7 +94238,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:23:17.410Z",
+      "plcLastCheckedAt": "2026-12-22T17:11:16.565Z",
       "bankCompany": {
         "id": 280,
         "fax": "32023901",
@@ -94748,7 +94390,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:23:17.410Z",
+      "plcLastCheckedAt": "2026-12-22T17:11:16.565Z",
       "bankCompany": {
         "id": 280,
         "fax": "32023901",
@@ -94903,7 +94545,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:23:17.410Z",
+      "plcLastCheckedAt": "2026-12-22T17:11:16.565Z",
       "bankCompany": {
         "id": 280,
         "fax": "32023901",
@@ -99186,7 +98828,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T17:09:23.986Z",
+      "plcLastCheckedAt": "2026-12-22T17:14:24.776Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -102045,7 +101687,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T00:02:31.374Z",
+      "plcLastCheckedAt": "2026-12-22T17:10:15.706Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -102197,7 +101839,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T00:02:31.374Z",
+      "plcLastCheckedAt": "2026-12-22T17:10:15.706Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -102361,7 +102003,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T00:02:31.374Z",
+      "plcLastCheckedAt": "2026-12-22T17:10:15.706Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -102517,7 +102159,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T00:02:31.374Z",
+      "plcLastCheckedAt": "2026-12-22T17:10:15.706Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -102672,7 +102314,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T00:02:31.374Z",
+      "plcLastCheckedAt": "2026-12-22T17:10:15.706Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -102823,7 +102465,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-21T00:02:31.374Z",
+      "plcLastCheckedAt": "2026-12-22T17:10:15.706Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -108416,7 +108058,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-21T17:27:26.433Z",
+      "plcLastCheckedAt": "2026-12-22T17:28:53.659Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -108560,7 +108202,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-21T17:27:26.433Z",
+      "plcLastCheckedAt": "2026-12-22T17:28:53.659Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -108711,7 +108353,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-21T17:27:26.433Z",
+      "plcLastCheckedAt": "2026-12-22T17:28:53.659Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -108855,7 +108497,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-21T17:27:26.433Z",
+      "plcLastCheckedAt": "2026-12-22T17:28:53.659Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -109011,7 +108653,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-21T17:27:26.433Z",
+      "plcLastCheckedAt": "2026-12-22T17:28:53.659Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -109155,7 +108797,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-21T17:27:26.433Z",
+      "plcLastCheckedAt": "2026-12-22T17:28:53.659Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -110466,7 +110108,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-19T17:03:52.215Z",
+      "plcLastCheckedAt": "2026-12-22T17:13:59.259Z",
       "bankCompany": {
         "id": 264,
         "fax": "23 00 08 47",
@@ -110614,7 +110256,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-19T17:03:52.215Z",
+      "plcLastCheckedAt": "2026-12-22T17:13:59.259Z",
       "bankCompany": {
         "id": 264,
         "fax": "23 00 08 47",
@@ -110765,7 +110407,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-19T17:03:52.215Z",
+      "plcLastCheckedAt": "2026-12-22T17:13:59.259Z",
       "bankCompany": {
         "id": 264,
         "fax": "23 00 08 47",
@@ -111619,7 +111261,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-17T17:02:39.610Z",
+      "plcLastCheckedAt": "2026-12-22T17:12:18.748Z",
       "bankCompany": {
         "id": 145,
         "fax": "",
@@ -111757,7 +111399,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-17T17:02:39.610Z",
+      "plcLastCheckedAt": "2026-12-22T17:12:18.748Z",
       "bankCompany": {
         "id": 145,
         "fax": "",
@@ -115779,6 +115421,338 @@
     "interestRateChangedAt": "2026-12-17T23:00:00.000Z"
   },
   {
+    "id": 167674,
+    "firstVersionId": 122147,
+    "oldProductId": 318762,
+    "name": "Høyrentekonto Pluss",
+    "companyId": 50,
+    "companyName": "Santander Consumer Bank AS",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-20T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 167674,
+      "bankCompanyId": 50,
+      "productTypeId": 10,
+      "name": "Høyrentekonto Pluss",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-12-18T11:27:33.186Z",
+      "createdBy": "Øystein",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-22T11:20:00.188Z",
+      "modifiedBy": "Øystein",
+      "publishFrom": "2026-12-20T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "Høyrentekonto Pluss i Santander Consumer Bank AS er en innskuddskonto med gode betingelser. Renten kapitaliseres månedlig. Konti opprettes kun for myndige privatpersoner over 18 år. Innskudd til konto kan kun skje ved overføring/betaling fra konto i annen norsk bank der kontohavers 12-sifrede kontonummer i Santander Consumer Bank AS angis som KID. Uttak kan kun skje til en konto i annen norsk bank, og må bestilles 31 dager i forveien. Vi gjør oppmerksom på at andre banker kan ha gebyrer på sine tjenester. Overfører du penger til din Høyrentekonto Pluss hos oss, kan din bank ta gebyr for dette.  Som norsk bank er Santander Consumer Bank AS medlem i Bankenes sikringsfond som dekker innskudd inntil 2 millioner kroner per kunde. Kontoåpnings-/avslutningsgebyr og uttaksgebyr i Santander Consumer Bank AS er kr 0,-. Skal penger overføres før notifisert periode på 31 dager vil det tilkomme et gebyr på 2 %, eller minimum kr. 1 000 av uttaksbeløpet.",
+      "ageFrom": 18,
+      "ageTo": 100,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": true,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": "2026-12-22T17:08:06.549Z",
+      "bankCompany": {
+        "id": 50,
+        "fax": "+47 21 08 33 68",
+        "email": "sparing@santander.no",
+        "becomeCustomerURL": "https://www.santanderconsumer.no/billan-og-fritidslan",
+        "changeBankURL": "https://www.santanderconsumer.no/billan-og-fritidslan",
+        "changeBankEmail": "sparing@santander.no",
+        "contactURL": "https://www.santanderconsumer.no/billan-og-fritidslan",
+        "haggleEmail": "sparing@santander.no",
+        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
+        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
+        "smallLoansUrl": [
+          "https://www.santanderconsumer.no/billan-og-fritidslan/batlan/batlan-priser-og-betingelser",
+          "https://www.santanderconsumer.no/billan-og-fritidslan/caravanlan/caravanlan-priser-og-betingelser",
+          "https://www.santanderconsumer.no/billan-og-fritidslan/snoscooteratv-lan/sok-om-snoscooteratv/kalkulator?_gl=1*i2olpl*_up*MQ..*_ga*ODQyNjMzMzA1LjE3NTU4NTM1Njc.*_ga_7J118R96W7*czE3NTU4NTM1NjckbzEkZzAkdDE3NTU4NTM1NjckajYwJGwwJGgxNzIwODM4MTcz",
+          "https://www.santanderconsumer.no/billan-og-fritidslan/",
+          "https://www.santanderconsumer.no/billan-og-fritidslan/sok-billan/priser-og-betingelser-billaan/",
+          "https://www.santanderconsumer.no/lan/forbrukslan/",
+          "https://www.santanderconsumer.no/lan/priser-og-betingelser-forbrukslan",
+          "https://www.santanderconsumer.no/billan-og-fritidslan/mc-lan/sok-om-mc/kalkulator?_gl=1*12hao2j*_up*MQ..*_ga*MjE0NDU5MTUzLjE3NTEyODQyODE.*_ga_7J118R96W7*czE3NTEyODQyODAkbzEkZzEkdDE3NTEyODUxMjkkajYwJGwwJGgxMjgyNDUzMDQ3",
+          "https://www.santanderconsumer.no/billan-og-fritidslan/mc-lan/mc-lan-priser-og-betingelser",
+          "https://www.santanderconsumer.no/billan-og-fritidslan/snoscooteratv-lan/atv-og-snoscooterlan-priser-og-betingelser",
+          "https://www.santanderconsumer.no/billan-og-fritidslan/sok-billan/priser-og-betingelser-for-billan"
+        ],
+        "smallLoansDailyCheck": true,
+        "smallLoansDynamicPage": true,
+        "mortgageUrl": [],
+        "mortgageDailyCheck": false,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [],
+        "creditcardDailyCheck": false,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [],
+        "dailyBankingDailyCheck": false,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://www.santanderconsumer.no/sparing/priser-og-betingelser/"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": true,
+        "marketRegionLoans": "NationWide",
+        "marketRegionInfo": "Santander Consumer Bank AS driver virksomhet innen bilfinansiering, kredittkort og forbrukslån. Selskapet er ledende i Norge innen bilfinansiering med betydelig virksomhet i Sverige, Finland og Danmark. \r\n\r\n",
+        "marketRegionDeposits": "NationWide",
+        "marketRegionDepositsInfo": "Santander Consumer Bank AS driver virksomhet innen bilfinansiering, kredittkort og forbrukslån. Selskapet er ledende i Norge innen bilfinansiering med betydelig virksomhet i Sverige, Finland og Danmark. \r\n\r\n",
+        "bankHasOwnATM": false,
+        "plcRetriggerAt": "2026-12-01T12:53:51.774Z",
+        "company": {
+          "id": 50,
+          "deletedAt": null,
+          "modifiedAt": "2026-12-01T12:53:34.641Z",
+          "createdAt": "2025-10-14T11:13:32.509Z",
+          "slug": "santander_consumer_bank_as",
+          "organizationNumber": "983521592",
+          "url": "https://www.santanderconsumer.no",
+          "name": "Santander Consumer Bank AS",
+          "addressId": 50,
+          "phone": "+47 21 08 30 00",
+          "modifiedBy": "Elin",
+          "leverandorId": null,
+          "activeFrom": null,
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": [
+            {
+              "code": "custom",
+              "path": [
+                "bankCompany",
+                "mortgageUrl"
+              ],
+              "message": "Boliglån prisliste URL må fylles ut når daglig kontroll av prisliste er ja"
+            },
+            {
+              "code": "custom",
+              "path": [
+                "bankCompany",
+                "creditcardUrl"
+              ],
+              "message": "Kredittkort prisliste URL må fylles ut når daglig kontroll av prisliste er ja"
+            },
+            {
+              "code": "custom",
+              "path": [
+                "bankCompany",
+                "dailyBankingUrl"
+              ],
+              "message": "Brukskonto prisliste URL må fylles ut når daglig kontroll av prisliste er ja"
+            }
+          ]
+        }
+      },
+      "productType": {
+        "id": 10,
+        "name": "Bankinnskudd",
+        "category": "bank"
+      },
+      "type": "DepositAccount",
+      "accountType": 2,
+      "requiresCard": false,
+      "maximumDeposit": 0,
+      "minimumDeposit": 0,
+      "intervalAccount": "rente fra første krone",
+      "intervalAccountData": [
+        {
+          "nominalInterestRate": 4.6975,
+          "thresholdInterestRate": 0
+        }
+      ],
+      "capitalizationPeriod": 1,
+      "requiresMonthlySavingsAgreement": false
+    },
+    "effectiveInterestRateRaw": 4.800491520794825,
+    "interestAmountRaw": 7201,
+    "totalAmountRaw": 157201,
+    "effectiveInterestRate": 4.8,
+    "interestAmount": 7201,
+    "totalAmount": 157201,
+    "interestRateChangedAt": "2026-11-25T23:00:00.000Z"
+  },
+  {
+    "id": 167675,
+    "firstVersionId": 141568,
+    "oldProductId": 221260,
+    "name": "Høyrentekonto",
+    "companyId": 50,
+    "companyName": "Santander Consumer Bank AS",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-20T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 167675,
+      "bankCompanyId": 50,
+      "productTypeId": 10,
+      "name": "Høyrentekonto",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-12-18T11:29:09.443Z",
+      "createdBy": "Øystein",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-22T11:20:14.203Z",
+      "modifiedBy": "Øystein",
+      "publishFrom": "2026-12-20T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "Høyrentekonto i Santander Consumer Bank AS er en innskuddskonto med meget gode betingelser. Renten kapitaliseres månedlig. Konti opprettes kun for myndige privatpersoner over 18 år. Innskudd til konto kan kun skje ved overføring/betaling fra konto i annen norsk bank der kontohavers 12-sifrede kontonummer i Santander Consumer Bank AS angis som KID. Uttak kan kun skje til en konto i annen norsk bank. Vi gjør oppmerksom på at andre banker kan ha gebyrer på sine tjenester. Overfører du penger til din Høyrentekonto hos Santander, kan din bank ta gebyr for dette. Som norsk bank er Santander Consumer Bank AS medlem i Bankenes sikringsfond som dekker innskudd inntil 2 millioner kroner per kunde. Kontoåpnings-/avslutningsgebyr og uttaksgebyr i Santander Consumer Bank AS er kr 0,-.",
+      "ageFrom": 18,
+      "ageTo": 100,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": true,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": "2026-12-22T17:08:06.549Z",
+      "bankCompany": {
+        "id": 50,
+        "fax": "+47 21 08 33 68",
+        "email": "sparing@santander.no",
+        "becomeCustomerURL": "https://www.santanderconsumer.no/billan-og-fritidslan",
+        "changeBankURL": "https://www.santanderconsumer.no/billan-og-fritidslan",
+        "changeBankEmail": "sparing@santander.no",
+        "contactURL": "https://www.santanderconsumer.no/billan-og-fritidslan",
+        "haggleEmail": "sparing@santander.no",
+        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
+        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no\r\n",
+        "smallLoansUrl": [
+          "https://www.santanderconsumer.no/billan-og-fritidslan/batlan/batlan-priser-og-betingelser",
+          "https://www.santanderconsumer.no/billan-og-fritidslan/caravanlan/caravanlan-priser-og-betingelser",
+          "https://www.santanderconsumer.no/billan-og-fritidslan/snoscooteratv-lan/sok-om-snoscooteratv/kalkulator?_gl=1*i2olpl*_up*MQ..*_ga*ODQyNjMzMzA1LjE3NTU4NTM1Njc.*_ga_7J118R96W7*czE3NTU4NTM1NjckbzEkZzAkdDE3NTU4NTM1NjckajYwJGwwJGgxNzIwODM4MTcz",
+          "https://www.santanderconsumer.no/billan-og-fritidslan/",
+          "https://www.santanderconsumer.no/billan-og-fritidslan/sok-billan/priser-og-betingelser-billaan/",
+          "https://www.santanderconsumer.no/lan/forbrukslan/",
+          "https://www.santanderconsumer.no/lan/priser-og-betingelser-forbrukslan",
+          "https://www.santanderconsumer.no/billan-og-fritidslan/mc-lan/sok-om-mc/kalkulator?_gl=1*12hao2j*_up*MQ..*_ga*MjE0NDU5MTUzLjE3NTEyODQyODE.*_ga_7J118R96W7*czE3NTEyODQyODAkbzEkZzEkdDE3NTEyODUxMjkkajYwJGwwJGgxMjgyNDUzMDQ3",
+          "https://www.santanderconsumer.no/billan-og-fritidslan/mc-lan/mc-lan-priser-og-betingelser",
+          "https://www.santanderconsumer.no/billan-og-fritidslan/snoscooteratv-lan/atv-og-snoscooterlan-priser-og-betingelser",
+          "https://www.santanderconsumer.no/billan-og-fritidslan/sok-billan/priser-og-betingelser-for-billan"
+        ],
+        "smallLoansDailyCheck": true,
+        "smallLoansDynamicPage": true,
+        "mortgageUrl": [],
+        "mortgageDailyCheck": false,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [],
+        "creditcardDailyCheck": false,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [],
+        "dailyBankingDailyCheck": false,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://www.santanderconsumer.no/sparing/priser-og-betingelser/"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": true,
+        "marketRegionLoans": "NationWide",
+        "marketRegionInfo": "Santander Consumer Bank AS driver virksomhet innen bilfinansiering, kredittkort og forbrukslån. Selskapet er ledende i Norge innen bilfinansiering med betydelig virksomhet i Sverige, Finland og Danmark. \r\n\r\n",
+        "marketRegionDeposits": "NationWide",
+        "marketRegionDepositsInfo": "Santander Consumer Bank AS driver virksomhet innen bilfinansiering, kredittkort og forbrukslån. Selskapet er ledende i Norge innen bilfinansiering med betydelig virksomhet i Sverige, Finland og Danmark. \r\n\r\n",
+        "bankHasOwnATM": false,
+        "plcRetriggerAt": "2026-12-01T12:53:51.774Z",
+        "company": {
+          "id": 50,
+          "deletedAt": null,
+          "modifiedAt": "2026-12-01T12:53:34.641Z",
+          "createdAt": "2025-10-14T11:13:32.509Z",
+          "slug": "santander_consumer_bank_as",
+          "organizationNumber": "983521592",
+          "url": "https://www.santanderconsumer.no",
+          "name": "Santander Consumer Bank AS",
+          "addressId": 50,
+          "phone": "+47 21 08 30 00",
+          "modifiedBy": "Elin",
+          "leverandorId": null,
+          "activeFrom": null,
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": [
+            {
+              "code": "custom",
+              "path": [
+                "bankCompany",
+                "mortgageUrl"
+              ],
+              "message": "Boliglån prisliste URL må fylles ut når daglig kontroll av prisliste er ja"
+            },
+            {
+              "code": "custom",
+              "path": [
+                "bankCompany",
+                "creditcardUrl"
+              ],
+              "message": "Kredittkort prisliste URL må fylles ut når daglig kontroll av prisliste er ja"
+            },
+            {
+              "code": "custom",
+              "path": [
+                "bankCompany",
+                "dailyBankingUrl"
+              ],
+              "message": "Brukskonto prisliste URL må fylles ut når daglig kontroll av prisliste er ja"
+            }
+          ]
+        }
+      },
+      "productType": {
+        "id": 10,
+        "name": "Bankinnskudd",
+        "category": "bank"
+      },
+      "type": "DepositAccount",
+      "accountType": 1,
+      "requiresCard": false,
+      "maximumDeposit": 0,
+      "minimumDeposit": 0,
+      "intervalAccount": "rente fra første krone",
+      "intervalAccountData": [
+        {
+          "nominalInterestRate": 4.5537,
+          "thresholdInterestRate": 0
+        }
+      ],
+      "capitalizationPeriod": 1,
+      "requiresMonthlySavingsAgreement": false
+    },
+    "effectiveInterestRateRaw": 4.650266119893698,
+    "interestAmountRaw": 6975,
+    "totalAmountRaw": 156975,
+    "effectiveInterestRate": 4.65,
+    "interestAmount": 6975,
+    "totalAmount": 156975,
+    "interestRateChangedAt": "2026-11-25T23:00:00.000Z"
+  },
+  {
     "id": 167705,
     "firstVersionId": 142136,
     "oldProductId": 3648530,
@@ -115824,7 +115798,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-21T00:02:31.374Z",
+      "plcLastCheckedAt": "2026-12-22T17:10:15.706Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -115967,7 +115941,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-21T00:02:31.374Z",
+      "plcLastCheckedAt": "2026-12-22T17:10:15.706Z",
       "bankCompany": {
         "id": 89,
         "fax": "",
@@ -116110,7 +116084,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-21T17:02:46.432Z",
+      "plcLastCheckedAt": "2026-12-22T17:12:11.495Z",
       "bankCompany": {
         "id": 359,
         "fax": "",
@@ -116253,7 +116227,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-21T17:02:46.432Z",
+      "plcLastCheckedAt": "2026-12-22T17:12:11.495Z",
       "bankCompany": {
         "id": 359,
         "fax": "",
