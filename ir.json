@@ -3418,7 +3418,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-26T17:13:11.577Z",
+      "plcLastCheckedAt": "2026-12-27T17:13:19.815Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -3582,7 +3582,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-26T17:13:11.577Z",
+      "plcLastCheckedAt": "2026-12-27T17:13:19.815Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -20491,7 +20491,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-26T17:38:09.616Z",
+      "plcLastCheckedAt": "2026-12-27T17:39:19.080Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -26880,7 +26880,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-26T17:11:23.391Z",
+      "plcLastCheckedAt": "2026-12-27T17:13:39.370Z",
       "bankCompany": {
         "id": 180,
         "fax": "",
@@ -32236,7 +32236,7 @@
       "modifiedBy": "Hans",
       "publishFrom": "2026-07-19T22:00:00.000Z",
       "publishTo": null,
-      "isLatestVersion": true,
+      "isLatestVersion": false,
       "otherConditions": "Dobbel rente hvis du ikke har hatt BSU før og oppretter BSU i nettbanken, p.t. 12,0 prosent. Du får dobbel rente på de første 25.000 kronene du sparer gjennom hele 2026. \nFra 2021 er det kun de som ikke eier bolig som får skattefradrag når de sparer i BSU.",
       "ageFrom": 13,
       "ageTo": 33,
@@ -40346,7 +40346,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-26T17:13:11.577Z",
+      "plcLastCheckedAt": "2026-12-27T17:13:19.815Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -40520,7 +40520,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-26T17:13:11.577Z",
+      "plcLastCheckedAt": "2026-12-27T17:13:19.815Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -40698,7 +40698,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-26T17:13:11.577Z",
+      "plcLastCheckedAt": "2026-12-27T17:13:19.815Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -40871,7 +40871,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-26T17:13:11.577Z",
+      "plcLastCheckedAt": "2026-12-27T17:13:19.815Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -64241,7 +64241,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-26T17:10:28.877Z",
+      "plcLastCheckedAt": "2026-12-27T17:10:24.744Z",
       "bankCompany": {
         "id": 50,
         "fax": "+47 21 08 33 68",
@@ -64417,7 +64417,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-26T17:10:28.877Z",
+      "plcLastCheckedAt": "2026-12-27T17:10:24.744Z",
       "bankCompany": {
         "id": 50,
         "fax": "+47 21 08 33 68",
@@ -86513,153 +86513,6 @@
     "interestRateChangedAt": "2026-11-22T23:00:00.000Z"
   },
   {
-    "id": 166486,
-    "firstVersionId": 142638,
-    "oldProductId": 3843658,
-    "name": "Fastrenteinnskudd 6 mnd",
-    "companyId": 102,
-    "companyName": "Evje og Hornnes Sparebank",
-    "isPackageRequired": false,
-    "isSpecificPackageOrCustomerProgramRequired": false,
-    "isMembershipRequired": false,
-    "validFrom": "2026-11-22T23:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [],
-      "memberships": [],
-      "id": 166486,
-      "bankCompanyId": 102,
-      "productTypeId": 10,
-      "name": "Fastrenteinnskudd 6 mnd",
-      "isPackageRequired": false,
-      "isSpecificPackageOrCustomerProgramRequired": null,
-      "isMembershipRequired": false,
-      "isSalaryRequired": false,
-      "isCurrentVersion": true,
-      "createdAt": "2026-11-23T09:46:43.440Z",
-      "createdBy": "Kari",
-      "deletedAt": null,
-      "modifiedAt": "2026-11-23T09:55:53.448Z",
-      "modifiedBy": "Kari",
-      "publishFrom": "2026-11-22T23:00:00.000Z",
-      "publishTo": null,
-      "isLatestVersion": true,
-      "otherConditions": "Fastrenteinnskudd er en spareform der du binder pengene dine til en fast rente over en bestemt periode. Innskuddet har bindingstid og du kan velge enten 6 eller 12 måneder. Innskudd minimum kr 100.000. Innskudd maksimum kr 5.000.000. Uttaksgebyr i bindingsperioden er 2 % av uttaksbeløpet",
-      "ageFrom": 18,
-      "ageTo": 100,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": true,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [],
-      "hideParentProduct": false,
-      "validationErrors": [
-        {
-          "code": "invalid_type",
-          "path": [
-            "requiresYearlyFeeWithoutCard"
-          ],
-          "message": "Invalid input: expected nonoptional, received undefined",
-          "expected": "nonoptional"
-        }
-      ],
-      "plcLastCheckedAt": "2026-12-17T17:02:33.695Z",
-      "bankCompany": {
-        "id": 102,
-        "fax": "37929201",
-        "email": "post@eh-sparebank.no",
-        "becomeCustomerURL": "http://www.eh-sparebank.no",
-        "changeBankURL": "http://www.eh-sparebank.no",
-        "changeBankEmail": "post@eh-sparebank.no",
-        "contactURL": "http://www.eh-sparebank.no",
-        "haggleEmail": "post@eh-sparebank.no",
-        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
-        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd  opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no \r\n",
-        "smallLoansUrl": [
-          "https://www.eh-sparebank.no/priser"
-        ],
-        "smallLoansDailyCheck": true,
-        "smallLoansDynamicPage": false,
-        "mortgageUrl": [
-          "https://www.eh-sparebank.no/priser"
-        ],
-        "mortgageDailyCheck": true,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [
-          "https://www.eh-sparebank.no/priser"
-        ],
-        "creditcardDailyCheck": true,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [
-          "https://www.eh-sparebank.no/priser"
-        ],
-        "dailyBankingDailyCheck": true,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://www.eh-sparebank.no/priser"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": false,
-        "marketRegionLoans": "NationWide",
-        "marketRegionInfo": "Banken driver tradisjonell bankvirksomhet, og vi ønsker at Evje og Hornnes Sparebank blir det naturlige førstevalg for personkunder, små og mellomstore bedrifter, primærnæringer, offentlig sektor, institusjoner, lag og foreninger i vårt distrikt. Vi ønsker også å beholde og betjene de kunder som av ulike årsaker flytter fra bygda.\r\n            ",
-        "marketRegionDeposits": "NationWide",
-        "marketRegionDepositsInfo": "Banken driver tradisjonell bankvirksomhet, og vi ønsker at Evje og Hornnes Sparebank blir det naturlige førstevalg for personkunder, små og mellomstore bedrifter, primærnæringer, offentlig sektor, institusjoner, lag og foreninger i vårt distrikt. Vi ønsker også å beholde og betjene de kunder som av ulike årsaker flytter fra bygda.\r\n            ",
-        "bankHasOwnATM": true,
-        "plcRetriggerAt": null,
-        "company": {
-          "id": 102,
-          "deletedAt": null,
-          "modifiedAt": "2025-12-04T07:16:50.560Z",
-          "createdAt": "2025-10-14T11:13:32.961Z",
-          "slug": "evje_og_hornnes_sparebank",
-          "organizationNumber": "937894171",
-          "url": "https://www.eh-sparebank.no",
-          "name": "Evje og Hornnes Sparebank",
-          "addressId": 102,
-          "phone": "37929200",
-          "modifiedBy": "Kari",
-          "leverandorId": null,
-          "activeFrom": null,
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": true,
-          "validationErrors": null
-        }
-      },
-      "productType": {
-        "id": 10,
-        "name": "Bankinnskudd",
-        "category": "bank"
-      },
-      "type": "DepositAccount",
-      "accountType": 8,
-      "requiresCard": false,
-      "maximumDeposit": 5000000,
-      "minimumDeposit": 100000,
-      "intervalAccount": "nei",
-      "intervalAccountData": [
-        {
-          "nominalInterestRate": 5.2,
-          "thresholdInterestRate": 0
-        }
-      ],
-      "capitalizationPeriod": 12,
-      "numberOfFreeWithdrawalsPerYear": 0,
-      "requiresMonthlySavingsAgreement": false
-    },
-    "effectiveInterestRateRaw": 5.200000000000005,
-    "interestAmountRaw": 7800,
-    "totalAmountRaw": 157800,
-    "effectiveInterestRate": 5.2,
-    "interestAmount": 7800,
-    "totalAmount": 157800,
-    "interestRateChangedAt": "2026-11-22T23:00:00.000Z"
-  },
-  {
     "id": 166487,
     "firstVersionId": 114268,
     "oldProductId": 3785537,
@@ -98828,7 +98681,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-26T17:13:11.577Z",
+      "plcLastCheckedAt": "2026-12-27T17:13:19.815Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -108058,7 +107911,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-26T17:38:09.616Z",
+      "plcLastCheckedAt": "2026-12-27T17:39:19.080Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -108202,7 +108055,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-26T17:38:09.616Z",
+      "plcLastCheckedAt": "2026-12-27T17:39:19.080Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -108353,7 +108206,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-26T17:38:09.616Z",
+      "plcLastCheckedAt": "2026-12-27T17:39:19.080Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -108497,7 +108350,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-26T17:38:09.616Z",
+      "plcLastCheckedAt": "2026-12-27T17:39:19.080Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -108653,7 +108506,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-26T17:38:09.616Z",
+      "plcLastCheckedAt": "2026-12-27T17:39:19.080Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -108797,7 +108650,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-26T17:38:09.616Z",
+      "plcLastCheckedAt": "2026-12-27T17:39:19.080Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -114272,7 +114125,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-26T17:11:23.391Z",
+      "plcLastCheckedAt": "2026-12-27T17:13:39.370Z",
       "bankCompany": {
         "id": 180,
         "fax": "",
@@ -114438,7 +114291,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-26T17:11:23.391Z",
+      "plcLastCheckedAt": "2026-12-27T17:13:39.370Z",
       "bankCompany": {
         "id": 180,
         "fax": "",
@@ -115466,7 +115319,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-26T17:10:28.877Z",
+      "plcLastCheckedAt": "2026-12-27T17:10:24.744Z",
       "bankCompany": {
         "id": 50,
         "fax": "+47 21 08 33 68",
@@ -115632,7 +115485,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-26T17:10:28.877Z",
+      "plcLastCheckedAt": "2026-12-27T17:10:24.744Z",
       "bankCompany": {
         "id": 50,
         "fax": "+47 21 08 33 68",
@@ -116323,5 +116176,143 @@
     "interestAmount": 7800,
     "totalAmount": 157800,
     "interestRateChangedAt": "2026-12-20T23:00:00.000Z"
+  },
+  {
+    "id": 167738,
+    "firstVersionId": 142638,
+    "oldProductId": 3843658,
+    "name": "Fastrenteinnskudd 6 mnd",
+    "companyId": 102,
+    "companyName": "Evje og Hornnes Sparebank",
+    "isPackageRequired": false,
+    "isSpecificPackageOrCustomerProgramRequired": false,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-27T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [],
+      "memberships": [],
+      "id": 167738,
+      "bankCompanyId": 102,
+      "productTypeId": 10,
+      "name": "Fastrenteinnskudd 6 mnd",
+      "isPackageRequired": false,
+      "isSpecificPackageOrCustomerProgramRequired": null,
+      "isMembershipRequired": false,
+      "isSalaryRequired": false,
+      "isCurrentVersion": true,
+      "createdAt": "2026-12-28T08:57:28.280Z",
+      "createdBy": "Kari",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-28T08:57:36.874Z",
+      "modifiedBy": "Kari",
+      "publishFrom": "2026-12-27T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "Fastrenteinnskudd er en spareform der du binder pengene dine til en fast rente over en bestemt periode. Innskuddet har bindingstid og du kan velge enten 6 eller 12 måneder. Innskudd minimum kr 100.000. Innskudd maksimum kr 5.000.000. Uttaksgebyr i bindingsperioden er 2 % av uttaksbeløpet",
+      "ageFrom": 18,
+      "ageTo": 100,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": true,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": null,
+      "bankCompany": {
+        "id": 102,
+        "fax": "37929201",
+        "email": "post@eh-sparebank.no",
+        "becomeCustomerURL": "http://www.eh-sparebank.no",
+        "changeBankURL": "http://www.eh-sparebank.no",
+        "changeBankEmail": "post@eh-sparebank.no",
+        "contactURL": "http://www.eh-sparebank.no",
+        "haggleEmail": "post@eh-sparebank.no",
+        "securityDepositAmount": "2 millioner kroner i Bankenes sikringsfond",
+        "depositGuaranteeSchema": "Bankenes sikringsfond garanterer Innskudd  opp til to millioner kroner, inklusive opptjente renter for hver innskyter i hver enkelt medlemsbank.\r\nLes mer: www.bankenessikringsfond.no \r\n",
+        "smallLoansUrl": [
+          "https://www.eh-sparebank.no/priser"
+        ],
+        "smallLoansDailyCheck": true,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://www.eh-sparebank.no/priser"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [
+          "https://www.eh-sparebank.no/priser"
+        ],
+        "creditcardDailyCheck": true,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [
+          "https://www.eh-sparebank.no/priser"
+        ],
+        "dailyBankingDailyCheck": true,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://www.eh-sparebank.no/priser"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "NationWide",
+        "marketRegionInfo": "Banken driver tradisjonell bankvirksomhet, og vi ønsker at Evje og Hornnes Sparebank blir det naturlige førstevalg for personkunder, små og mellomstore bedrifter, primærnæringer, offentlig sektor, institusjoner, lag og foreninger i vårt distrikt. Vi ønsker også å beholde og betjene de kunder som av ulike årsaker flytter fra bygda.\r\n            ",
+        "marketRegionDeposits": "NationWide",
+        "marketRegionDepositsInfo": "Banken driver tradisjonell bankvirksomhet, og vi ønsker at Evje og Hornnes Sparebank blir det naturlige førstevalg for personkunder, små og mellomstore bedrifter, primærnæringer, offentlig sektor, institusjoner, lag og foreninger i vårt distrikt. Vi ønsker også å beholde og betjene de kunder som av ulike årsaker flytter fra bygda.\r\n            ",
+        "bankHasOwnATM": true,
+        "plcRetriggerAt": null,
+        "company": {
+          "id": 102,
+          "deletedAt": null,
+          "modifiedAt": "2025-12-04T07:16:50.560Z",
+          "createdAt": "2025-10-14T11:13:32.961Z",
+          "slug": "evje_og_hornnes_sparebank",
+          "organizationNumber": "937894171",
+          "url": "https://www.eh-sparebank.no",
+          "name": "Evje og Hornnes Sparebank",
+          "addressId": 102,
+          "phone": "37929200",
+          "modifiedBy": "Kari",
+          "leverandorId": null,
+          "activeFrom": null,
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": null
+        }
+      },
+      "productType": {
+        "id": 10,
+        "name": "Bankinnskudd",
+        "category": "bank"
+      },
+      "type": "DepositAccount",
+      "accountType": 8,
+      "requiresCard": false,
+      "maximumDeposit": 5000000,
+      "minimumDeposit": 100000,
+      "intervalAccount": "nei",
+      "intervalAccountData": [
+        {
+          "nominalInterestRate": 5.1,
+          "thresholdInterestRate": 0
+        }
+      ],
+      "capitalizationPeriod": 12,
+      "numberOfFreeWithdrawalsPerYear": 0,
+      "requiresMonthlySavingsAgreement": false
+    },
+    "effectiveInterestRateRaw": 5.099999999999993,
+    "interestAmountRaw": 7650,
+    "totalAmountRaw": 157650,
+    "effectiveInterestRate": 5.1,
+    "interestAmount": 7650,
+    "totalAmount": 157650,
+    "interestRateChangedAt": "2026-12-27T23:00:00.000Z"
   }
 ]
