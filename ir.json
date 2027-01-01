@@ -188,7 +188,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-18T17:14:00.284Z",
+      "plcLastCheckedAt": "2026-12-31T17:01:23.343Z",
       "bankCompany": {
         "id": 140,
         "fax": "55919910",
@@ -3418,7 +3418,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:18:37.802Z",
+      "plcLastCheckedAt": "2026-12-31T17:19:00.714Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -3582,7 +3582,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:18:37.802Z",
+      "plcLastCheckedAt": "2026-12-31T17:19:00.714Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -5131,7 +5131,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-23T17:14:01.609Z",
+      "plcLastCheckedAt": "2026-12-31T17:01:11.614Z",
       "bankCompany": {
         "id": 280,
         "fax": "32023901",
@@ -5275,7 +5275,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-18T17:01:21.404Z",
+      "plcLastCheckedAt": "2026-12-31T17:16:34.019Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -6764,7 +6764,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-17T17:00:29.018Z",
+      "plcLastCheckedAt": "2027-01-01T00:03:33.790Z",
       "bankCompany": {
         "id": 278,
         "fax": "",
@@ -6914,7 +6914,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-17T00:17:30.299Z",
+      "plcLastCheckedAt": "2027-01-01T00:32:21.028Z",
       "bankCompany": {
         "id": 281,
         "fax": "",
@@ -11484,7 +11484,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-24T17:01:34.487Z",
+      "plcLastCheckedAt": "2026-12-31T17:08:52.956Z",
       "bankCompany": {
         "id": 45,
         "fax": "52705001",
@@ -11623,7 +11623,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-24T17:01:34.487Z",
+      "plcLastCheckedAt": "2026-12-31T17:08:52.956Z",
       "bankCompany": {
         "id": 45,
         "fax": "52705001",
@@ -11771,7 +11771,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-24T17:01:34.487Z",
+      "plcLastCheckedAt": "2026-12-31T17:08:52.956Z",
       "bankCompany": {
         "id": 45,
         "fax": "52705001",
@@ -11917,7 +11917,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-24T17:01:34.487Z",
+      "plcLastCheckedAt": "2026-12-31T17:08:52.956Z",
       "bankCompany": {
         "id": 45,
         "fax": "52705001",
@@ -13352,7 +13352,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:02:08.485Z",
+      "plcLastCheckedAt": "2027-01-01T00:04:01.855Z",
       "bankCompany": {
         "id": 363,
         "fax": "71 26 80 01",
@@ -14253,7 +14253,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-28T17:37:56.205Z",
+      "plcLastCheckedAt": "2026-12-31T17:40:12.160Z",
       "bankCompany": {
         "id": 150,
         "fax": "57829701",
@@ -16580,7 +16580,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:25:02.193Z",
+      "plcLastCheckedAt": "2026-12-31T17:31:33.195Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -17019,7 +17019,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-18T17:25:02.193Z",
+      "plcLastCheckedAt": "2026-12-31T17:31:33.195Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -17163,7 +17163,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:43:05.302Z",
+      "plcLastCheckedAt": "2026-12-31T17:44:09.583Z",
       "bankCompany": {
         "id": 130,
         "fax": "37 26 92 01",
@@ -17881,7 +17881,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:43:05.302Z",
+      "plcLastCheckedAt": "2026-12-31T17:44:09.583Z",
       "bankCompany": {
         "id": 130,
         "fax": "37 26 92 01",
@@ -20491,7 +20491,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:41:40.645Z",
+      "plcLastCheckedAt": "2026-12-31T17:42:54.072Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -23704,7 +23704,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:38:39.061Z",
+      "plcLastCheckedAt": "2026-12-31T17:39:51.403Z",
       "bankCompany": {
         "id": 115,
         "fax": "",
@@ -26068,7 +26068,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:00:58.106Z",
+      "plcLastCheckedAt": "2026-12-31T17:02:03.657Z",
       "bankCompany": {
         "id": 359,
         "fax": "",
@@ -27649,183 +27649,6 @@
     "interestRateChangedAt": "2025-06-18T14:28:50.380Z"
   },
   {
-    "id": 157488,
-    "firstVersionId": 125481,
-    "oldProductId": 1284497,
-    "name": "Brukskonto Total",
-    "companyId": 363,
-    "companyName": "Tinde Sparebank",
-    "isPackageRequired": true,
-    "isSpecificPackageOrCustomerProgramRequired": true,
-    "isMembershipRequired": false,
-    "validFrom": "2026-04-16T22:00:00.000Z",
-    "product": {
-      "status": "approved",
-      "packageList": [],
-      "membershipList": [],
-      "packages": [
-        {
-          "id": 1877,
-          "name": "TotalKunde"
-        }
-      ],
-      "memberships": [],
-      "id": 157488,
-      "bankCompanyId": 363,
-      "productTypeId": 10,
-      "name": "Brukskonto Total",
-      "isPackageRequired": true,
-      "isSpecificPackageOrCustomerProgramRequired": true,
-      "isMembershipRequired": false,
-      "isSalaryRequired": true,
-      "isCurrentVersion": true,
-      "createdAt": "2026-04-17T11:40:03.863Z",
-      "createdBy": "Svein",
-      "deletedAt": null,
-      "modifiedAt": "2026-04-17T11:41:48.192Z",
-      "modifiedBy": "Svein",
-      "publishFrom": "2026-04-16T22:00:00.000Z",
-      "publishTo": "2026-12-31T23:00:00.000Z",
-      "isLatestVersion": false,
-      "otherConditions": "",
-      "ageFrom": 0,
-      "ageTo": 100,
-      "isPensionRequired": false,
-      "isStudentRequired": false,
-      "markedAsHistoric": true,
-      "markedAsArchived": false,
-      "archivedTo": null,
-      "parentProductId": null,
-      "requiresProductTypes": [
-        "checkingAccount",
-        "savingsAccount",
-        "mortgage"
-      ],
-      "hideParentProduct": false,
-      "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:02:08.485Z",
-      "bankCompany": {
-        "id": 363,
-        "fax": "71 26 80 01",
-        "email": "post@tinde.no",
-        "becomeCustomerURL": "https://www.tinde.no/bli-kunde",
-        "changeBankURL": "https://www.tinde.no/bytte-bank",
-        "changeBankEmail": "post@tinde.no",
-        "contactURL": "https://www.tinde.no/kontakt-oss",
-        "haggleEmail": "post@tinde.no",
-        "securityDepositAmount": "",
-        "depositGuaranteeSchema": "",
-        "smallLoansUrl": [
-          "https://www.tinde.no/priser"
-        ],
-        "smallLoansDailyCheck": true,
-        "smallLoansDynamicPage": false,
-        "mortgageUrl": [
-          "https://www.tinde.no/priser"
-        ],
-        "mortgageDailyCheck": true,
-        "mortgageDynamicPage": false,
-        "creditcardUrl": [
-          "https://www.tinde.no/priser"
-        ],
-        "creditcardDailyCheck": true,
-        "creditcardDynamicPage": false,
-        "dailyBankingUrl": [
-          "https://www.tinde.no/priser"
-        ],
-        "dailyBankingDailyCheck": true,
-        "dailyBankingDynamicPage": false,
-        "savingsAccountUrl": [
-          "https://www.tinde.no/priser"
-        ],
-        "savingsAccountDailyCheck": true,
-        "savingsAccountDynamicPage": false,
-        "marketRegionLoans": "NationWide",
-        "marketRegionInfo": "Tinde Sparebank har sitt markedsområde på Nordmøre og i Romsdal, der vi har lange tradisjoner for å være en lokal og tilgjengelig sparebank for privatpersoner, næringsliv og lokalsamfunn.",
-        "marketRegionDeposits": "NationWide",
-        "marketRegionDepositsInfo": "Tinde Sparebank har sitt markedsområde på Nordmøre og i Romsdal, der vi har lange tradisjoner for å være en lokal og tilgjengelig sparebank for privatpersoner, næringsliv og lokalsamfunn.",
-        "bankHasOwnATM": true,
-        "plcRetriggerAt": null,
-        "company": {
-          "id": 363,
-          "deletedAt": null,
-          "modifiedAt": "2026-04-14T12:00:04.505Z",
-          "createdAt": "2025-10-14T11:13:34.238Z",
-          "slug": "tinde_sparebank",
-          "organizationNumber": "937900775",
-          "url": "https://www.tinde.no/",
-          "name": "Tinde Sparebank",
-          "addressId": 363,
-          "phone": "71 26 80 00",
-          "modifiedBy": "Svein",
-          "leverandorId": null,
-          "activeFrom": "2026-04-13T22:00:00.000Z",
-          "activeTo": null,
-          "autoAcceptChanges": false,
-          "validated": true,
-          "validationErrors": [
-            {
-              "code": "invalid_string",
-              "path": [
-                "bankCompany",
-                "becomeCustomerURL"
-              ],
-              "message": "Ugyldig URL",
-              "validation": "url"
-            },
-            {
-              "code": "invalid_string",
-              "path": [
-                "bankCompany",
-                "changeBankURL"
-              ],
-              "message": "Ugyldig URL",
-              "validation": "url"
-            },
-            {
-              "code": "invalid_string",
-              "path": [
-                "bankCompany",
-                "contactURL"
-              ],
-              "message": "Ugyldig URL",
-              "validation": "url"
-            }
-          ]
-        }
-      },
-      "productType": {
-        "id": 10,
-        "name": "Bankinnskudd",
-        "category": "bank"
-      },
-      "type": "DepositAccount",
-      "accountType": 5,
-      "requiresCard": true,
-      "maximumDeposit": 0,
-      "minimumDeposit": 0,
-      "intervalAccount": "nei",
-      "yearlyFeeForCard": 350,
-      "intervalAccountData": [
-        {
-          "nominalInterestRate": 0,
-          "thresholdInterestRate": 0
-        }
-      ],
-      "capitalizationPeriod": 12,
-      "automaticAccountCredit": false,
-      "requiresYearlyFeeWithoutCard": false,
-      "requiresMonthlySavingsAgreement": false
-    },
-    "effectiveInterestRateRaw": 0,
-    "interestAmountRaw": 0,
-    "totalAmountRaw": 150000,
-    "effectiveInterestRate": 0,
-    "interestAmount": 0,
-    "totalAmount": 150000,
-    "interestRateChangedAt": "2025-06-02T00:00:00.000Z"
-  },
-  {
     "id": 157601,
     "firstVersionId": 134457,
     "oldProductId": 2407161,
@@ -28376,7 +28199,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:43:05.302Z",
+      "plcLastCheckedAt": "2026-12-31T17:44:09.583Z",
       "bankCompany": {
         "id": 130,
         "fax": "37 26 92 01",
@@ -31273,7 +31096,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:06:33.848Z",
+      "plcLastCheckedAt": "2026-12-31T17:08:00.744Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -31422,7 +31245,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:06:33.848Z",
+      "plcLastCheckedAt": "2026-12-31T17:08:00.744Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -32258,7 +32081,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-24T17:01:34.487Z",
+      "plcLastCheckedAt": "2026-12-31T17:08:52.956Z",
       "bankCompany": {
         "id": 45,
         "fax": "52705001",
@@ -32405,7 +32228,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-24T17:01:34.487Z",
+      "plcLastCheckedAt": "2026-12-31T17:08:52.956Z",
       "bankCompany": {
         "id": 45,
         "fax": "52705001",
@@ -32556,7 +32379,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:14:00.284Z",
+      "plcLastCheckedAt": "2026-12-31T17:01:23.343Z",
       "bankCompany": {
         "id": 140,
         "fax": "55919910",
@@ -33505,7 +33328,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-28T17:37:56.205Z",
+      "plcLastCheckedAt": "2026-12-31T17:40:12.160Z",
       "bankCompany": {
         "id": 150,
         "fax": "57829701",
@@ -34285,7 +34108,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-24T17:01:34.487Z",
+      "plcLastCheckedAt": "2026-12-31T17:08:52.956Z",
       "bankCompany": {
         "id": 45,
         "fax": "52705001",
@@ -34440,7 +34263,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-24T17:01:34.487Z",
+      "plcLastCheckedAt": "2026-12-31T17:08:52.956Z",
       "bankCompany": {
         "id": 45,
         "fax": "52705001",
@@ -34586,7 +34409,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-24T17:01:34.487Z",
+      "plcLastCheckedAt": "2026-12-31T17:08:52.956Z",
       "bankCompany": {
         "id": 45,
         "fax": "52705001",
@@ -35137,7 +34960,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:01:48.811Z",
+      "plcLastCheckedAt": "2026-12-31T17:02:32.999Z",
       "bankCompany": {
         "id": 105,
         "fax": "",
@@ -35323,7 +35146,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:01:48.811Z",
+      "plcLastCheckedAt": "2026-12-31T17:02:32.999Z",
       "bankCompany": {
         "id": 105,
         "fax": "",
@@ -36223,7 +36046,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:06:33.848Z",
+      "plcLastCheckedAt": "2026-12-31T17:08:00.744Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -38063,7 +37886,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-17T17:00:29.018Z",
+      "plcLastCheckedAt": "2027-01-01T00:03:33.790Z",
       "bankCompany": {
         "id": 278,
         "fax": "",
@@ -38221,7 +38044,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-17T17:00:29.018Z",
+      "plcLastCheckedAt": "2027-01-01T00:03:33.790Z",
       "bankCompany": {
         "id": 278,
         "fax": "",
@@ -38379,7 +38202,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-17T17:00:29.018Z",
+      "plcLastCheckedAt": "2027-01-01T00:03:33.790Z",
       "bankCompany": {
         "id": 278,
         "fax": "",
@@ -38537,7 +38360,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-17T17:00:29.018Z",
+      "plcLastCheckedAt": "2027-01-01T00:03:33.790Z",
       "bankCompany": {
         "id": 278,
         "fax": "",
@@ -38695,7 +38518,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-24T17:01:34.487Z",
+      "plcLastCheckedAt": "2026-12-31T17:08:52.956Z",
       "bankCompany": {
         "id": 45,
         "fax": "52705001",
@@ -38842,7 +38665,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-24T17:01:34.487Z",
+      "plcLastCheckedAt": "2026-12-31T17:08:52.956Z",
       "bankCompany": {
         "id": 45,
         "fax": "52705001",
@@ -40194,7 +40017,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:18:37.802Z",
+      "plcLastCheckedAt": "2026-12-31T17:19:00.714Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -40368,7 +40191,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:18:37.802Z",
+      "plcLastCheckedAt": "2026-12-31T17:19:00.714Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -40546,7 +40369,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:18:37.802Z",
+      "plcLastCheckedAt": "2026-12-31T17:19:00.714Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -40719,7 +40542,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:18:37.802Z",
+      "plcLastCheckedAt": "2026-12-31T17:19:00.714Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -44639,7 +44462,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-17T17:00:29.018Z",
+      "plcLastCheckedAt": "2027-01-01T00:03:33.790Z",
       "bankCompany": {
         "id": 278,
         "fax": "",
@@ -44807,7 +44630,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-17T17:00:29.018Z",
+      "plcLastCheckedAt": "2027-01-01T00:03:33.790Z",
       "bankCompany": {
         "id": 278,
         "fax": "",
@@ -44965,7 +44788,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-17T17:00:29.018Z",
+      "plcLastCheckedAt": "2027-01-01T00:03:33.790Z",
       "bankCompany": {
         "id": 278,
         "fax": "",
@@ -45122,7 +44945,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-17T17:00:29.018Z",
+      "plcLastCheckedAt": "2027-01-01T00:03:33.790Z",
       "bankCompany": {
         "id": 278,
         "fax": "",
@@ -45914,7 +45737,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-17T17:00:29.018Z",
+      "plcLastCheckedAt": "2027-01-01T00:03:33.790Z",
       "bankCompany": {
         "id": 278,
         "fax": "",
@@ -54623,7 +54446,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:25:02.193Z",
+      "plcLastCheckedAt": "2026-12-31T17:31:33.195Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -54782,7 +54605,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:25:02.193Z",
+      "plcLastCheckedAt": "2026-12-31T17:31:33.195Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -54934,7 +54757,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:25:02.193Z",
+      "plcLastCheckedAt": "2026-12-31T17:31:33.195Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -55090,7 +54913,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:25:02.193Z",
+      "plcLastCheckedAt": "2026-12-31T17:31:33.195Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -57807,7 +57630,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:43:05.302Z",
+      "plcLastCheckedAt": "2026-12-31T17:44:09.583Z",
       "bankCompany": {
         "id": 130,
         "fax": "37 26 92 01",
@@ -57985,7 +57808,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:43:05.302Z",
+      "plcLastCheckedAt": "2026-12-31T17:44:09.583Z",
       "bankCompany": {
         "id": 130,
         "fax": "37 26 92 01",
@@ -58162,7 +57985,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:43:05.302Z",
+      "plcLastCheckedAt": "2026-12-31T17:44:09.583Z",
       "bankCompany": {
         "id": 130,
         "fax": "37 26 92 01",
@@ -58339,7 +58162,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:43:05.302Z",
+      "plcLastCheckedAt": "2026-12-31T17:44:09.583Z",
       "bankCompany": {
         "id": 130,
         "fax": "37 26 92 01",
@@ -58517,7 +58340,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:43:05.302Z",
+      "plcLastCheckedAt": "2026-12-31T17:44:09.583Z",
       "bankCompany": {
         "id": 130,
         "fax": "37 26 92 01",
@@ -58710,7 +58533,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:43:05.302Z",
+      "plcLastCheckedAt": "2026-12-31T17:44:09.583Z",
       "bankCompany": {
         "id": 130,
         "fax": "37 26 92 01",
@@ -64089,7 +63912,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:16:29.744Z",
+      "plcLastCheckedAt": "2026-12-31T17:16:17.004Z",
       "bankCompany": {
         "id": 50,
         "fax": "+47 21 08 33 68",
@@ -64265,7 +64088,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:16:29.744Z",
+      "plcLastCheckedAt": "2026-12-31T17:16:17.004Z",
       "bankCompany": {
         "id": 50,
         "fax": "+47 21 08 33 68",
@@ -70784,7 +70607,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:38:39.061Z",
+      "plcLastCheckedAt": "2026-12-31T17:39:51.403Z",
       "bankCompany": {
         "id": 115,
         "fax": "",
@@ -70948,7 +70771,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:38:39.061Z",
+      "plcLastCheckedAt": "2026-12-31T17:39:51.403Z",
       "bankCompany": {
         "id": 115,
         "fax": "",
@@ -71108,7 +70931,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:38:39.061Z",
+      "plcLastCheckedAt": "2026-12-31T17:39:51.403Z",
       "bankCompany": {
         "id": 115,
         "fax": "",
@@ -71276,7 +71099,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:38:39.061Z",
+      "plcLastCheckedAt": "2026-12-31T17:39:51.403Z",
       "bankCompany": {
         "id": 115,
         "fax": "",
@@ -71439,7 +71262,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:38:39.061Z",
+      "plcLastCheckedAt": "2026-12-31T17:39:51.403Z",
       "bankCompany": {
         "id": 115,
         "fax": "",
@@ -71598,7 +71421,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:38:39.061Z",
+      "plcLastCheckedAt": "2026-12-31T17:39:51.403Z",
       "bankCompany": {
         "id": 115,
         "fax": "",
@@ -73266,7 +73089,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:25:02.193Z",
+      "plcLastCheckedAt": "2026-12-31T17:31:33.195Z",
       "bankCompany": {
         "id": 166,
         "fax": "",
@@ -76114,7 +75937,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:01:21.404Z",
+      "plcLastCheckedAt": "2026-12-31T17:16:34.019Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -76300,7 +76123,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:01:21.404Z",
+      "plcLastCheckedAt": "2026-12-31T17:16:34.019Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -76486,7 +76309,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:01:21.404Z",
+      "plcLastCheckedAt": "2026-12-31T17:16:34.019Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -76667,7 +76490,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:01:21.404Z",
+      "plcLastCheckedAt": "2026-12-31T17:16:34.019Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -79172,7 +78995,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:06:33.848Z",
+      "plcLastCheckedAt": "2026-12-31T17:08:00.744Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -79320,7 +79143,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:06:33.848Z",
+      "plcLastCheckedAt": "2026-12-31T17:08:00.744Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -79469,7 +79292,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:06:33.848Z",
+      "plcLastCheckedAt": "2026-12-31T17:08:00.744Z",
       "bankCompany": {
         "id": 347,
         "fax": "",
@@ -79907,7 +79730,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:38:39.061Z",
+      "plcLastCheckedAt": "2026-12-31T17:39:51.403Z",
       "bankCompany": {
         "id": 115,
         "fax": "",
@@ -80067,7 +79890,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:38:39.061Z",
+      "plcLastCheckedAt": "2026-12-31T17:39:51.403Z",
       "bankCompany": {
         "id": 115,
         "fax": "",
@@ -80756,7 +80579,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-28T17:37:56.205Z",
+      "plcLastCheckedAt": "2026-12-31T17:40:12.160Z",
       "bankCompany": {
         "id": 150,
         "fax": "57829701",
@@ -80908,7 +80731,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-28T17:37:56.205Z",
+      "plcLastCheckedAt": "2026-12-31T17:40:12.160Z",
       "bankCompany": {
         "id": 150,
         "fax": "57829701",
@@ -81060,7 +80883,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-28T17:37:56.205Z",
+      "plcLastCheckedAt": "2026-12-31T17:40:12.160Z",
       "bankCompany": {
         "id": 150,
         "fax": "57829701",
@@ -82125,7 +81948,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T21:40:13.828Z",
+      "plcLastCheckedAt": "2026-12-31T21:40:50.964Z",
       "bankCompany": {
         "id": 161,
         "fax": "",
@@ -82466,7 +82289,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:14:00.284Z",
+      "plcLastCheckedAt": "2026-12-31T17:01:23.343Z",
       "bankCompany": {
         "id": 140,
         "fax": "55919910",
@@ -82614,7 +82437,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:14:00.284Z",
+      "plcLastCheckedAt": "2026-12-31T17:01:23.343Z",
       "bankCompany": {
         "id": 140,
         "fax": "55919910",
@@ -83060,7 +82883,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:14:00.284Z",
+      "plcLastCheckedAt": "2026-12-31T17:01:23.343Z",
       "bankCompany": {
         "id": 140,
         "fax": "55919910",
@@ -84071,7 +83894,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-17T00:17:30.299Z",
+      "plcLastCheckedAt": "2027-01-01T00:32:21.028Z",
       "bankCompany": {
         "id": 281,
         "fax": "",
@@ -84390,7 +84213,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:43:05.302Z",
+      "plcLastCheckedAt": "2026-12-31T17:44:09.583Z",
       "bankCompany": {
         "id": 130,
         "fax": "37 26 92 01",
@@ -87035,7 +86858,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:01:21.404Z",
+      "plcLastCheckedAt": "2026-12-31T17:16:34.019Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -87213,7 +87036,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-18T17:01:21.404Z",
+      "plcLastCheckedAt": "2026-12-31T17:16:34.019Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -89582,7 +89405,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:00:58.106Z",
+      "plcLastCheckedAt": "2026-12-31T17:02:03.657Z",
       "bankCompany": {
         "id": 359,
         "fax": "",
@@ -89734,7 +89557,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-28T17:37:56.205Z",
+      "plcLastCheckedAt": "2026-12-31T17:40:12.160Z",
       "bankCompany": {
         "id": 150,
         "fax": "57829701",
@@ -89889,7 +89712,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-28T17:37:56.205Z",
+      "plcLastCheckedAt": "2026-12-31T17:40:12.160Z",
       "bankCompany": {
         "id": 150,
         "fax": "57829701",
@@ -90045,7 +89868,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-28T17:37:56.205Z",
+      "plcLastCheckedAt": "2026-12-31T17:40:12.160Z",
       "bankCompany": {
         "id": 150,
         "fax": "57829701",
@@ -90201,7 +90024,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:00:58.106Z",
+      "plcLastCheckedAt": "2026-12-31T17:02:03.657Z",
       "bankCompany": {
         "id": 359,
         "fax": "",
@@ -90357,7 +90180,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-28T17:37:56.205Z",
+      "plcLastCheckedAt": "2026-12-31T17:40:12.160Z",
       "bankCompany": {
         "id": 150,
         "fax": "57829701",
@@ -90509,7 +90332,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:00:58.106Z",
+      "plcLastCheckedAt": "2026-12-31T17:02:03.657Z",
       "bankCompany": {
         "id": 359,
         "fax": "",
@@ -93480,7 +93303,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-23T17:14:01.609Z",
+      "plcLastCheckedAt": "2026-12-31T17:01:11.614Z",
       "bankCompany": {
         "id": 280,
         "fax": "32023901",
@@ -93632,7 +93455,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-23T17:14:01.609Z",
+      "plcLastCheckedAt": "2026-12-31T17:01:11.614Z",
       "bankCompany": {
         "id": 280,
         "fax": "32023901",
@@ -93788,7 +93611,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-23T17:14:01.609Z",
+      "plcLastCheckedAt": "2026-12-31T17:01:11.614Z",
       "bankCompany": {
         "id": 280,
         "fax": "32023901",
@@ -93939,7 +93762,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-23T17:14:01.609Z",
+      "plcLastCheckedAt": "2026-12-31T17:01:11.614Z",
       "bankCompany": {
         "id": 280,
         "fax": "32023901",
@@ -94091,7 +93914,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-23T17:14:01.609Z",
+      "plcLastCheckedAt": "2026-12-31T17:01:11.614Z",
       "bankCompany": {
         "id": 280,
         "fax": "32023901",
@@ -94246,7 +94069,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-23T17:14:01.609Z",
+      "plcLastCheckedAt": "2026-12-31T17:01:11.614Z",
       "bankCompany": {
         "id": 280,
         "fax": "32023901",
@@ -98529,7 +98352,7 @@
           "expected": "nonoptional"
         }
       ],
-      "plcLastCheckedAt": "2026-12-30T17:18:37.802Z",
+      "plcLastCheckedAt": "2026-12-31T17:19:00.714Z",
       "bankCompany": {
         "id": 100,
         "fax": "",
@@ -106209,7 +106032,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-18T17:14:00.284Z",
+      "plcLastCheckedAt": "2026-12-31T17:01:23.343Z",
       "bankCompany": {
         "id": 140,
         "fax": "55919910",
@@ -106352,7 +106175,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-18T17:14:00.284Z",
+      "plcLastCheckedAt": "2026-12-31T17:01:23.343Z",
       "bankCompany": {
         "id": 140,
         "fax": "55919910",
@@ -106494,7 +106317,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-18T17:14:00.284Z",
+      "plcLastCheckedAt": "2026-12-31T17:01:23.343Z",
       "bankCompany": {
         "id": 140,
         "fax": "55919910",
@@ -106641,7 +106464,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-18T17:14:00.284Z",
+      "plcLastCheckedAt": "2026-12-31T17:01:23.343Z",
       "bankCompany": {
         "id": 140,
         "fax": "55919910",
@@ -106799,7 +106622,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-18T17:14:00.284Z",
+      "plcLastCheckedAt": "2026-12-31T17:01:23.343Z",
       "bankCompany": {
         "id": 140,
         "fax": "55919910",
@@ -107759,7 +107582,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:41:40.645Z",
+      "plcLastCheckedAt": "2026-12-31T17:42:54.072Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -107903,7 +107726,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:41:40.645Z",
+      "plcLastCheckedAt": "2026-12-31T17:42:54.072Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -108054,7 +107877,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:41:40.645Z",
+      "plcLastCheckedAt": "2026-12-31T17:42:54.072Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -108198,7 +108021,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:41:40.645Z",
+      "plcLastCheckedAt": "2026-12-31T17:42:54.072Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -108354,7 +108177,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:41:40.645Z",
+      "plcLastCheckedAt": "2026-12-31T17:42:54.072Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -108498,7 +108321,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:41:40.645Z",
+      "plcLastCheckedAt": "2026-12-31T17:42:54.072Z",
       "bankCompany": {
         "id": 124,
         "fax": "38172601",
@@ -108654,7 +108477,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:01:48.811Z",
+      "plcLastCheckedAt": "2026-12-31T17:02:32.999Z",
       "bankCompany": {
         "id": 105,
         "fax": "",
@@ -108842,7 +108665,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:01:48.811Z",
+      "plcLastCheckedAt": "2026-12-31T17:02:32.999Z",
       "bankCompany": {
         "id": 105,
         "fax": "",
@@ -109026,7 +108849,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:01:48.811Z",
+      "plcLastCheckedAt": "2026-12-31T17:02:32.999Z",
       "bankCompany": {
         "id": 105,
         "fax": "",
@@ -109225,7 +109048,7 @@
       ],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:01:48.811Z",
+      "plcLastCheckedAt": "2026-12-31T17:02:32.999Z",
       "bankCompany": {
         "id": 105,
         "fax": "",
@@ -109425,7 +109248,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:01:48.811Z",
+      "plcLastCheckedAt": "2026-12-31T17:02:32.999Z",
       "bankCompany": {
         "id": 105,
         "fax": "",
@@ -109609,7 +109432,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:01:48.811Z",
+      "plcLastCheckedAt": "2026-12-31T17:02:32.999Z",
       "bankCompany": {
         "id": 105,
         "fax": "",
@@ -112874,7 +112697,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:02:08.485Z",
+      "plcLastCheckedAt": "2027-01-01T00:04:01.855Z",
       "bankCompany": {
         "id": 363,
         "fax": "71 26 80 01",
@@ -113052,7 +112875,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:02:08.485Z",
+      "plcLastCheckedAt": "2027-01-01T00:04:01.855Z",
       "bankCompany": {
         "id": 363,
         "fax": "71 26 80 01",
@@ -113171,6 +112994,183 @@
     "interestAmount": 9525,
     "totalAmount": 159525,
     "interestRateChangedAt": "2026-12-16T23:00:00.000Z"
+  },
+  {
+    "id": 167642,
+    "firstVersionId": 125481,
+    "oldProductId": 1284497,
+    "name": "Brukskonto Toppkunde",
+    "companyId": 363,
+    "companyName": "Tinde Sparebank",
+    "isPackageRequired": true,
+    "isSpecificPackageOrCustomerProgramRequired": true,
+    "isMembershipRequired": false,
+    "validFrom": "2026-12-31T23:00:00.000Z",
+    "product": {
+      "status": "approved",
+      "packageList": [],
+      "membershipList": [],
+      "packages": [
+        {
+          "id": 1877,
+          "name": "TotalKunde"
+        }
+      ],
+      "memberships": [],
+      "id": 167642,
+      "bankCompanyId": 363,
+      "productTypeId": 10,
+      "name": "Brukskonto Toppkunde",
+      "isPackageRequired": true,
+      "isSpecificPackageOrCustomerProgramRequired": true,
+      "isMembershipRequired": false,
+      "isSalaryRequired": true,
+      "isCurrentVersion": true,
+      "createdAt": "2026-12-17T13:14:26.169Z",
+      "createdBy": "Svein",
+      "deletedAt": null,
+      "modifiedAt": "2026-12-17T14:12:41.254Z",
+      "modifiedBy": "Svein",
+      "publishFrom": "2026-12-31T23:00:00.000Z",
+      "publishTo": null,
+      "isLatestVersion": true,
+      "otherConditions": "",
+      "ageFrom": 0,
+      "ageTo": 100,
+      "isPensionRequired": false,
+      "isStudentRequired": false,
+      "markedAsHistoric": true,
+      "markedAsArchived": false,
+      "archivedTo": null,
+      "parentProductId": null,
+      "requiresProductTypes": [
+        "checkingAccount",
+        "savingsAccount",
+        "mortgage"
+      ],
+      "hideParentProduct": false,
+      "validationErrors": null,
+      "plcLastCheckedAt": "2027-01-01T00:04:01.855Z",
+      "bankCompany": {
+        "id": 363,
+        "fax": "71 26 80 01",
+        "email": "post@tinde.no",
+        "becomeCustomerURL": "https://www.tinde.no/bli-kunde",
+        "changeBankURL": "https://www.tinde.no/bytte-bank",
+        "changeBankEmail": "post@tinde.no",
+        "contactURL": "https://www.tinde.no/kontakt-oss",
+        "haggleEmail": "post@tinde.no",
+        "securityDepositAmount": "",
+        "depositGuaranteeSchema": "",
+        "smallLoansUrl": [
+          "https://www.tinde.no/priser"
+        ],
+        "smallLoansDailyCheck": true,
+        "smallLoansDynamicPage": false,
+        "mortgageUrl": [
+          "https://www.tinde.no/priser"
+        ],
+        "mortgageDailyCheck": true,
+        "mortgageDynamicPage": false,
+        "creditcardUrl": [
+          "https://www.tinde.no/priser"
+        ],
+        "creditcardDailyCheck": true,
+        "creditcardDynamicPage": false,
+        "dailyBankingUrl": [
+          "https://www.tinde.no/priser"
+        ],
+        "dailyBankingDailyCheck": true,
+        "dailyBankingDynamicPage": false,
+        "savingsAccountUrl": [
+          "https://www.tinde.no/priser"
+        ],
+        "savingsAccountDailyCheck": true,
+        "savingsAccountDynamicPage": false,
+        "marketRegionLoans": "NationWide",
+        "marketRegionInfo": "Tinde Sparebank har sitt markedsområde på Nordmøre og i Romsdal, der vi har lange tradisjoner for å være en lokal og tilgjengelig sparebank for privatpersoner, næringsliv og lokalsamfunn.",
+        "marketRegionDeposits": "NationWide",
+        "marketRegionDepositsInfo": "Tinde Sparebank har sitt markedsområde på Nordmøre og i Romsdal, der vi har lange tradisjoner for å være en lokal og tilgjengelig sparebank for privatpersoner, næringsliv og lokalsamfunn.",
+        "bankHasOwnATM": true,
+        "plcRetriggerAt": null,
+        "company": {
+          "id": 363,
+          "deletedAt": null,
+          "modifiedAt": "2026-04-14T12:00:04.505Z",
+          "createdAt": "2025-10-14T11:13:34.238Z",
+          "slug": "tinde_sparebank",
+          "organizationNumber": "937900775",
+          "url": "https://www.tinde.no/",
+          "name": "Tinde Sparebank",
+          "addressId": 363,
+          "phone": "71 26 80 00",
+          "modifiedBy": "Svein",
+          "leverandorId": null,
+          "activeFrom": "2026-04-13T22:00:00.000Z",
+          "activeTo": null,
+          "autoAcceptChanges": false,
+          "validated": true,
+          "validationErrors": [
+            {
+              "code": "invalid_string",
+              "path": [
+                "bankCompany",
+                "becomeCustomerURL"
+              ],
+              "message": "Ugyldig URL",
+              "validation": "url"
+            },
+            {
+              "code": "invalid_string",
+              "path": [
+                "bankCompany",
+                "changeBankURL"
+              ],
+              "message": "Ugyldig URL",
+              "validation": "url"
+            },
+            {
+              "code": "invalid_string",
+              "path": [
+                "bankCompany",
+                "contactURL"
+              ],
+              "message": "Ugyldig URL",
+              "validation": "url"
+            }
+          ]
+        }
+      },
+      "productType": {
+        "id": 10,
+        "name": "Bankinnskudd",
+        "category": "bank"
+      },
+      "type": "DepositAccount",
+      "accountType": 5,
+      "requiresCard": true,
+      "maximumDeposit": 0,
+      "minimumDeposit": 0,
+      "intervalAccount": "nei",
+      "yearlyFeeForCard": 350,
+      "intervalAccountData": [
+        {
+          "nominalInterestRate": 0,
+          "thresholdInterestRate": 0
+        }
+      ],
+      "capitalizationPeriod": 12,
+      "automaticAccountCredit": false,
+      "requiresYearlyFeeWithoutCard": false,
+      "requiresMonthlySavingsAgreement": false
+    },
+    "effectiveInterestRateRaw": 0,
+    "interestAmountRaw": 0,
+    "totalAmountRaw": 150000,
+    "effectiveInterestRate": 0,
+    "interestAmount": 0,
+    "totalAmount": 150000,
+    "interestRateChangedAt": "2025-06-02T00:00:00.000Z"
   },
   {
     "id": 167648,
@@ -114848,7 +114848,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-18T17:01:21.404Z",
+      "plcLastCheckedAt": "2026-12-31T17:16:34.019Z",
       "bankCompany": {
         "id": 107,
         "fax": "(+47) 55 21 73 50",
@@ -115017,7 +115017,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:16:29.744Z",
+      "plcLastCheckedAt": "2026-12-31T17:16:17.004Z",
       "bankCompany": {
         "id": 50,
         "fax": "+47 21 08 33 68",
@@ -115183,7 +115183,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:16:29.744Z",
+      "plcLastCheckedAt": "2026-12-31T17:16:17.004Z",
       "bankCompany": {
         "id": 50,
         "fax": "+47 21 08 33 68",
@@ -115773,7 +115773,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:00:58.106Z",
+      "plcLastCheckedAt": "2026-12-31T17:02:03.657Z",
       "bankCompany": {
         "id": 359,
         "fax": "",
@@ -116065,7 +116065,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:00:58.106Z",
+      "plcLastCheckedAt": "2026-12-31T17:02:03.657Z",
       "bankCompany": {
         "id": 359,
         "fax": "",
@@ -116208,7 +116208,7 @@
       "requiresProductTypes": [],
       "hideParentProduct": false,
       "validationErrors": null,
-      "plcLastCheckedAt": "2026-12-30T17:00:58.106Z",
+      "plcLastCheckedAt": "2026-12-31T17:02:03.657Z",
       "bankCompany": {
         "id": 359,
         "fax": "",
